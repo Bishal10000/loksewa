@@ -11,7 +11,7 @@ export const exams = [
     vacancy: 'High competition',
     description: 'Entry-level clerical position across multiple services. Involves documentation, file management, and administrative support.',
     posts: 'Clerical duties, record management',
-    salary: '₦ 13,000 - 18,000',
+    salary: 'NRS 13,000 - 18,000',
     service_colors: ['#1E40AF', '#10B981'],
   },
   {
@@ -26,7 +26,7 @@ export const exams = [
     vacancy: 'Very competitive',
     description: 'Mid-level clerical position. Requires experience and higher qualifications. Primary administrative responsibility.',
     posts: 'Administrative duties, supervision',
-    salary: '₦ 16,000 - 22,000',
+    salary: 'NRS 16,000 - 22,000',
     service_colors: ['#1E40AF', '#10B981'],
   },
   {
@@ -41,7 +41,7 @@ export const exams = [
     vacancy: 'Gazetted 3rd Class',
     description: 'Senior officer-level position. Gazetted position requiring comprehensive knowledge and decision-making skills.',
     posts: 'Section-level management, policy implementation',
-    salary: '₦ 24,000 - 35,000',
+    salary: 'NRS 24,000 - 35,000',
     service_colors: ['#1E40AF', '#F59E0B'],
   },
   {
@@ -56,7 +56,7 @@ export const exams = [
     vacancy: 'Service specific',
     description: 'Technical support roles across government departments. Requires specialized technical knowledge.',
     posts: 'Technical support, survey, data management',
-    salary: '₦ 15,000 - 25,000',
+    salary: 'NRS 15,000 - 25,000',
     service_colors: ['#0891B2', '#7C3AED'],
   },
   {
@@ -71,7 +71,7 @@ export const exams = [
     vacancy: 'Limited openings',
     description: 'IT support and office automation. Includes practical typing and computer skills assessment.',
     posts: 'System management, data entry, IT support',
-    salary: '₦ 14,000 - 20,000',
+    salary: 'NRS 14,000 - 20,000',
     service_colors: ['#0891B2', '#DC143C'],
   },
   {
@@ -86,7 +86,7 @@ export const exams = [
     vacancy: 'Merit focused',
     description: 'Statistical analysis and data management. Requires strong mathematics and analytical skills.',
     posts: 'Data analysis, statistics, reporting',
-    salary: '₦ 18,000 - 28,000',
+    salary: 'NRS 18,000 - 28,000',
     service_colors: ['#0891B2', '#10B981'],
   },
 ];

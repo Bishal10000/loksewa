@@ -1,1 +1,1 @@
-{"version":1,"functions":{"/notes/[slug]":{},"/exams/[slug]":{}}}
+{"version":1,"functions":{"/notes":{},"/notes/[position]/[slug]":{},"/":{},"/syllabus":{},"/results":{},"/exams":{},"/exams/[slug]":{}}}

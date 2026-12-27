@@ -7,6 +7,8 @@ return [
 
     'allowed_origins' => [
         'https://loksewa.qzz.io',
+        'http://localhost:3000',
+        'http://127.0.0.1:3000',
     ],
 
     'allowed_origins_patterns' => [],

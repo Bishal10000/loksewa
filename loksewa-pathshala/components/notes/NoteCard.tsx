@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import { BookOpen, Clock3, Sparkles } from 'lucide-react';
-import { NoteItem } from '@/data/notes';
-import { getSampleNoteRoute } from '@/lib/note-routing';
+import { NoteItem, getNotePageHref } from '@/data/notes';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 
@@ -12,7 +11,7 @@ const difficultyClass: Record<NoteItem['difficulty'], string> = {
 };
 
 export function NoteCard({ note, isSample = false, position }: { note: NoteItem; isSample?: boolean; position?: string }): JSX.Element {
-  const noteHref = getSampleNoteRoute(note, position);
+  const noteHref = getNotePageHref(note, position);
 
   return (
     <Card className="group h-full rounded-[14px] transition duration-300 hover:-translate-y-1 hover:shadow-glow">
@@ -57,10 +56,15 @@ export function NoteCard({ note, isSample = false, position }: { note: NoteItem;
             <BookOpen className="h-4 w-4" />
             Read
           </Link>
-          <Link className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/8 px-4 py-2 text-sm font-semibold text-text transition hover:bg-white/12" href={noteHref}>
-            <BookOpen className="h-4 w-4" />
-            View PDF
-          </Link>
+          {isSample ? (
+            <div className="block w-full cursor-not-allowed rounded-[8px] border border-dashed border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.03)] p-2.5 text-center text-[13px] text-[#4B5563]">
+              Coming Soon
+            </div>
+          ) : (
+            <div className="block w-full cursor-not-allowed rounded-[8px] border border-dashed border-[rgba(255,255,255,0.1)] bg-[rgba(255,255,255,0.03)] p-2.5 text-center text-[13px] text-[#4B5563]">
+              PDF unavailable
+            </div>
+          )}
         </div>
       </CardContent>
     </Card>
