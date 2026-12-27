@@ -17,7 +17,7 @@ over 200 billion galaxies.
 SECTION 1.1.1
 सौरमण्डल (Solar System) The Solar System
 सूर्य (The Sun)
-सूर्यको प्रकार / Type उमेर / Age व्यास / Diameter तापक्रम (सतह) / Surface Temp. सौरमण्डल भनेको सूर्य र त्यसको गुरुत्वाकर्षण शक्तिद्वारा
+सौरमण्डल भनेको सूर्य र त्यसको गुरुत्वाकर्षण शक्तिद्वारा
 आकर्षित सम्पूर्ण खगोलीय पिण्डहरूको समूह हो। यसमा
 आठ ग्रह, उनीहरूका उपग्रह, क्षुद्रग्रह, धूमकेतु, उल्का र
 सौर धुलो समावेश छन्। सौरमण्डल आकाशगंगा (Milky
@@ -27,15 +27,16 @@ bodies gravitationally bound to it. It includes 8
 planets, their moons, asteroids, comets,
 meteoroids, and solar dust. Our Solar System is
 located in the Orion Arm of the Milky Way galaxy.
-विवरण / Detail
-G-type Main-Sequence Star (G2V)
-लगभग ४.६ अर्ब वर्ष / ~4.6 billion years
-१३,९२,७०० km (पृथ्वीको १०९ गुना / 109× Earth)
-लगभग ५,५०० °C (~5,500 °C)
-तापक्रम (केन्द्र) / Core Temp. लगभग १.५ करोड °C (~15 million °C)
-संरचना / Composition ~७३% हाइड्रोजन, ~२५% हिलियम / ~73% H, ~25% He
-ऊर्जा स्रोत / Energy Source नाभिकीय संलयन (Nuclear Fusion) — H  He
-प्रकाश पुग्ने समय / Light to Earth लगभग ८ मिनेट १९ सेकेन्ड / ~8 min 19 sec
+
+विशेषता / Feature | विवरण / Detail
+सूर्यको प्रकार / Type | G-type Main-Sequence Star (G2V)
+उमेर / Age | लगभग ४.६ अर्ब वर्ष / ~4.6 billion years
+व्यास / Diameter | १३,९२,७०० km (पृथ्वीको १०९ गुना / 109× Earth)
+तापक्रम (सतह) / Surface Temp. | लगभग ५,५०० °C (~5,500 °C)
+तापक्रम (केन्द्र) / Core Temp. | लगभग १.५ करोड °C (~15 million °C)
+संरचना / Composition | ~७३% हाइड्रोजन, ~२५% हिलियम / ~73% H, ~25% He
+ऊर्जा स्रोत / Energy Source | नाभिकीय संलयन (Nuclear Fusion) — H → He
+प्रकाश पुग्ने समय / Light to Earth | लगभग ८ मिनेट १९ सेकेन्ड / ~8 min 19 sec
 ग्रहहरू (Planets)
 सौरमण्डलमा आठ ग्रह छन्। सन् २००६ मा अन्तर्राष्ट्रिय
 खगोल संघ (IAU) ले प्लुटोलाई ग्रहको दर्जाबाट हटाई 'बौने
@@ -49,18 +50,15 @@ reclassified Pluto as a 'Dwarf Planet'. Planets are
 grouped as: (1) Inner/Rocky planets: Mercury,
 Venus, Earth, Mars; (2) Outer/Gas giants: Jupiter,
 Saturn, Uranus, Neptune.
-ग्रह (Planet) सूर्यबाट दूरी (Distance from
-Sun)
-उपग्रह संख्या (No.
-of Moons) विशेषता (Key Feature)
-बुध / Mercury 57.9 million km 0 सबैभन्दा सानो / Smallest planet
-शुक्र / Venus 108.2 million km 0 सबैभन्दा गर्म / Hottest planet
-पृथ्वी / Earth 149.6 million km 1 जीवन भएको / Only planet with life
-मंगल / Mars 227.9 million km 2 रातो ग्रह / Red Planet
-बृहस्पति / Jupiter 778.5 million km 95+ सबैभन्दा ठूलो / Largest planet
-शनि / Saturn 1,432 million km 146+ वलय भएको / Has rings
-अरुण / Uranus 2,867 million km 27 ठेठ घुम्छ / Rotates on its side
-वरुण / Neptune 4,515 million km 16 सबैभन्दा चिसो / Coldest planet
+ग्रह (Planet) | सूर्यबाट दूरी (Distance from Sun) | उपग्रह संख्या (No. of Moons) | विशेषता (Key Feature)
+बुध / Mercury | 57.9 million km | 0 | सबैभन्दा सानो / Smallest planet
+शुक्र / Venus | 108.2 million km | 0 | सबैभन्दा गर्म / Hottest planet
+पृथ्वी / Earth | 149.6 million km | 1 | जीवन भएको / Only planet with life
+मंगल / Mars | 227.9 million km | 2 | रातो ग्रह / Red Planet
+बृहस्पति / Jupiter | 778.5 million km | 95+ | सबैभन्दा ठूलो / Largest planet
+शनि / Saturn | 1,432 million km | 146+ | वलय भएको / Has rings
+अरुण / Uranus | 2,867 million km | 27 | ठेठ घुम्छ / Rotates on its side
+वरुण / Neptune | 4,515 million km | 16 | सबैभन्दा चिसो / Coldest planet
 उपग्रह / प्राकृतिक उपग्रह (Natural Satellites / Moons)
 क्षुद्रग्रह (Asteroids)
 उपग्रह (Moon) भनेको ग्रहको वरिपरि परिक्रमा गर्ने
@@ -87,13 +85,10 @@ largest asteroid, Ceres, has been reclassified as a
 Dwarf Planet.
 छ।
 उल्का र उल्कापिण्ड (Meteors & Meteorites)
-शब्द / Term परिभाषा / Definition
-Meteoroid / उल्काश्म अन्तरिक्षमा घुमिरहेको सानो ढुंगा वा धातुको टुक्रा। A small rock/metal fragment
-floating in space.
-Meteor / उल्का (Shooting Star) पृथ्वीको वायुमण्डलमा प्रवेश गरेर जल्दा देखिने प्रकाशरेखा। The streak of light when a
-meteoroid burns in Earth's atmosphere.
-Meteorite / उल्कापिण्ड वायुमण्डलमा पूर्ण नजलेर पृथ्वीको सतहमा खस्ने उल्का। A meteoroid that survives and
-lands on Earth's surface.
+शब्द / Term | परिभाषा / Definition
+Meteoroid / उल्काश्म | अन्तरिक्षमा घुमिरहेको सानो ढुंगा वा धातुको टुक्रा। A small rock/metal fragment floating in space.
+Meteor / उल्का (Shooting Star) | पृथ्वीको वायुमण्डलमा प्रवेश गरेर जल्दा देखिने प्रकाशरेखा। The streak of light when a meteoroid burns in Earth's atmosphere.
+Meteorite / उल्कापिण्ड | वायुमण्डलमा पूर्ण नजलेर पृथ्वीको सतहमा खस्ने उल्का। A meteoroid that survives and lands on Earth's surface.
 धूमकेतु (Comets)
 धूमकेतु बरफ, धुलो र ग्यासले बनेका खगोलीय पिण्ड हुन्।
 सूर्यको नजिक आउँदा तातोले बरफ पग्लेर चम्किलो 'पुच्छर'
@@ -115,17 +110,17 @@ SECTION 1.1.2
 पृथ्वी: परिचय, उत्पत्ति र गति The Earth: Introduction, Origin &
 Motion
 पृथ्वीको परिचय (Introduction to Earth)
-विशेषता / Feature विवरण / Detail
-स्थिति / Position सौरमण्डलमा तेस्रो ग्रह / 3rd planet from the Sun
-आकार / Shape जियोइड (Geoid) — ध्रुवमा चेप्टो र भूमध्यमा फुलेको / Oblate Spheroid
-व्यास / Diameter ~१२,७४२ km (भूमध्य रेखामा / at Equator)
-क्षेत्रफल / Surface Area ~५१.०१ करोड km² / ~510.1 million km²
-जलभाग / Water Coverage ~७१% (महासागर / Oceans)
-स्थलभाग / Land Coverage ~२९%
-वायुमण्डल / Atmosphere उपग्रह / Natural Satellite सूर्यबाट दूरी / Distance from Sun पृथ्वीको उमेर / Age of Earth नाइट्रोजन ७८%, अक्सिजन २१%, अन्य १% / N₂ 78%, O₂ 21%, others 1%
-चन्द्रमा (Moon) — एउटा मात्र / Only one
-~१४.९६ करोड km (1 AU)
-~४.५४ अर्ब वर्ष / ~4.54 billion years
+विशेषता / Feature | विवरण / Detail
+स्थिति / Position | सौरमण्डलमा तेस्रो ग्रह / 3rd planet from the Sun
+आकार / Shape | जियोइड (Geoid) — ध्रुवमा चेप्टो र भूमध्यमा फुलेको / Oblate Spheroid
+व्यास / Diameter | ~१२,७४२ km (भूमध्य रेखामा / at Equator)
+क्षेत्रफल / Surface Area | ~५१.०१ करोड km² / ~510.1 million km²
+जलभाग / Water Coverage | ~७१% (महासागर / Oceans)
+स्थलभाग / Land Coverage | ~२९%
+वायुमण्डल / Atmosphere | नाइट्रोजन ७८%, अक्सिजन २१%, अन्य १% / N₂ 78%, O₂ 21%, others 1%
+उपग्रह / Natural Satellite | चन्द्रमा (Moon) — एउटा मात्र / Only one
+सूर्यबाट दूरी / Distance from Sun | ~१४.९६ करोड km (1 AU)
+पृथ्वीको उमेर / Age of Earth | ~४.५४ अर्ब वर्ष / ~4.54 billion years
 पृथ्वीको उत्पत्ति (Origin of Earth)
 पृथ्वीको उत्पत्ति लगभग ४.५४ अर्ब वर्ष पहिले भएको
 मानिन्छ। नेबुलर सिद्धान्त (Nebular Hypothesis)
@@ -143,11 +138,11 @@ crust formed, followed by the atmosphere and
 महासागर निर्माण भए।
 oceans.
 पृथ्वीका आन्तरिक स्तरहरू / Internal Layers of Earth
-स्तर / Layer गहिराइ / Depth विशेषता / Feature
-भूपर्पटी / Crust 0–70 km ठोस; महाद्वीपीय (30–70 km) र समुद्री (5–10 km)
-मेन्टल / Mantle 70–2,900 km अर्ध-तरल; सिलिकेट चट्टान / Semi-molten silicate rock
-बाहिरी क्रोड / Outer Core 2,900–5,100 km तरल; फलाम र निकेल / Liquid iron & nickel
-भित्री क्रोड / Inner Core 5,100–6,371 km ठोस; तापक्रम ~५,४०० °C / Solid; ~5,400 °C
+स्तर / Layer | गहिराइ / Depth | विशेषता / Feature
+भूपर्पटी / Crust | 0–70 km | ठोस; महाद्वीपीय (30–70 km) र समुद्री (5–10 km)
+मेन्टल / Mantle | 70–2,900 km | अर्ध-तरल; सिलिकेट चट्टान / Semi-molten silicate rock
+बाहिरी क्रोड / Outer Core | 2,900–5,100 km | तरल; फलाम र निकेल / Liquid iron & nickel
+भित्री क्रोड / Inner Core | 5,100–6,371 km | ठोस; तापक्रम ~५,४०० °C / Solid; ~5,400 °C
 पृथ्वीको गति (Motions of Earth)
 पृथ्वी दुई मुख्य गतिहरू गर्छ: (१) आफ्नै अक्षमा घुम्ने
 (Rotation) र (२) सूर्यको वरिपरि परिक्रमा गर्ने
@@ -158,16 +153,9 @@ spinning on its own axis; and (2) Revolution —
 orbiting around the Sun. These two motions
 cause day-night cycles, seasonal changes, and
 other geographical phenomena.
-गति (Motion) अवधि (Duration) अक्ष झुकाव
-(Axis Tilt) परिणाम (Result)
-आफ्नै अक्षमा घुमाइ
-(Rotation/Self-rotation)
-२३ घण्टा ५६ मिनेट (23 hrs 56
-mins) २३.५° दिन र रात (Day and Night)
-सूर्यको परिक्रमा
-(Revolution/Orbital motion)
-३६५ दिन ६ घण्टा (365 days 6
-hrs) २३.५° ऋतु परिवर्तन (Seasons)
+गति (Motion) | अवधि (Duration) | अक्ष झुकाव (Axis Tilt) | परिणाम (Result)
+आफ्नै अक्षमा घुमाइ (Rotation/Self-rotation) | २३ घण्टा ५६ मिनेट (23 hrs 56 mins) | २३.५° | दिन र रात (Day and Night)
+सूर्यको परिक्रमा (Revolution/Orbital motion) | ३६५ दिन ६ घण्टा (365 days 6 hrs) | २३.५° | ऋतु परिवर्तन (Seasons)
 घुमाइ (Rotation) — विस्तृत विवरण / Rotation in Detail
 • पृथ्वी पश्चिमबाट पूर्वतर्फ (WestEast) घुम्छ — त्यसैले सूर्य पूर्वबाट उदाउँछ। Earth rotates West to East — hence
 the Sun rises in the East. • एक घुमाइमा २३ घन्टा ५६ मिनेट ४ सेकेन्ड लाग्छ (Sidereal Day)। One complete rotation
