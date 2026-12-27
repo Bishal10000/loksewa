@@ -23,12 +23,12 @@ export default function Header() {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden lg:flex items-center gap-8">
             {navItems.map((item) => (
               <button
                 key={item.path}
                 onClick={() => navigate(item.path)}
-                className="flex items-center gap-2 px-3 py-2 rounded-lg hover:bg-white/10 transition"
+                className="flex items-center gap-2 whitespace-nowrap px-3 py-2 rounded-lg hover:bg-white/10 transition"
                 style={{ color: '#9CA3AF' }}
               >
                 <item.icon size={18} />
@@ -47,7 +47,7 @@ export default function Header() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="md:hidden p-2 rounded-lg hover:bg-white/10 transition"
+            className="lg:hidden p-2 rounded-lg hover:bg-white/10 transition"
             style={{ color: '#9CA3AF' }}
           >
             {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
@@ -56,7 +56,7 @@ export default function Header() {
 
         {/* Mobile Navigation */}
         {mobileMenuOpen && (
-          <div className="md:hidden pb-4 space-y-2 border-t" style={{ borderTopColor: 'rgba(255,255,255,0.08)' }}>
+          <div className="lg:hidden pb-4 space-y-2 border-t" style={{ borderTopColor: 'rgba(255,255,255,0.08)' }}>
             {navItems.map((item) => (
               <button
                 key={item.path}

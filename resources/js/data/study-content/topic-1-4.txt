@@ -1,0 +1,541 @@
+1.4 – WORLD HISTORY
+१.४ – विश्वको इतिहास
+Loksewa Aayog — Bilingual Study Notes (English | Nepali)
+Topics: Magna Carta | Industrial Revolution | French Revolution | American Independence | Russian/October Revolution | World War I & II | Indian Independence Movement
+HOW TO USE: Each section gives the English fact first, followed by the Nepali translation in italics after the | symbol. Key dates, causes, and results are given in table form for quick revision.
+1. MAGNA CARTA (1215 AD)  (म्याग्नाकार्टा)
+Overview  (परिचय)
+•	Magna Carta means 'Great Charter' in Latin.  |  म्याग्नाकार्टा लातिन भाषामा 'महान घोषणापत्र' भन्ने अर्थ राख्छ।
+•	Signed on 15 June 1215 AD by King John of England at Runnymede.  |  सन् १२१५ जुन १५ मा इङ्ल्यान्डका राजा जोनले रन्नीमिडमा हस्ताक्षर गरे।
+•	It is the first written document limiting royal power and establishing rule of law.  |  यो राजकीय शक्तिलाई सीमित गर्ने र कानुनको शासन स्थापित गर्ने पहिलो लिखित दस्तावेज हो।
+•	It is regarded as the foundation of modern democracy and constitutionalism.  |  यसलाई आधुनिक लोकतन्त्र र संवैधानिकवादको जग मानिन्छ।
+Background / Causes  (पृष्ठभूमि / कारणहरू)
+•	King John imposed heavy taxes without consulting barons.  |  राजा जोनले बैरनहरूसँग परामर्श नगरी भारी कर लगाए।
+•	He lost Normandy and other French territories (1204) — prestige fell.  |  उनले नर्मान्डी र अन्य फ्रेन्च भूभाग गुमाए (१२०४) — प्रतिष्ठा घट्यो।
+•	He clashed with Pope Innocent III over appointment of Archbishop of Canterbury.  |  क्यान्टरबरीका आर्कबिशपको नियुक्तिमा पोप इनोसेन्ट तृतीयसँग विवाद भयो।
+•	Barons (feudal lords) revolted and forced the king to sign the charter.  |  बैरनहरू (सामन्त स्वामीहरू) ले विद्रोह गरी राजालाई चार्टरमा हस्ताक्षर गराए।
+•	King John's arbitrary and tyrannical rule caused widespread discontent.  |  राजा जोनको स्वेच्छाचारी र अत्याचारी शासनले व्यापक असन्तोष उत्पन्न गरायो।
+Key Provisions / Events  (मुख्य प्रावधानहरू / घटनाहरू)
+•	63 clauses: protected rights of barons, church, and ordinary people.  |  ६३ धाराहरू: बैरन, चर्च र सामान्य जनताका अधिकारहरू संरक्षित।
+•	No taxation without consent of barons.  |  बैरनहरूको सहमतिबिना कुनै कर लगाइने छैन।
+•	Right to a fair trial by peers (Habeas Corpus principle).  |  समकक्षहरूद्वारा निष्पक्ष सुनुवाइको अधिकार (हेबियस कर्पस सिद्धान्त)।
+•	Even the king is subject to law — 'Rule of Law' established.  |  राजा पनि कानुन मातहत छन् — 'कानुनको शासन' स्थापित।
+•	King John later tried to annul it; Pope declared it void — led to First Barons' War.  |  राजा जोनले पछि यसलाई रद्द गर्न खोजे; पोपले शून्य घोषणा गरे — पहिलो बैरन युद्ध भयो।
+Results / Significance  (परिणाम / महत्त्व)
+•	Established principle: government must obey the law.  |  सरकारले कानुन पालन गर्नुपर्छ भन्ने सिद्धान्त स्थापित गर्यो।
+•	Foundation of English constitutional law and Parliament.  |  अङ्ग्रेजी संवैधानिक कानुन र संसदको जग।
+•	Inspired future democratic documents: US Constitution, French Declaration of Rights.  |  भावी लोकतान्त्रिक दस्तावेजहरूलाई प्रेरित गर्यो: अमेरिकी संविधान, फ्रान्सेली अधिकार घोषणा।
+•	Habeas Corpus Act 1679 and Bill of Rights 1689 were built on Magna Carta.  |  हेबियस कर्पस ऐन १६७९ र अधिकारपत्र १६८९ म्याग्नाकार्टामाथि निर्मित छन्।
+•	Universal human rights concept traces back to Magna Carta.  |  विश्वव्यापी मानव अधिकार अवधारणाको मूल म्याग्नाकार्टासम्म पुग्छ।
+Aspect | पक्ष
+English
+Nepali
+Date
+15 June 1215 AD
+सन् १२१५, जुन १५
+Signed by
+King John of England
+इङ्ल्यान्डका राजा जोन
+Place
+Runnymede, England
+रन्नीमिड, इङ्ल्यान्ड
+Clauses
+63 clauses
+६३ धाराहरू
+Significance
+First constitutional document
+पहिलो संवैधानिक दस्तावेज
+Key principle
+Rule of Law
+कानुनको शासन
+2. INDUSTRIAL REVOLUTION  (औद्योगिक क्रान्ति)
+Overview  (परिचय)
+•	Period: Late 18th to early 19th century (1760–1840 approximately).  |  कालखण्ड: १८ औँ शताब्दीको उत्तरार्ध देखि १९ औँको पूर्वार्ध (लगभग १७६०–१८४०)।
+•	Began in Great Britain and spread to Europe, USA, and rest of the world.  |  ग्रेट ब्रिटेनमा सुरु भई युरोप, अमेरिका र विश्वभर फैलियो।
+•	Transition from hand production to machine-based manufacturing.  |  हातले उत्पादनबाट मेसिनमा आधारित उत्पादनमा रूपान्तरण।
+•	Shift from agrarian to industrial economy.  |  कृषि अर्थतन्त्रबाट औद्योगिक अर्थतन्त्रमा परिवर्तन।
+Causes  (कारणहरू)
+•	Agricultural Revolution in Britain increased food production, freed labour.  |  ब्रिटेनमा कृषि क्रान्तिले खाद्यान्न उत्पादन बढायो, श्रमशक्ति मुक्त भयो।
+•	Availability of coal and iron ore (natural resources) in England.  |  इङ्ल्यान्डमा कोइला र फलाम उपलब्ध (प्राकृतिक स्रोत)।
+•	Colonial empire provided raw materials and markets for goods.  |  औपनिवेशिक साम्राज्यले कच्चा माल र बजार प्रदान गर्यो।
+•	Invention of steam engine by James Watt (1769) — key catalyst.  |  जेम्स वाटद्वारा वाष्प इन्जिनको आविष्कार (१७६९) — मुख्य उत्प्रेरक।
+•	Enclosure Movement drove rural people to cities as industrial labour.  |  एन्क्लोजर आन्दोलनले ग्रामीण जनतालाई सहरतिर धकेल्यो।
+•	Scientific revolution and spirit of invention/innovation.  |  वैज्ञानिक क्रान्ति र आविष्कारको भावना।
+•	Political stability and property rights protection in Britain.  |  ब्रिटेनमा राजनीतिक स्थिरता र सम्पत्ति अधिकारको सुरक्षा।
+Key Inventions & Events  (प्रमुख आविष्कार र घटनाहरू)
+Invention
+Inventor
+Year | वर्ष
+Steam Engine (वाष्प इन्जिन)
+James Watt (जेम्स वाट)
+1769
+Spinning Jenny (स्पिनिङ जेनी)
+James Hargreaves (जेम्स हार्ग्रिभ्स)
+1764
+Water Frame (वाटर फ्रेम)
+Richard Arkwright
+1769
+Power Loom (पावर लुम)
+Edmund Cartwright
+1785
+Steam Locomotive (रेलगाडी)
+George Stephenson
+1814
+Telegraph (टेलिग्राफ)
+Samuel Morse
+1837
+Cotton Gin (कटन जिन)
+Eli Whitney (USA)
+1793
+•	First textile factory established in Cromford, England (1771) by Arkwright.  |  पहिलो वस्त्र कारखाना क्रम्फोर्ड, इङ्ल्यान्डमा (१७७१) आर्कराइटद्वारा।
+•	Railway era began with Stephenson's Rocket (1829).  |  स्टेफेन्सनको रकेटसँग रेलवे युग सुरु (१८२९)।
+•	Factory system replaced the cottage/putting-out system.  |  कारखाना प्रणालीले घरेलु/आउटसोर्स प्रणाली प्रतिस्थापन गर्यो।
+Results / Effects  (परिणाम / प्रभावहरू)
+•	ECONOMIC: Mass production, lower prices, growth of capitalism, international trade.  |  आर्थिक: बृहत् उत्पादन, मूल्य घटे, पुँजीवादको विकास, अन्तर्राष्ट्रिय व्यापार।
+•	SOCIAL: Rise of middle class; urbanisation; child labour and poor working conditions.  |  सामाजिक: मध्यमवर्गको उदय; शहरीकरण; बाल श्रम र खराब कार्य परिस्थिति।
+•	POLITICAL: Rise of trade unions, labour movements, socialist ideas.  |  राजनीतिक: ट्रेड युनियन, श्रमिक आन्दोलन, समाजवादी विचारको उदय।
+•	Rise of imperialism: industrialised nations colonised Asia, Africa for raw material.  |  साम्राज्यवादको उदय: औद्योगिक राष्ट्रहरूले एशिया, अफ्रिका उपनिवेश बनाए।
+•	Environmental pollution began (coal smoke, water pollution).  |  वातावरण प्रदूषण सुरु भयो (कोइला धुवाँ, पानी प्रदूषण)।
+•	Inspired Karl Marx's Communist Manifesto (1848).  |  कार्ल मार्क्सको कम्युनिस्ट घोषणापत्र (१८४८) लाई प्रेरणा दियो।
+3. FRENCH REVOLUTION (1789–1799)  (फ्रान्सको राज्यक्रान्ति)
+Overview  (परिचय)
+•	Period: 1789–1799 AD.  |  कालखण्ड: सन् १७८९–१७९९।
+•	A period of radical political and social transformation in France.  |  फ्रान्समा आमूल राजनीतिक र सामाजिक रूपान्तरणको कालखण्ड।
+•	Overthrew the absolute monarchy and established a republic.  |  निरपेक्ष राजतन्त्र ध्वस्त गरी गणतन्त्र स्थापित गर्यो।
+•	Motto: Liberty, Equality, Fraternity (Liberté, Égalité, Fraternité).  |  नाराः स्वतन्त्रता, समानता, बन्धुत्व।
+•	Began with storming of the Bastille prison on 14 July 1789.  |  बास्टिल जेल आक्रमणबाट सुरु भयो — १४ जुलाई १७८९।
+Causes  (कारणहरू)
+Political Causes | राजनीतिक कारणहरू
+•	Absolute monarchy of Louis XVI — no political rights for citizens.  |  लुई सोह्रौँको निरपेक्ष राजतन्त्र — नागरिकलाई कुनै राजनीतिक अधिकार छैन।
+•	Estates-General (parliament) not called for 175 years (since 1614).  |  इस्टेट्स-जेनरल (संसद) १७५ वर्षदेखि बोलाइएन (सन् १६१४ देखि)।
+•	Third Estate (commoners 97%) had no real power; First (clergy) & Second (nobility) had privileges.  |  तेस्रो एस्टेट (सामान्य जनता ९७%) मा कुनै शक्ति थिएन; पहिलो (पादरी) र दोस्रो (कुलीन) विशेषाधिकारी थिए।
+Economic Causes | आर्थिक कारणहरू
+•	France was bankrupt — costly wars (American War of Independence support, Seven Years War).  |  फ्रान्स दिवालिया — महँगा युद्धहरू (अमेरिकी स्वतन्त्रता समर्थन, सात वर्षे युद्ध)।
+•	Severe famine of 1788 — bread prices soared, poor starved.  |  सन् १७८८ को भयंकर अनिकाल — रोटीको मूल्य ह्वात्तै बढ्यो, गरिब भोकमरीमा।
+•	Heavy taxation only on Third Estate; clergy and nobility tax-exempt.  |  भारी कर केवल तेस्रो एस्टेटमाथि; पादरी र कुलीन करमुक्त।
+Social Causes | सामाजिक कारणहरू
+•	Rigid feudal class system — society divided into three Estates.  |  कठोर सामन्ती वर्ग प्रणाली — समाज तीन एस्टेटमा विभाजित।
+•	Enlightenment ideas of Voltaire, Rousseau, Montesquieu spread.  |  भोल्टेयर, रुसो, मन्टेस्क्युका ज्ञानोदय विचारहरू फैलिए।
+•	Influence of American Revolution (1776) inspired French people.  |  अमेरिकी क्रान्ति (१७७६) को प्रभावले फ्रेन्च जनतालाई प्रेरित गर्यो।
+Key Events  (मुख्य घटनाहरू)
+Date | मिति
+Event | घटना
+Significance | महत्त्व
+May 1789
+Estates-General convened | इस्टेट्स-जेनरल बोलाइयो
+First meeting in 175 years | १७५ वर्षमा पहिलो बैठक
+June 1789
+Third Estate formed National Assembly | राष्ट्रिय सभा गठन
+Declared themselves sovereign | सार्वभौम घोषणा
+14 July 1789
+Storming of Bastille | बास्टिल आक्रमण
+Symbol of revolution; Bastille Day | क्रान्तिको प्रतीक
+Aug 1789
+Declaration of Rights of Man | मानव अधिकार घोषणा
+Liberty, equality, property rights | स्वतन्त्रता, समानता
+1791
+Constitutional monarchy established | संवैधानिक राजतन्त्र
+Limited king's power | राजाको शक्ति सीमित
+1792
+First French Republic declared | पहिलो फ्रेन्च गणतन्त्र
+End of monarchy | राजतन्त्र अन्त्य
+Jan 1793
+Louis XVI executed by guillotine | राजा लुई मृत्युदण्ड
+Reign of Terror began | आतंकको राज सुरु
+1793–94
+Reign of Terror (Robespierre) | रोब्सपियरको आतंक
+40,000+ executed | ४०,०००+ मृत्युदण्ड
+1799
+Napoleon Bonaparte's coup | नेपोलियनको सत्ता कब्जा
+End of Revolution | क्रान्तिको अन्त्य
+Results / Significance  (परिणाम / महत्त्व)
+•	End of feudalism and absolute monarchy in France.  |  फ्रान्समा सामन्तवाद र निरपेक्ष राजतन्त्रको अन्त्य।
+•	Declaration of Rights of Man and Citizen — foundation of human rights.  |  मानव र नागरिक अधिकारको घोषणा — मानव अधिकारको आधार।
+•	Rise of nationalism in Europe — inspired revolutions across Europe (1830, 1848).  |  युरोपमा राष्ट्रवादको उदय — युरोपभर क्रान्तिहरूलाई प्रेरणा (१८३०, १८४८)।
+•	Napoleon spread revolutionary ideas (legal code) across Europe.  |  नेपोलियनले क्रान्तिकारी विचारहरू (कानुनी संहिता) युरोपभर फैलाए।
+•	Separation of church and state.  |  चर्च र राज्यको पृथकीकरण।
+•	Inspired independence movements worldwide including India and Nepal.  |  भारत र नेपालसहित विश्वव्यापी स्वतन्त्रता आन्दोलनहरूलाई प्रेरणा दियो।
+4. AMERICAN WAR OF INDEPENDENCE (1775–1783)  (अमेरिकी स्वतन्त्रता सङ्ग्राम)
+Overview  (परिचय)
+•	13 British colonies in America declared independence from Great Britain.  |  अमेरिकामा ब्रिटिशका १३ उपनिवेशहरूले ग्रेट ब्रिटेनबाट स्वतन्त्रता घोषणा गरे।
+•	Declaration of Independence signed: 4 July 1776 (USA's national day).  |  स्वतन्त्रताको घोषणापत्रमा हस्ताक्षर: ४ जुलाई १७७६ (अमेरिकाको राष्ट्रिय दिन)।
+•	Treaty of Paris (1783) — Britain recognised American independence.  |  पेरिस सन्धि (१७८३) — ब्रिटेनले अमेरिकी स्वतन्त्रता मान्यो।
+•	First successful colonial revolution against European power.  |  युरोपीय शक्तिविरुद्ध पहिलो सफल औपनिवेशिक क्रान्ति।
+Causes  (कारणहरू)
+•	'No taxation without representation' — colonies taxed but had no MPs in British Parliament.  |  'प्रतिनिधित्वबिना कर नहोस्' — उपनिवेशहरूमा कर लगाइयो तर संसदमा प्रतिनिधित्व थिएन।
+•	Stamp Act (1765), Townshend Acts (1767) — unpopular British taxes.  |  स्ट्याम्प ऐन (१७६५), टाउनसेन्ड ऐन (१७६७) — अलोकप्रिय ब्रिटिश कर।
+•	Boston Massacre (1770) — British soldiers killed 5 colonists.  |  बोस्टन नरसंहार (१७७०) — ब्रिटिश सैनिकले ५ उपनिवेशवासी मारे।
+•	Boston Tea Party (1773) — colonists dumped British tea in protest.  |  बोस्टन टी पार्टी (१७७३) — उपनिवेशवासीले विरोधमा ब्रिटिश चिया समुद्रमा फाले।
+•	Intolerable Acts (Coercive Acts) 1774 — harsh British response angered colonists.  |  असहनीय ऐनहरू १७७४ — ब्रिटिशको कठोर प्रतिक्रियाले उपनिवेशवासीलाई क्रोधित बनायो।
+•	Enlightenment ideas of John Locke — natural rights, social contract.  |  जोन लकका ज्ञानोदय विचारहरू — प्राकृतिक अधिकार, सामाजिक सम्झौता।
+Key Events  (मुख्य घटनाहरू)
+•	First Continental Congress (1774) — 12 colonies met to protest British policies.  |  पहिलो महाद्वीपीय काङ्ग्रेस (१७७४) — १२ उपनिवेशले ब्रिटिश नीतिको विरोधमा भेला।
+•	Battle of Lexington and Concord (April 1775) — first shots fired.  |  लेक्सिङ्टन र कोन्कोर्डको युद्ध (अप्रिल १७७५) — पहिलो गोली चलियो।
+•	George Washington appointed Commander-in-Chief of Continental Army.  |  जर्ज वाशिङ्टन महाद्वीपीय सेनाको प्रधान सेनापति नियुक्त।
+•	Declaration of Independence (4 July 1776) — drafted by Thomas Jefferson.  |  स्वतन्त्रताको घोषणापत्र (४ जुलाई १७७६) — थोमस जेफर्सनद्वारा मस्यौदा।
+•	France, Spain, Netherlands supported Americans against Britain.  |  फ्रान्स, स्पेन, नेदरल्यान्डले ब्रिटेनविरुद्ध अमेरिकीहरूलाई समर्थन गरे।
+•	British General Cornwallis surrendered at Yorktown (1781) — decisive victory.  |  ब्रिटिश जनरल कर्नवालिसले योर्कटाउनमा आत्मसमर्पण गरे (१७८१) — निर्णायक जित।
+•	Treaty of Paris 1783 — Britain recognised US independence; Mississippi River as western border.  |  पेरिस सन्धि १७८३ — ब्रिटेनले अमेरिकी स्वतन्त्रता मान्यो; मिसिसिपी नदी पश्चिमी सीमा।
+Results  (परिणाम)
+•	USA became the first modern democratic republic.  |  अमेरिका पहिलो आधुनिक लोकतान्त्रिक गणतन्त्र बन्यो।
+•	US Constitution (1787) and Bill of Rights (1791) — model for world.  |  अमेरिकी संविधान (१७८७) र अधिकारपत्र (१७९१) — विश्वको नमुना।
+•	Inspired French Revolution (1789) and independence movements worldwide.  |  फ्रेन्च क्रान्ति (१७८९) र विश्वव्यापी स्वतन्त्रता आन्दोलनहरूलाई प्रेरणा।
+•	Principle of popular sovereignty — government derives power from the people.  |  जनप्रभुसत्ताको सिद्धान्त — सरकारले जनताबाट शक्ति लिन्छ।
+•	First country to have elected President (George Washington, 1789).  |  निर्वाचित राष्ट्रपति भएको पहिलो देश (जर्ज वाशिङ्टन, १७८९)।
+5. RUSSIAN REVOLUTION / OCTOBER REVOLUTION (1917)  (रुसी / अक्टोबर क्रान्ति)
+Overview  (परिचय)
+•	Two revolutions in 1917: February Revolution (March) & October Revolution (November).  |  सन् १९१७ मा दुई क्रान्तिहरू: फेब्रुअरी क्रान्ति (मार्च) र अक्टोबर क्रान्ति (नोभेम्बर)।
+•	NOTE: Old Julian calendar used in Russia — 'October' Revolution actually occurred in November in modern Gregorian calendar.  |  नोट: रुसमा पुरानो जुलियन पात्रो — 'अक्टोबर' क्रान्ति वास्तवमा आधुनिक ग्रेगोरियन पात्रोमा नोभेम्बरमा भयो।
+•	Led by Vladimir Lenin and the Bolshevik Party.  |  भ्लादिमिर लेनिन र बोल्शेभिक पार्टीको नेतृत्वमा।
+•	Resulted in the world's first communist state (Soviet Union — USSR).  |  विश्वको पहिलो कम्युनिस्ट राज्य (सोभियत संघ — USSR) को स्थापना।
+Causes  (कारणहरू)
+Long-term Causes | दीर्घकालीन कारणहरू
+•	Autocratic rule of Tsar Nicholas II — no democracy.  |  जार निकोलस द्वितीयको निरंकुश शासन — कुनै लोकतन्त्र छैन।
+•	Feudal land system — peasants (serfs) had no land rights.  |  सामन्ती भूमि प्रणाली — किसान (सर्फ) मा कुनै भूमि अधिकार छैन।
+•	Industrial workers exploited — long hours, low wages, no rights.  |  औद्योगिक मजदुरहरूको शोषण — लामो काम, न्यून ज्याला, कुनै अधिकार छैन।
+•	Influence of Marxist ideas (Karl Marx's Communist Manifesto, 1848).  |  मार्क्सवादी विचारहरूको प्रभाव (कार्ल मार्क्सको कम्युनिस्ट घोषणापत्र, १८४८)।
+Immediate Causes | तत्कालीन कारणहरू
+•	Bloody Sunday (1905) — Tsar's troops massacred peaceful protesters.  |  रगतिलो आइतबार (१९०५) — जारका सैनिकले शान्तिपूर्ण प्रदर्शनकारीको नरसंहार।
+•	Russia's massive losses in World War I (1914–17) — 2 million soldiers dead.  |  प्रथम विश्वयुद्धमा रुसको ठूलो क्षति (१९१४–१७) — २० लाख सैनिक मृत।
+•	Severe food shortages in Petrograd (St. Petersburg) in winter 1917.  |  सन् १९१७ को जाडोमा पेत्रोग्राडमा भीषण खाद्यान्न अभाव।
+•	Influence of Rasputin over Tsarina — undermined government credibility.  |  रासपुटिनको जारिनामाथि प्रभाव — सरकारको विश्वसनीयता कमजोर पार्यो।
+Key Events  (मुख्य घटनाहरू)
+Date | मिति
+Event | घटना
+Outcome | नतिजा
+March 1917
+February Revolution | फेब्रुअरी क्रान्ति
+Tsar Nicholas II abdicated | जार पदत्याग
+March 1917
+Provisional Government formed
+Kerensky led; kept Russia in WW1 | केरेन्स्की नेतृत्व
+April 1917
+Lenin returned from exile
+April Theses — 'All power to Soviets' | सोभियतमा सत्ता
+Nov 1917
+October Revolution (Bolshevik coup)
+Provisional Govt overthrown | सरकार पतन
+1918
+Treaty of Brest-Litovsk
+Russia left WW1 | रुस युद्धबाट बाहिरियो
+1918–21
+Russian Civil War
+Red Army (Bolsheviks) won | रातो सेनाको जित
+1922
+USSR established
+World's first communist state | पहिलो कम्युनिस्ट राज्य
+1924
+Lenin died; Stalin rose to power
+Stalinist era began | स्टालिनको युग
+Results  (परिणाम)
+•	End of 300-year Romanov (Tsar) dynasty in Russia.  |  रुसमा ३०० वर्षे रोमानोभ (जार) वंशको अन्त्य।
+•	Establishment of USSR — world's first communist/socialist state.  |  USSR को स्थापना — विश्वको पहिलो कम्युनिस्ट/समाजवादी राज्य।
+•	Land redistributed to peasants; factories nationalised.  |  किसानलाई जमिन पुनर्वितरण; कारखाना राष्ट्रियकरण।
+•	Inspired communist movements worldwide — China (1949), Cuba (1959), Vietnam, Korea.  |  विश्वव्यापी कम्युनिस्ट आन्दोलनहरूलाई प्रेरणा — चीन (१९४९), क्युबा (१९५९), भियतनाम, कोरिया।
+•	Cold War between USA (capitalism) and USSR (communism) began — lasted till 1991.  |  अमेरिका (पुँजीवाद) र USSR (कम्युनिजम) बीच शीतयुद्ध सुरु — १९९१ सम्म चल्यो।
+•	Comintern (Communist International) formed to spread revolution globally.  |  विश्वभर क्रान्ति फैलाउन कमिन्टर्न (कम्युनिस्ट इन्टरनेशनल) गठन।
+6. WORLD WAR I (1914–1918)  (प्रथम विश्वयुद्ध)
+Quick Facts  (द्रुत तथ्यहरू)
+Aspect
+Details | विवरण
+Duration
+1914–1918 (4 years | ४ वर्ष)
+Alliances
+Allied Powers vs Central Powers
+Allied Powers
+Britain, France, Russia, Italy (1915), USA (1917)
+ब्रिटेन, फ्रान्स, रुस, इटाली, अमेरिका
+Central Powers
+Germany, Austria-Hungary, Ottoman Empire, Bulgaria
+जर्मनी, अस्ट्रिया-हंगेरी, ओटोमन साम्राज्य
+Trigger
+Assassination of Archduke Franz Ferdinand
+आर्कड्युक फ्रान्ज फर्डिनान्डको हत्या
+Place of trigger
+Sarajevo, Bosnia (28 June 1914)
+सराजेभो, बोस्निया
+Deaths
+~20 million (military + civilian)
+~२ करोड मृत्यु
+Ended by
+Treaty of Versailles (28 June 1919)
+भर्साइको सन्धि
+Causes  (कारणहरू)
+MAIN Acronym: MAIN | मुख्य संक्षिप्त: MAIN
+•	M — Militarism: European powers built massive armies and navies.  |  M — सैन्यवाद: युरोपेली शक्तिहरूले विशाल सेना र नौसेना बनाए।
+•	A — Alliance System: Triple Alliance (Germany, Austria-Hungary, Italy) vs Triple Entente (Britain, France, Russia).  |  A — गठबन्धन प्रणाली: ट्रिपल एलायन्स बनाम ट्रिपल एन्टेन्टे।
+•	I — Imperialism: Competition for colonies in Africa and Asia caused tensions.  |  I — साम्राज्यवाद: अफ्रिका र एशियामा उपनिवेशका लागि प्रतिस्पर्धाले तनाव उत्पन्न गर्यो।
+•	N — Nationalism: Balkan nationalism (Pan-Slavism), desire for self-determination.  |  N — राष्ट्रवाद: बाल्कन राष्ट्रवाद (पान-स्लाभिजम), आत्मनिर्णयको इच्छा।
+•	Immediate cause: Assassination of Archduke Franz Ferdinand of Austria-Hungary by Gavrilo Princip (Serbian nationalist) on 28 June 1914.  |  तत्कालीन कारण: अस्ट्रिया-हंगेरीका आर्कड्युक फ्रान्ज फर्डिनान्डको हत्या गाभ्रिलो प्रिन्सिप (सर्बियाली राष्ट्रवादी) द्वारा २८ जुन १९१४।
+Key Events  (मुख्य घटनाहरू)
+•	July 28, 1914 — Austria-Hungary declared war on Serbia.  |  २८ जुलाई १९१४ — अस्ट्रिया-हंगेरीले सर्बियाविरुद्ध युद्ध घोषणा गर्यो।
+•	Schlieffen Plan — Germany's plan to fight two-front war (France first, then Russia).  |  श्लिफेन योजना — जर्मनीको दुई-मोर्चे युद्ध योजना (पहिले फ्रान्स, त्यसपछि रुस)।
+•	Trench warfare on Western Front — bloody, static war for years.  |  पश्चिम मोर्चामा खाल्डो युद्ध — वर्षौंसम्म रक्तपातपूर्ण, स्थिर युद्ध।
+•	Battle of the Marne (1914) — Germany's advance stopped.  |  मार्नको युद्ध (१९१४) — जर्मनीको अग्रगमन रोकियो।
+•	Battle of Verdun (1916) — 700,000 casualties; longest battle of WW1.  |  भर्डनको युद्ध (१९१६) — ७ लाख हताहत; प्रथम विश्वयुद्धको सबैभन्दा लामो युद्ध।
+•	USA entered war (April 1917) after unrestricted German submarine warfare.  |  अमेरिका युद्धमा प्रवेश (अप्रिल १९१७) जर्मन पनडुब्बी युद्धपछि।
+•	Russia left war after October Revolution — Treaty of Brest-Litovsk (1918).  |  अक्टोबर क्रान्तिपछि रुस युद्धबाट बाहिरियो — ब्रेस्ट-लिटोभस्क सन्धि (१९१८)।
+•	Armistice signed: 11 November 1918 (11th hour, 11th day, 11th month).  |  युद्धविराम: ११ नोभेम्बर १९१८ (११ बजे, ११ औँ दिन, ११ औँ महिना)।
+Results  (परिणाम)
+•	Treaty of Versailles (1919) — Germany humiliated; war guilt clause (Article 231).  |  भर्साइको सन्धि (१९१९) — जर्मनी अपमानित; युद्ध दोष धारा (धारा २३१)।
+•	Germany lost 13% territory, 10% population, all colonies, paid heavy reparations.  |  जर्मनीले १३% भूभाग, १०% जनसंख्या, सबै उपनिवेश गुमायो, भारी क्षतिपूर्ति तिर्यो।
+•	Ottoman Empire dissolved — new nations created (Turkey, Iraq, Syria, Palestine).  |  ओटोमन साम्राज्य विघटन — नयाँ राष्ट्रहरू बने (टर्की, इराक, सिरिया, फिलिस्तिन)।
+•	League of Nations formed (1920) — first international peace organisation.  |  राष्ट्रसंघ गठन (१९२०) — पहिलो अन्तर्राष्ट्रिय शान्ति संगठन।
+•	Austro-Hungarian and Ottoman empires collapsed; new nations emerged.  |  अस्ट्रो-हंगेरियन र ओटोमन साम्राज्य ढल्यो; नयाँ राष्ट्रहरू उदए।
+•	Economic devastation in Europe — set stage for rise of fascism and WWII.  |  युरोपमा आर्थिक विनाश — फासिवाद र द्वितीय विश्वयुद्धको लागि पृष्ठभूमि तयार।
+7. WORLD WAR II (1939–1945)  (द्वितीय विश्वयुद्ध)
+Quick Facts  (द्रुत तथ्यहरू)
+Aspect
+Details | विवरण
+Duration
+1939–1945 (6 years | ६ वर्ष)
+Sides
+Allies vs Axis Powers
+Allied Powers
+USA, UK, France, USSR, China
+अमेरिका, ब्रिटेन, फ्रान्स, USSR, चीन
+Axis Powers
+Germany, Italy, Japan
+जर्मनी, इटाली, जापान
+Start
+Germany invaded Poland — 1 Sept 1939
+जर्मनीले पोल्यान्डमाथि आक्रमण — १ सेप्टेम्बर १९३९
+Deaths
+~70–85 million (deadliest war in history)
+~७–८.५ करोड (इतिहासको सबैभन्दा घातक युद्ध)
+Holocaust
+~6 million Jews killed by Nazis
+~६० लाख यहुदीको नाजीद्वारा हत्या
+Ended (Europe)
+8 May 1945 (VE Day)
+८ मे १९४५ (VE दिन)
+Ended (Pacific)
+15 Aug 1945 (VJ Day) — Japan surrender
+१५ अगस्त १९४५ — जापानको आत्मसमर्पण
+Causes  (कारणहरू)
+Long-term Causes | दीर्घकालीन कारणहरू
+•	Harsh Treaty of Versailles (1919) humiliated Germany — bred resentment.  |  भर्साइको कठोर सन्धि (१९१९) ले जर्मनीलाई अपमानित गर्यो — घृणा जन्म्यो।
+•	Great Depression (1929–39) — economic misery made extremist parties popular.  |  महामन्दी (१९२९–३९) — आर्थिक दुर्दशाले चरमपन्थी दलहरू लोकप्रिय बनाए।
+•	Rise of fascism: Adolf Hitler (Germany), Benito Mussolini (Italy), Tojo (Japan).  |  फासिवादको उदय: एडोल्फ हिटलर (जर्मनी), बेनिटो मुसोलिनी (इटाली), टोजो (जापान)।
+•	Failure of appeasement policy — League of Nations too weak to stop aggression.  |  तुष्टिकरण नीतिको असफलता — राष्ट्रसंघ आक्रमकता रोक्न अत्यन्त कमजोर।
+•	Hitler's expansionist ideology — Lebensraum ('living space') for Germans.  |  हिटलरको विस्तारवादी विचारधारा — जर्मनहरूका लागि लेबेन्स्राउम ('जीवन स्थान')।
+Immediate Cause | तत्कालीन कारण
+•	Germany invaded Poland on 1 September 1939 — Britain and France declared war on Germany.  |  जर्मनीले १ सेप्टेम्बर १९३९ मा पोल्यान्डमाथि आक्रमण — ब्रिटेन र फ्रान्सले जर्मनीविरुद्ध युद्ध घोषणा।
+Key Events  (मुख्य घटनाहरू)
+Date | मिति
+Event | घटना
+Significance | महत्त्व
+Sept 1939
+Germany invaded Poland | पोल्यान्डमाथि आक्रमण
+WW2 begins | WW2 सुरु
+June 1940
+Fall of France | फ्रान्सको पतन
+Germany occupied France | जर्मनीले फ्रान्स कब्जा
+1940
+Battle of Britain
+RAF defeated Luftwaffe | ब्रिटेनले जर्मनी रोक्यो
+June 1941
+Operation Barbarossa
+Germany invaded USSR | जर्मनीले USSR मा आक्रमण
+Dec 1941
+Pearl Harbor attacked by Japan
+USA entered WW2 | अमेरिका युद्धमा प्रवेश
+1942
+Battle of Stalingrad begins
+Turning point — Germany defeated | जर्मनी पराजित
+June 1944
+D-Day (Normandy landings)
+Allied invasion of Europe | सहयोगीको युरोप प्रवेश
+Apr 1945
+Hitler committed suicide
+Berlin fell to Allies | बर्लिन पतन
+8 May 1945
+VE Day — Germany surrendered
+War ended in Europe | युरोपमा युद्ध अन्त्य
+6 Aug 1945
+Atomic bomb on Hiroshima
+First nuclear weapon in war | पहिलो परमाणु बम
+9 Aug 1945
+Atomic bomb on Nagasaki
+Japan surrendered (15 Aug) | जापानको आत्मसमर्पण
+Results  (परिणाम)
+•	~70–85 million dead — worst human catastrophe in history.  |  ~७–८.५ करोड मृत — इतिहासको सबैभन्दा ठूलो मानव विपत्ति।
+•	United Nations (UN) founded in 1945 to maintain world peace.  |  विश्व शान्ति कायम राख्न संयुक्त राष्ट्रसंघ (UN) सन् १९४५ मा स्थापित।
+•	USA and USSR emerged as superpowers — Cold War began.  |  अमेरिका र USSR महाशक्ति बने — शीतयुद्ध सुरु।
+•	Decolonisation wave — Asian and African nations gained independence.  |  उपनिवेशमुक्तिको लहर — एशियाली र अफ्रिकी राष्ट्रहरूले स्वतन्त्रता पाए।
+•	State of Israel created (1948) — Jewish homeland after Holocaust.  |  इजरायल राज्य निर्माण (१९४८) — होलोकास्टपछि यहुदी मातृभूमि।
+•	Marshall Plan (USA) helped rebuild Western Europe.  |  मार्शल योजना (अमेरिका) ले पश्चिम युरोपको पुनर्निर्माणमा मदत गर्यो।
+•	Germany divided into West Germany (democratic) and East Germany (communist).  |  जर्मनी विभाजित — पश्चिम जर्मनी (लोकतान्त्रिक) र पूर्व जर्मनी (कम्युनिस्ट)।
+•	Nuclear arms race — Manhattan Project, Hiroshima & Nagasaki changed warfare forever.  |  परमाणु हतियार दौड — म्यान्हट्टन परियोजना, हिरोशिमा र नागासाकीले युद्धको प्रकृति सधैँका लागि बदल्यो।
+8. INDIAN INDEPENDENCE MOVEMENT (1857–1947)  (भारतीय स्वतन्त्रता सङ्ग्राम)
+Overview  (परिचय)
+•	India was under British colonial rule for ~200 years (1757–1947).  |  भारत लगभग २०० वर्षसम्म ब्रिटिश औपनिवेशिक शासनमा थियो (१७५७–१९४७)।
+•	Independence achieved on 15 August 1947.  |  स्वतन्त्रता १५ अगस्त १९४७ मा प्राप्त।
+•	Led by Indian National Congress (INC) founded 1885.  |  भारतीय राष्ट्रिय काङ्ग्रेस (INC) को नेतृत्वमा — स्थापना १८८५।
+•	Key leaders: Mahatma Gandhi, Jawaharlal Nehru, Subhas Chandra Bose, B.R. Ambedkar, Bal Gangadhar Tilak.  |  प्रमुख नेताहरू: महात्मा गान्धी, जवाहरलाल नेहरू, सुभाष चन्द्र बोस, बी.आर. अम्बेडकर, बाल गंगाधर तिलक।
+Causes / Background  (कारणहरू / पृष्ठभूमि)
+•	Battle of Plassey (1757) — British East India Company defeated Nawab of Bengal.  |  प्लासीको युद्ध (१७५७) — ब्रिटिश ईस्ट इन्डिया कम्पनीले बंगालका नवाबलाई पराजित गर्यो।
+•	Economic exploitation — drain of wealth from India to Britain.  |  आर्थिक शोषण — भारतबाट ब्रिटेनमा सम्पत्तिको निकासी।
+•	Racial discrimination — Indians treated as second-class in their own country.  |  नस्लीय भेदभाव — भारतीयहरूलाई आफ्नै देशमा दोस्रो दर्जाको व्यवहार।
+•	High taxes, deindustrialisation of Indian handicrafts.  |  उच्च कर, भारतीय हस्तकलाको उद्योग विनाश।
+•	Partition of Bengal (1905) by Lord Curzon outraged Indians.  |  लर्ड कर्जनद्वारा बंगाल विभाजन (१९०५) ले भारतीयहरूलाई क्रोधित बनायो।
+Major Events  (प्रमुख घटनाहरू)
+Date | मिति
+Event | घटना
+Significance | महत्त्व
+1857
+Sepoy Mutiny (First War of Independence) | सिपाही विद्रोह
+First major revolt; East India Co. rule ended | पहिलो ठूलो विद्रोह
+1885
+Indian National Congress founded | INC स्थापना
+Political platform for independence | राजनीतिक मञ्च
+1905
+Partition of Bengal | बंगाल विभाजन
+Swadeshi Movement began | स्वदेशी आन्दोलन
+1906
+Muslim League founded | मुस्लिम लिग स्थापना
+Led to partition eventually | विभाजनको बीज
+1915
+Gandhi returned to India from South Africa
+Gandhi era of mass movements began | जनआन्दोलनको युग
+1919
+Jallianwala Bagh Massacre | जलियाँवाला बाग नरसंहार
+379+ killed; outrage against British | ब्रिटिशविरोधी आक्रोश
+1920–22
+Non-Cooperation Movement | असहयोग आन्दोलन
+Mass civil disobedience | सामूहिक सविनय अवज्ञा
+1930
+Salt March / Dandi March | दाण्डी मार्च
+Gandhi's 241-mile march against salt tax | नुन करविरुद्ध
+1930–34
+Civil Disobedience Movement | सविनय अवज्ञा आन्दोलन
+Large-scale non-violent resistance | अहिंसात्मक प्रतिरोध
+1942
+Quit India Movement | भारत छोड आन्दोलन
+'Do or Die' — mass revolt | 'करो या मरो'
+1943–45
+Indian National Army (INA/Azad Hind Fauj)
+Subhas Bose led against British | बोसको नेतृत्व
+1946
+Royal Indian Navy Mutiny
+Military joined independence movement | सेनाको सहभागिता
+15 Aug 1947
+Independence & Partition
+India & Pakistan created | भारत र पाकिस्तान निर्माण
+Gandhi's Methods (Satyagraha)  (गान्धीको अहिंसक तरिका (सत्याग्रह))
+•	Satyagraha — 'Truth force' or non-violent resistance (developed in South Africa).  |  सत्याग्रह — 'सत्यको बल' वा अहिंसक प्रतिरोध (दक्षिण अफ्रिकामा विकसित)।
+•	Civil Disobedience — refusing to follow unjust British laws.  |  सविनय अवज्ञा — अन्यायी ब्रिटिश कानुन मान्न अस्वीकार।
+•	Non-Cooperation — boycott of British goods, courts, schools.  |  असहयोग — ब्रिटिश सामान, अदालत, विद्यालयको बहिष्कार।
+•	Hartal (strikes) and fasts as protest tools.  |  हड्ताल र अनशन विरोधको हतियारको रूपमा।
+•	Spinning (Charkha) — economic independence, promotion of Swadeshi.  |  चर्खा — आर्थिक स्वतन्त्रता, स्वदेशी प्रवर्द्धन।
+Other Key Leaders  (अन्य प्रमुख नेताहरू)
+Leader | नेता
+Contribution | योगदान
+Bal Gangadhar Tilak (तिलक)
+'Swaraj is my birthright' — mass mobilisation
+Gopal Krishna Gokhale
+Moderate leader; Gandhi's political guru
+Bhagat Singh (भगत सिंह)
+Revolutionary; hanged 1931 — inspired youth
+Subhas Chandra Bose (बोस)
+INA; 'Give me blood, I'll give freedom'
+B.R. Ambedkar (अम्बेडकर)
+Champion of Dalits; drafted Indian Constitution
+Sardar Vallabhbhai Patel
+Iron Man; unified 565 princely states
+Maulana Abul Kalam Azad
+Muslim leader of INC; opposed partition
+Results  (परिणाम)
+•	India became independent on 15 August 1947 — Nehru became first PM.  |  भारत १५ अगस्त १९४७ मा स्वतन्त्र — नेहरू पहिलो प्रधानमन्त्री बने।
+•	Partition — Pakistan (Muslim majority) created as separate nation.  |  विभाजन — पाकिस्तान (मुस्लिम बहुल) छुट्टै राष्ट्रको रूपमा निर्माण।
+•	~1–2 million killed in communal violence during partition.  |  विभाजनको दौरान साम्प्रदायिक हिंसामा ~१–२ करोड मृत्यु।
+•	~10–15 million people displaced — largest migration in history.  |  ~१–१.५ करोड जनता विस्थापित — इतिहासको सबैभन्दा ठूलो बसाइसराइ।
+•	Gandhi assassinated by Nathuram Godse on 30 January 1948.  |  गान्धीको हत्या नाथुराम गोडसेद्वारा ३० जनवरी १९४८।
+•	Indian Constitution adopted on 26 November 1949; effective 26 January 1950 (Republic Day).  |  भारतीय संविधान २६ नोभेम्बर १९४९ मा अंगीकार; २६ जनवरी १९५० देखि लागू (गणतन्त्र दिन)।
+•	Inspired independence movements in Africa, Southeast Asia and worldwide.  |  अफ्रिका, दक्षिणपूर्व एशिया र विश्वव्यापी स्वतन्त्रता आन्दोलनहरूलाई प्रेरणा।
+•	Nepal's own political consciousness and 1951 democracy movement influenced by Indian example.  |  नेपालको राजनीतिक चेतना र १९५१ को प्रजातन्त्र आन्दोलन भारतीय उदाहरणबाट प्रभावित।
+QUICK REVISION — ALL EVENTS AT A GLANCE
+द्रुत पुनरावलोकन — सबै घटनाहरू एकैचोटि
+Event | घटना
+Date | मिति
+Key Fact | मुख्य तथ्य
+Magna Carta | म्याग्नाकार्टा
+15 June 1215
+Rule of Law; King John; 63 clauses | कानुनको शासन
+Industrial Revolution | औद्योगिक क्रान्ति
+1760–1840
+Began in Britain; Steam engine (Watt) | ब्रिटेनमा सुरु
+French Revolution | फ्रेन्च क्रान्ति
+1789–1799
+Storming Bastille; Liberty, Equality, Fraternity
+American Independence | अमेरिकी स्वतन्त्रता
+4 July 1776
+Declaration of Independence; George Washington
+Russian Revolution | रुसी क्रान्ति
+Feb & Oct 1917
+Lenin; Bolsheviks; USSR formed | सोभियत संघ
+World War I | प्रथम विश्वयुद्ध
+1914–1918
+Treaty of Versailles; ~20 million dead
+World War II | द्वितीय विश्वयुद्ध
+1939–1945
+Holocaust; Hiroshima; UN formed | ~70–85M dead
+Indian Independence | भारतीय स्वतन्त्रता
+15 Aug 1947
+Gandhi; Nehru; Partition; INC | विभाजन
+KEY PERSONALITIES | प्रमुख व्यक्तित्वहरू
+Person | व्यक्ति
+Event | घटना
+Role | भूमिका
+King John (राजा जोन)
+Magna Carta 1215
+Signed Magna Carta under pressure | दबाबमा हस्ताक्षर
+James Watt (जेम्स वाट)
+Industrial Revolution
+Invented practical steam engine (1769) | वाष्प इन्जिन
+Louis XVI (लुई सोह्रौँ)
+French Revolution
+Executed by guillotine 1793 | मृत्युदण्ड
+Robespierre
+French Revolution
+Led Reign of Terror | आतंकको राज
+Napoleon Bonaparte
+Post-French Revolution
+Consolidated and spread revolution | क्रान्ति प्रसार
+Thomas Jefferson
+American Independence
+Drafted Declaration of Independence | घोषणापत्र
+George Washington
+American Independence
+First President of USA | पहिलो राष्ट्रपति
+Lenin (लेनिन)
+Russian Revolution
+Led Bolshevik Revolution; founded USSR
+Karl Marx (मार्क्स)
+Communism
+Communist Manifesto 1848 | कम्युनिस्ट घोषणापत्र
+Archduke Franz Ferdinand
+World War I
+Assassination triggered WW1 | हत्याले WW1 सुरु
+Adolf Hitler (हिटलर)
+World War II
+Nazi Germany; Holocaust; invaded Poland
+Winston Churchill
+World War II
+British PM; led Allied resistance | सहयोगी नेतृत्व
+Franklin Roosevelt
+World War II
+US President; Allied leadership
+Mahatma Gandhi (गान्धी)
+Indian Independence
+Satyagraha; Non-violence; 'Father of Nation'
+Jawaharlal Nehru (नेहरू)
+Indian Independence
+First PM of India (1947) | पहिलो प्रधानमन्त्री
+Subhas Chandra Bose
+Indian Independence
+Indian National Army (INA) | आजाद हिन्द फौज
+Bhagat Singh (भगत सिंह)
+Indian Independence
+Revolutionary martyr; hanged 1931 | शहीद
+— END OF NOTES — लोकसेवा आयोग — विश्वको इतिहास —
