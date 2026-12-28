@@ -1,14 +1,14 @@
 Chapter 1.6 — Social and Cultural Aspects of Nepal
 Nepal is one of the most culturally diverse
-countries in the world. It is home to 125 castes
-and ethnic groups, 123 spoken languages, and
-followers of multiple religions. This
-extraordinary diversity is a hallmark of Nepali
-national identity.
+countries in the world. According to the Census
+2021, it is home to 146 castes and ethnic groups,
+124 mother tongues, and followers of multiple
+religions. This extraordinary diversity is a
+hallmark of Nepali national identity.
 नेपाल विश्वका सबैभन्दा सांस्कृतिक रूपमा विविध देशहरूमध्ये एक
-हो। यहाँ १२५ जात/जनजाति, १२३ भाषाहरू र विभिन्न धर्मका
-अनुयायीहरू छन्। यो असाधारण विविधता नेपाली राष्ट्रिय पहिचानको
-विशेषता हो।
+हो। जनगणना २०७८ अनुसार यहाँ १४६ जात/जनजाति, १२४ मातृभाषा र
+विभिन्न धर्मका अनुयायीहरू छन्। यो असाधारण विविधता नेपाली
+राष्ट्रिय पहिचानको विशेषता हो।
 1.6.1 Customs, Traditions, Norms,
 Values, Religions, Ethnicity,
 Languages, Cultures, Arts,
@@ -22,44 +22,53 @@ declared by the Constitution of Nepal 2015
 largest share of the population, followed by
 Buddhism, Islam, Kirat, Christianity, Prakriti,
 and Bon. Nepal was officially a Hindu Kingdom
-until 2008.
+until 2006 (2063 B.S.), when the House of
+Representatives declared it a secular state.
 नेपालको संविधान २०७२ अनुसार नेपाल एक बहुधार्मिक,
 धर्मनिरपेक्ष राज्य हो। बहुसंख्यक जनसंख्या हिन्दू धर्म मान्छ,
 त्यसपछि बौद्ध, इस्लाम, किरात, ईसाई, प्रकृति र बोन धर्म छन्।
-नेपाल २००८ सम्म आधिकारिक रूपमा हिन्दू राज्य थियो।
+नेपाल २०६३ सम्म आधिकारिक रूपमा हिन्दू राज्य थियो।
 Religion — Key Facts (Census 2021) धर्म — मुख्य तथ्यहरू (जनगणना २०७८)
 Hinduism — 81.19% of population हिन्दू — ८१.१९% जनसंख्या
 Buddhism — 8.21% बौद्ध — ८.२१%
-Islam — 4.21% इस्लाम — ४.२१%
-Kirat — 3.03% किरात — ३.०३%
+Islam — 5.09% इस्लाम — ५.०९%
+Kirat — 3.17% किरात — ३.१७%
 Christianity — 1.76% ईसाई — १.७६%
-Prakriti / Bon / Others — remaining % प्रकृति/बोन/अन्य — बाँकी प्रतिशत
-Exam Tip: Nepal declared itself a secular state
-in 2007 (2063 B.S.) — NOT when the republic
-was declared.
-परीक्षा सुझाव: नेपालले धर्मनिरपेक्ष राज्य घोषणा गरेको वर्ष
-२०६३ (२००७) हो — गणतन्त्र घोषणासँग भ्रमित नगर्नुस्।
+Prakriti 0.35%, Bon 0.23% प्रकृति ०.३५%, बोन ०.२३%
+Exam Tip: Nepal was declared a secular state on
+Jestha 4, 2063 B.S. (2006 AD) — NOT when the
+republic was declared in 2008.
+परीक्षा सुझाव: नेपालले धर्मनिरपेक्ष राज्य घोषणा गरेको मिति
+२०६३ जेठ ४ (सन् २००६) हो — गणतन्त्र घोषणा (२०६५) सँग भ्रमित नगर्नुस्।
 B. Ethnicity / Castes  जाति तथा जनजाति
-According to the Census 2021, Nepal has 125
-caste and ethnic groups. These are broadly
+According to the Census 2021, Nepal has 146
+caste and ethnic groups (125 reported earlier plus
+17 newly listed in 2021). These are broadly
 classified as: Hill/Mountain Janajati, Terai
 Janajati, Hill Brahmin-Chhetri, Terai Madhesi,
 Dalit, and others. The National Foundation for
 Development of Indigenous Nationalities
 (NFDIN) officially lists 59 indigenous
 nationalities (Adivasi Janajati).
-Major Ethnic Groups by Population (2021) Chhetri — largest group (16.6%) Brahmin (Hill) — second largest (12.2%) Magar, Tharu, Tamang, Newar — major Janajati Yadav — largest Madhesi community 59 officially recognised Adivasi Janajati C. Languages  According to the Census 2021, 123 languages
+Major Ethnic Groups by Population (2021)
+• Chhetri — largest group (16.45%)
+• Brahmin (Hill) — second largest (11.29%)
+• Magar, Tharu, Tamang, Newar — major Janajati
+• Yadav — largest Madhesi community
+• 59 officially recognised Adivasi Janajati
+C. Languages / भाषा
+According to the Census 2021, 124 mother tongues
 are spoken in Nepal. Nepali (written in
 Devanagari script) is the official language of
 the Government. All mother tongues are
 national languages as per the Constitution of
 Nepal 2015.
 • Nepali — official/lingua franca, spoken by
-~44.6% as mother tongue
-• Maithili — 11.7% (2nd most spoken)
-• Bhojpuri — 5.98%
-• Tharu — 5.77%
-• Tamang — 5.11%
+44.86% as mother tongue
+• Maithili — 11.05% (2nd most spoken)
+• Bhojpuri — 6.24%
+• Tharu — 5.88%
+• Tamang — 4.88%
 • Script: Devanagari is used for Nepali,
 Maithili, and several others
 Exam Tip: The Constitution of Nepal 2072
@@ -68,26 +77,26 @@ all the mother tongues spoken in Nepal. Article 7
 says: Nepali in Devanagari script shall be the
 official language.
 D. Customs, Traditions & Values
-जनगणना २०७८ अनुसार नेपालमा १२५ जाति तथा जनजाति छन्।
-यिनलाई पहाडी/हिमाली जनजाति, तराई जनजाति, पहाडी
-ब्राह्मण-क्षेत्री, मधेसी, दलित र अन्यमा वर्गीकरण गरिन्छ।
-आदिवासी जनजाति उत्थान राष्ट्रिय प्रतिष्ठानले ५९ आदिवासी
-जनजाति सूचीबद्ध गरेको छ।
+जनगणना २०७८ अनुसार नेपालमा १४६ जाति तथा जनजाति छन्
+(यसअघि सूचीबद्ध १२५ र २०७८ मा नयाँ थप १७)। यिनलाई पहाडी/हिमाली
+जनजाति, तराई जनजाति, पहाडी ब्राह्मण-क्षेत्री, मधेसी, दलित र
+अन्यमा वर्गीकरण गरिन्छ। आदिवासी जनजाति उत्थान राष्ट्रिय
+प्रतिष्ठानले ५९ आदिवासी जनजाति सूचीबद्ध गरेको छ।
 प्रमुख जनजाति समूह (२०७८)
-क्षेत्री — सबैभन्दा ठूलो समूह (१६.६%)
-ब्राह्मण (पहाड) — दोस्रो (१२.२%)
+क्षेत्री — सबैभन्दा ठूलो समूह (१६.४५%)
+ब्राह्मण (पहाड) — दोस्रो (११.२९%)
 मगर, थारू, तामाङ, नेवार — प्रमुख जनजाति
 यादव — सबैभन्दा ठूलो मधेसी समुदाय
 ५९ आधिकारिक आदिवासी जनजाति
 भाषा
-जनगणना २०७८ अनुसार नेपालमा १२३ भाषाहरू बोलिन्छन्। नेपाली
+जनगणना २०७८ अनुसार नेपालमा १२४ मातृभाषा बोलिन्छन्। नेपाली
 (देवनागरी लिपिमा लेखिने) सरकारको सरकारी भाषा हो। नेपालको
 संविधान २०७२ अनुसार सबै मातृभाषाहरू राष्ट्रिय भाषाहरू हुन्।
-नेपाली — ४४.६% मातृभाषा (सबैभन्दा धेरै)
-मैथिली — ११.७% (दोस्रो)
-भोजपुरी — ५.९८%
-थारू — ५.७७%
-तामाङ — ५.११%
+नेपाली — ४४.८६% मातृभाषा (सबैभन्दा धेरै)
+मैथिली — ११.०५% (दोस्रो)
+भोजपुरी — ६.२४%
+थारू — ५.८८%
+तामाङ — ४.८८%
 लिपि: नेपाली, मैथिली लगायतका भाषाहरूमा देवनागरी प्रयोग
 हुन्छ
 परीक्षा सुझाव: संविधानको धारा ६ — नेपालमा बोलिने सबै
@@ -101,8 +110,9 @@ Puja), hospitality (Atithi Devo Bhava),
 community solidarity, and harmony with
 nature. Practices vary significantly across
 caste, ethnic, and geographic lines.
-• Dashain — the biggest festival (10 days);
-tika and jamara from elders
+• Dashain — the biggest festival (15 days;
+main celebrations over 10 days); tika and jamara
+from elders
 • Tihar — festival of lights; 5-day celebration
 • Chhath — major Terai festival worshipping
 Sun god
@@ -131,7 +141,7 @@ literature
 रीतिरिवाजहरूको विविध परम्परा छ। ज्येष्ठको सम्मान, आतिथ्य
 (अतिथि देवो भव), सामुदायिक एकता र प्रकृतिसँग सामञ्जस्य
 मुख्य मूल्यहरू हुन्।
-दशैं — सबैभन्दा ठूलो चाड (१० दिन); टीका र जमरा
+दशैं — सबैभन्दा ठूलो चाड (१५ दिन; मुख्य उत्सव १० दिन); टीका र जमरा
 तिहार — दीपावली; ५ दिने उत्सव
 छठ — सूर्य उपासनाको तराईको प्रमुख चाड
 इन्द्रजात्रा — काठमाडौं उपत्यकाको नेवारी पर्व
@@ -159,7 +169,7 @@ generations. UNESCO classifies heritage into
 two broad types: Tangible and Intangible.
 सांस्कृतिक सम्पदा भनेको विगत पुस्ताहरूबाट विरासतमा प्राप्त
 भौतिक वस्तु तथा अभौतिक विशेषताहरू हुन्। युनेस्कोले सम्पदालाई
-मूर्त  र अमूर्त  दुई प्रकारमा
+मूर्त (Tangible) र अमूर्त (Intangible) दुई प्रकारमा
 वर्गीकरण गर्छ।
 Types of Heritage सम्पदाका प्रकारहरू
 Tangible – Movable: coins, manuscripts,
@@ -176,11 +186,11 @@ Natural Heritage: landscapes, biodiversity sites
 (e.g. Sagarmatha, Chitwan)
 प्राकृतिक सम्पदा: भूदृश्य, जैविक विविधता स्थल
 UNESCO World Heritage Sites in Nepal नेपालका युनेस्को विश्व सम्पदा स्थलहरू
-Nepal has 10 UNESCO World Heritage Sites —
-7 Cultural and 3 Natural.
-नेपालमा १० युनेस्को विश्व सम्पदा स्थलहरू छन् — ७ सांस्कृतिक र
-३ प्राकृतिक।
-Cultural Heritage Sites (7) सांस्कृतिक सम्पदा स्थलहरू (७)
+Nepal has 4 UNESCO World Heritage Sites —
+2 Cultural and 2 Natural.
+नेपालमा ४ युनेस्को विश्व सम्पदा स्थलहरू छन् — २ सांस्कृतिक र
+२ प्राकृतिक।
+Cultural Heritage Sites (2) सांस्कृतिक सम्पदा स्थलहरू (२)
 1. Kathmandu Valley (1979) — includes 7
 monument zones: Hanuman Dhoka, Patan
 Durbar, Bhaktapur Durbar, Swayambhunath,
@@ -189,17 +199,16 @@ Boudhanath, Pashupatinath, Changu Narayan
 पाटन दरबार, भक्तपुर दरबार, स्वयम्भूनाथ, बौद्धनाथ, पशुपतिनाथ,
 चाँगु नारायण
 2. Lumbini — Birthplace of Lord Buddha (1997) २. लुम्बिनी — गौतम बुद्धको जन्मस्थल (१९९७)
-Natural Heritage Sites (3) प्राकृतिक सम्पदा स्थलहरू (३)
+Natural Heritage Sites (2) प्राकृतिक सम्पदा स्थलहरू (२)
 1. Sagarmatha National Park (1979) — includes
 Mt. Everest (8,848.86 m)
 १. सगरमाथा राष्ट्रिय निकुञ्ज (१९७९) — सगरमाथा (८,८४८.८६ मि.)
 सहित
-2. Royal Chitwan National Park (1984) —
+2. Chitwan National Park (1984) —
 one-horned rhinoceros, Bengal tiger
 २. चितवन राष्ट्रिय निकुञ्ज (१९८४) — एक सिङ्गे गैंडा, बंगाल बाघ
-3. Kanchenjunga Conservation Area (2023) —
-newest addition
-३. कञ्चनजंघा संरक्षण क्षेत्र (२०२३) — सबैभन्दा नयाँ थप
+Note: Kanchenjunga Conservation Area is on Nepal's tentative list and has not been inscribed as a World Heritage Site.
+नोट: कञ्चनजंघा संरक्षण क्षेत्र नेपालको अस्थायी सूचीमा छ; यो अहिलेसम्म विश्व सम्पदा स्थल घोषित भएको छैन।
 Importance of Cultural Heritage: It fosters
 national identity and unity, promotes tourism
 (a major economic driver), provides historical

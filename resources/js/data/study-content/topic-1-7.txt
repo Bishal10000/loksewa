@@ -60,7 +60,7 @@ goats
 Hetauda Industrial Estate — largest in Nepal हेटौंडा औद्योगिक क्षेत्र — नेपालमा सबैभन्दा ठूलो
 Special Economic Zones (SEZ) — established to
 attract FDI
-विशेष आर्थिक क्षेत्र  — प्रत्यक्ष वैदेशिक लगानी आकर्षण
+विशेष आर्थिक क्षेत्र (SEZ) — प्रत्यक्ष वैदेशिक लगानी आकर्षण
 Cottage industry — crafts, thangka, pottery,
 metal work
 कुटीर उद्योग — शिल्पकला, थाङ्का, माटोकाम, धातुकाम
@@ -85,12 +85,11 @@ Largest export destination: India, then USA,
 Germany
 सबैभन्दा ठूलो निर्यात गन्तव्य: भारत, त्यसपछि अमेरिका, जर्मनी
 Top export: Carpet and Pashmina शीर्ष निर्यात: गलैंचा र पस्मिना
-Top import: Petroleum products (from India via
-शीर्ष आयात: पेट्रोलियम पदार्थ (भारतबाट  मार्फत)
-IOC)
+Top import: Petroleum products (from India via IOC)
+शीर्ष आयात: पेट्रोलियम पदार्थ (भारतबाट IOC मार्फत)
 Trade Agreement: SAFTA, BIMSTEC, bilateral with
 India
-व्यापार सम्झौता: , , भारतसँग द्विपक्षीय
+व्यापार सम्झौता: SAFTA, BIMSTEC, भारतसँग द्विपक्षीय
 D. Tourism  पर्यटन
 Tourism is one of Nepal's most important
 economic sectors, contributing about 7-8% to
@@ -125,7 +124,7 @@ Pokhara — tourism capital; gateway to
 Annapurna
 पोखरा — पर्यटन राजधानी; अन्नपूर्णाको प्रवेशद्वार
 Lumbini — Buddhist pilgrimage site (UNESCO) लुम्बिनी — बौद्ध धर्मका अनुयायीहरूको तीर्थस्थल (युनेस्को)
-Nepal Tourism Board (NTB) — promotes tourism नेपाल पर्यटन बोर्ड  — पर्यटन प्रवर्द्धनकर्ता
+Nepal Tourism Board (NTB) — promotes tourism नेपाल पर्यटन बोर्ड (NTB) — पर्यटन प्रवर्द्धनकर्ता
 E. Transportation  यातायात
 Nepal's transportation network includes road,
 air, and limited rail connectivity. The Terai has
@@ -139,9 +138,9 @@ Road: Total road length ~30,000 km (including
 14,000 km black-topped)
 सडक: कुल सडक लम्बाइ ~३०,००० किमी (१४,००० किमी कालोपत्रे
 सहित)
-Prithvi Highway — major East-West road linking
+Prithvi Highway — major highway linking
 Kathmandu & Pokhara
-पृथ्वी राजमार्ग — काठमाडौं र पोखरालाई जोड्ने प्रमुख सडक
+पृथ्वी राजमार्ग — काठमाडौं र पोखरालाई जोड्ने प्रमुख राजमार्ग
 Tribhuvan International Airport — only
 international airport (Kathmandu)
 त्रिभुवन अन्तर्राष्ट्रिय विमानस्थल — एकमात्र अन्तर्राष्ट्रिय
@@ -171,12 +170,12 @@ cards exceed population)
 1951)
 • Gorkhapatra — oldest running newspaper
 (est. 1901)
-नेपाल टेलिकम  र  दुई प्रमुख दूरसञ्चार
+नेपाल टेलिकम (NT) र Ncell दुई प्रमुख दूरसञ्चार
 सेवाप्रदायक
-मोबाइल पहुँच दर — १३०% भन्दा बढी ( कार्ड
+मोबाइल पहुँच दर — १३०% भन्दा बढी (SIM कार्ड
 जनसंख्याभन्दा धेरै)
 इन्टरनेट पहुँच — लगभग ५०%+ (२०२३)
-नेपाल टेलिभिजन  — सरकारी प्रसारक (स्थापना
+नेपाल टेलिभिजन (NTV) — सरकारी प्रसारक (स्थापना
 १९८५)
 रेडियो नेपाल — सबैभन्दा पुरानो प्रसारक (स्थापना १९५१)
 गोरखापत्र — सबैभन्दा पुरानो चलिरहेको पत्रिका (स्थापना
@@ -214,39 +213,41 @@ Health Coverage
 लक्ष्य
 H. Electricity & Hydropower
 विद्युत र जलविद्युत
-Nepal has immense hydropower potential
-estimated at approximately 83,000 MW
-technically feasible and 42,000 MW
-economically viable. Currently, only about
-2,800 MW is installed capacity. Hydropower is
+Nepal has immense hydropower potential:
+about 83,000 MW theoretical, about 43,000 MW
+technically feasible, and about 42,000 MW
+economically viable. As of 2025, installed
+hydropower capacity is about 3,250 MW (total
+electricity capacity about 3,420 MW). Hydropower is
 Nepal's most promising development sector
 and a key driver of future economic growth.
-नेपालमा अनुमानित ८३,००० मेगावाट प्राविधिक रूपमा सम्भव र
-४२,००० मेगावाट आर्थिक रूपमा व्यावहारिक जलविद्युत क्षमता
-छ। हाल करिब २,८०० मेगावाट स्थापित क्षमता छ। जलविद्युत
+नेपालमा अनुमानित ८३,००० मेगावाट सैद्धान्तिक, करिब ४३,०००
+मेगावाट प्राविधिक रूपमा सम्भव र करिब ४२,००० मेगावाट आर्थिक
+रूपमा व्यावहारिक जलविद्युत क्षमता छ। सन् २०२५ सम्म करिब
+३,२५० मेगावाट स्थापित जलविद्युत क्षमता छ (कुल विद्युत क्षमता
+करिब ३,४२० मेगावाट)। जलविद्युत
 नेपालको सबैभन्दा आशाजनक विकास क्षेत्र हो।
 Major Hydropower Projects प्रमुख जलविद्युत आयोजनाहरू
 Kulekhani I (60 MW) — first reservoir-based
 project (1982)
-कुलेखानी  (६० मेगावाट) — पहिलो जलाशय आधारित (१९८२)
+कुलेखानी I (६० मेगावाट) — पहिलो जलाशय आधारित (१९८२)
 Kali Gandaki A (144 MW) — largest run-of-river
 project
-कालीगण्डकी  (१४४ मेगावाट) — सबैभन्दा ठूलो नदी प्रवाह
+कालीगण्डकी A (१४४ मेगावाट) — सबैभन्दा ठूलो नदी प्रवाह
 Upper Tamakoshi (456 MW) — largest
 operational project
 माथिल्लो तामाकोशी (४५६ मेगावाट) — सबैभन्दा ठूलो सञ्चालनमा
 Arun III (900 MW) — under construction, Satluj Jal
 Vidyut Nigam (India)
-अरुण  (९०० मेगावाट) — निर्माणाधीन, सतलुज जल विद्युत निगम
+अरुण III (९०० मेगावाट) — निर्माणाधीन, सतलज जल विद्युत निगम
 (भारत)
 Lower Arun (669 MW) — under construction तल्लो अरुण (६६९ मेगावाट) — निर्माणाधीन
 NEA — Nepal Electricity Authority (state utility)  — नेपाल विद्युत प्राधिकरण (सरकारी संस्था)
 Nepal exports electricity to India via Power Trade
 Agreement (PTA)
-नेपाल विद्युत व्यापार सम्झौता  मार्फत भारतमा बिजुली निर्यात
+नेपाल विद्युत व्यापार सम्झौता (PTA) मार्फत भारतमा बिजुली निर्यात
 गर्छ
-I. Development Planning (
-) विकास योजना
+I. Development Planning (NPC) विकास योजना
 Nepal follows a Five-Year Plan model for
 development planning. The 16th Five-Year Plan
 (2024-2029) is currently in effect. The National
@@ -255,19 +256,16 @@ monitors national development plans. Nepal
 aims to graduate from LDC status by 2026.
 नेपालले विकास योजनाका लागि पञ्चवर्षीय योजना ढाँचा
 अपनाउँछ। हाल १६औं पञ्चवर्षीय योजना (२०२४-२०२९) लागू छ।
-राष्ट्रिय योजना आयोग  ले राष्ट्रिय विकास योजना तर्जुमा र
-अनुगमन गर्छ। नेपाल सन् २०२६ सम्ममा  सूचीबाट स्नातक हुने
+राष्ट्रिय योजना आयोग (NPC) ले राष्ट्रिय विकास योजना तर्जुमा र
+अनुगमन गर्छ। नेपाल सन् २०२६ सम्ममा LDC सूचीबाट स्नातक हुने
 लक्ष्यमा छ।
 Development Planning Milestones विकास योजनाका मुख्य माइलस्टोनहरू
-1st Five-Year Plan: 2013-2017 B.S. (1956-1961
-पहिलो पञ्चवर्षीय योजना: २०१३-२०१७ (१९५६-१९६१)
-AD)
-16th Five-Year Plan: 2024-2029 (current) SDGs — Sustainable Development Goals (17
-goals, 2030 target)
-National Planning Commission (NPC) — headed
-by Prime Minister
-LDC Graduation target: 2026 (UN General
-Assembly approved)
+Milestone / माइलस्टोन | Date or detail / मिति वा विवरण
+1st Five-Year Plan / पहिलो पञ्चवर्षीय योजना | 2013–2017 B.S. (1956–1961 AD) / २०१३–२०१७ BS (१९५६–१९६१ AD)
+16th Five-Year Plan / १६औं पञ्चवर्षीय योजना | 2024–2029 (current) / २०२४–२०२९ (वर्तमान)
+SDGs / दिगो विकास लक्ष्य | 17 goals; 2030 target / १७ लक्ष्य; सन् २०३० लक्ष्य
+National Planning Commission (NPC) / राष्ट्रिय योजना आयोग | Headed by the Prime Minister / प्रधानमन्त्री अध्यक्ष
+LDC Graduation target / अति कम विकसित मुलुकबाट स्तरोन्नतिको लक्ष्य | 2026 (UN General Assembly approved) / २०२६ (संयुक्त राष्ट्र महासभाबाट स्वीकृत)
 Exam Tip: Nepal started its First Five-Year Plan
 in 2013 B.S. (1956 AD). Nepal's LDC graduation
 target is 2026. The Upper Tamakoshi project
@@ -275,32 +273,32 @@ target is 2026. The Upper Tamakoshi project
 hydropower plant. Kulekhani was Nepal's first
 reservoir-type hydropower project.
 Quick Summary — Topics 1.6 & 1.7
-• Nepal: 125 castes, 123 languages, 10
-UNESCO sites (7 cultural + 3 natural)
-• Secular state since 2007 | Constitution 2015 |
-Republic since 2008
-• Economy: Agriculture ~24% GDP |
+• Nepal: 146 castes/ethnic groups, 124 mother
+tongues, 4 UNESCO sites (2 cultural + 2 natural)
+• Secular state since 2006 (2063 BS); Constitution
+2015; Republic since 2008
+• Economy: Agriculture ~24% GDP;
 Hydropower potential ~83,000 MW
-• Tourism: 8 of 14 highest peaks | Everest first
+• Tourism: 8 of 14 highest peaks; Everest first
 summited 1953
-• LDC graduation target: 2026 | 16th Five-Year
+• LDC graduation target: 2026; 16th Five-Year
 Plan: 2024–2029
-१६औं पञ्चवर्षीय योजना: २०२४-२०२९ (वर्तमान)
-दिगो विकास लक्ष्य  — १७ लक्ष्यहरू, सन् २०३० लक्ष्य
-राष्ट्रिय योजना आयोग  — प्रधानमन्त्री अध्यक्ष
-स्नातक लक्ष्य: सन् २०२६ ( साधारण सभाबाट स्वीकृत)
+• १६औं पञ्चवर्षीय योजना: २०२४-२०२९ (वर्तमान)
+• दिगो विकास लक्ष्य (SDGs) — १७ लक्ष्यहरू, सन् २०३० लक्ष्य
+• राष्ट्रिय योजना आयोग (NPC) — प्रधानमन्त्री अध्यक्ष
+• LDC स्नातक लक्ष्य: सन् २०२६ (संयुक्त राष्ट्र महासभाबाट स्वीकृत)
 परीक्षा सुझाव: पहिलो पञ्चवर्षीय योजना २०१३ सालमा (सन्
-१९५६) सुरु भयो।  स्नातक लक्ष्य सन् २०२६। माथिल्लो
-तामाकोशी (४५६ ) नेपालको सबैभन्दा ठूलो सञ्चालित जलविद्युत
+१९५६) सुरु भयो। LDC स्नातक लक्ष्य सन् २०२६। माथिल्लो
+तामाकोशी (४५६ MW) नेपालको सबैभन्दा ठूलो सञ्चालित जलविद्युत
 आयोजना। कुलेखानी नेपालको पहिलो जलाशय आधारित जलविद्युत
 आयोजना।
 संक्षिप्त सार — विषय १.६ र १.७
-नेपाल: १२५ जाति, १२३ भाषा, १० युनेस्को स्थल (७ सांस्कृतिक +
-३ प्राकृतिक)
-धर्मनिरपेक्ष राज्य २०६३ देखि | संविधान २०७२ | गणतन्त्र
+• नेपाल: १४६ जाति/जनजाति, १२४ मातृभाषा, ४ युनेस्को स्थल
+(२ सांस्कृतिक + २ प्राकृतिक)
+• धर्मनिरपेक्ष राज्य २०६३ देखि; संविधान २०७२; गणतन्त्र
 २०६५ देखि
-अर्थव्यवस्था: कृषि ~२४% | जलविद्युत क्षमता ~८३,०००
+• अर्थव्यवस्था: कृषि ~२४%; जलविद्युत क्षमता ~८३,०००
 मेगावाट
-पर्यटन: १४ मध्ये ८ सर्वोच्च शिखर | सगरमाथा आरोहण १९५३
-स्नातक लक्ष्य: २०२६ | १६औं पञ्चवर्षीय योजना:
+• पर्यटन: १४ मध्ये ८ सर्वोच्च शिखर; सगरमाथा आरोहण १९५३
+• स्नातक लक्ष्य: २०२६; १६औं पञ्चवर्षीय योजना:
 २०२४-२०२९

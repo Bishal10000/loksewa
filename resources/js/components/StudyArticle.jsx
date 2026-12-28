@@ -1,9 +1,17 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ChevronRight, List } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ChevronRight, List } from 'lucide-react';
 import StudyNoteContent from './StudyNoteContent';
 
-export default function StudyArticle({ title, description, breadcrumbs, sections, children }) {
+export default function StudyArticle({
+  title,
+  description,
+  breadcrumbs,
+  sections,
+  storageKey,
+  topicNavigation,
+  children,
+}) {
   return (
     <main style={{ backgroundColor: '#0A0E1A', color: '#F9FAFB' }} className="min-h-screen py-10 sm:py-12">
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
@@ -96,7 +104,10 @@ export default function StudyArticle({ title, description, breadcrumbs, sections
                     </p>
                   ))}
                   {section.contentText && (
-                    <StudyNoteContent content={section.contentText} />
+                    <StudyNoteContent
+                      content={section.contentText}
+                      noteKey={storageKey ? `${storageKey}-${section.id}` : section.id}
+                    />
                   )}
                   {section.subsections?.map((subsection) => (
                     <div key={subsection.title} className="mt-6">
@@ -128,6 +139,38 @@ export default function StudyArticle({ title, description, breadcrumbs, sections
           </>
         )}
         {children}
+
+        {topicNavigation?.examSlug &&
+          (topicNavigation.previous || topicNavigation.next) && (
+          <nav aria-label="Previous and next topic" className="study-topic-nav">
+            {topicNavigation.previous ? (
+              <Link
+                to={`/notes/${topicNavigation.examSlug}/${topicNavigation.previous.slug}`}
+                className="study-topic-nav-link"
+              >
+                <span>
+                  <ArrowLeft size={15} />
+                  Previous topic
+                </span>
+                <strong>{topicNavigation.previous.title}</strong>
+              </Link>
+            ) : (
+              <span aria-hidden="true" />
+            )}
+            {topicNavigation.next ? (
+              <Link
+                to={`/notes/${topicNavigation.examSlug}/${topicNavigation.next.slug}`}
+                className="study-topic-nav-link is-next"
+              >
+                <span>
+                  Next topic
+                  <ArrowRight size={15} />
+                </span>
+                <strong>{topicNavigation.next.title}</strong>
+              </Link>
+            ) : null}
+          </nav>
+        )}
       </div>
     </main>
   );

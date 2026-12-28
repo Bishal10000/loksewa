@@ -28,6 +28,10 @@ export default function StudyNotePage() {
   const loadContent = note ? noteContentLoaders[note.id] : null;
 
   useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [examSlug, noteSlug]);
+
+  useEffect(() => {
     if (!note || !loadContent) {
       return undefined;
     }
@@ -81,6 +85,13 @@ export default function StudyNotePage() {
       contentText: loadContent ? contentState.text : section.contentText,
     }))
     : [];
+  const examNotes = studyNotes.filter((item) => item.examSlugs.includes(examSlug));
+  const noteIndex = examNotes.findIndex((item) => item.id === note.id);
+  const topicNavigation = {
+    examSlug,
+    previous: noteIndex > 0 ? examNotes[noteIndex - 1] : null,
+    next: noteIndex >= 0 && noteIndex < examNotes.length - 1 ? examNotes[noteIndex + 1] : null,
+  };
 
   return (
     <StudyArticle
@@ -92,6 +103,8 @@ export default function StudyNotePage() {
         { label: note.title },
       ]}
       sections={sections}
+      storageKey={note.id}
+      topicNavigation={topicNavigation}
     >
       {contentStatus === 'loading' && (
         <p role="status" style={{ color: '#9CA3AF' }} className="mt-5 text-sm">

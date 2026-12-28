@@ -1,8 +1,8 @@
 1.4 – WORLD HISTORY
 १.४ – विश्वको इतिहास
-Loksewa Aayog — Bilingual Study Notes (English | Nepali)
-Topics: Magna Carta | Industrial Revolution | French Revolution | American Independence | Russian/October Revolution | World War I & II | Indian Independence Movement
-HOW TO USE: Each section gives the English fact first, followed by the Nepali translation in italics after the | symbol. Key dates, causes, and results are given in table form for quick revision.
+Loksewa Aayog — Bilingual Study Notes (English and Nepali)
+Topics: Magna Carta; Industrial Revolution; French Revolution; American Independence; Russian/October Revolution; World War I & II; Indian Independence Movement
+HOW TO USE: Each section gives the English fact first, followed by its Nepali translation. Key dates, causes, and results are given in tables for quick revision.
 1. MAGNA CARTA (1215 AD)  (म्याग्नाकार्टा)
 Overview  (परिचय)
 •	Magna Carta means 'Great Charter' in Latin.  |  म्याग्नाकार्टा लातिन भाषामा 'महान घोषणापत्र' भन्ने अर्थ राख्छ।
@@ -27,27 +27,13 @@ Results / Significance  (परिणाम / महत्त्व)
 •	Inspired future democratic documents: US Constitution, French Declaration of Rights.  |  भावी लोकतान्त्रिक दस्तावेजहरूलाई प्रेरित गर्यो: अमेरिकी संविधान, फ्रान्सेली अधिकार घोषणा।
 •	Habeas Corpus Act 1679 and Bill of Rights 1689 were built on Magna Carta.  |  हेबियस कर्पस ऐन १६७९ र अधिकारपत्र १६८९ म्याग्नाकार्टामाथि निर्मित छन्।
 •	Universal human rights concept traces back to Magna Carta.  |  विश्वव्यापी मानव अधिकार अवधारणाको मूल म्याग्नाकार्टासम्म पुग्छ।
-Aspect | पक्ष
-English
-Nepali
-Date
-15 June 1215 AD
-सन् १२१५, जुन १५
-Signed by
-King John of England
-इङ्ल्यान्डका राजा जोन
-Place
-Runnymede, England
-रन्नीमिड, इङ्ल्यान्ड
-Clauses
-63 clauses
-६३ धाराहरू
-Significance
-First constitutional document
-पहिलो संवैधानिक दस्तावेज
-Key principle
-Rule of Law
-कानुनको शासन
+Aspect / पक्ष | English | नेपाली
+Date / मिति | 15 June 1215 AD | सन् १२१५, जुन १५
+Signed by / हस्ताक्षरकर्ता | King John of England | इङ्ल्यान्डका राजा जोन
+Place / स्थान | Runnymede, England | रन्नीमिड, इङ्ल्यान्ड
+Clauses / धारा | 63 clauses | ६३ धाराहरू
+Significance / महत्त्व | First constitutional document | पहिलो संवैधानिक दस्तावेज
+Key principle / मुख्य सिद्धान्त | Rule of Law | कानुनको शासन
 2. INDUSTRIAL REVOLUTION  (औद्योगिक क्रान्ति)
 Overview  (परिचय)
 •	Period: Late 18th to early 19th century (1760–1840 approximately).  |  कालखण्ड: १८ औँ शताब्दीको उत्तरार्ध देखि १९ औँको पूर्वार्ध (लगभग १७६०–१८४०)।
@@ -58,35 +44,19 @@ Causes  (कारणहरू)
 •	Agricultural Revolution in Britain increased food production, freed labour.  |  ब्रिटेनमा कृषि क्रान्तिले खाद्यान्न उत्पादन बढायो, श्रमशक्ति मुक्त भयो।
 •	Availability of coal and iron ore (natural resources) in England.  |  इङ्ल्यान्डमा कोइला र फलाम उपलब्ध (प्राकृतिक स्रोत)।
 •	Colonial empire provided raw materials and markets for goods.  |  औपनिवेशिक साम्राज्यले कच्चा माल र बजार प्रदान गर्यो।
-•	Invention of steam engine by James Watt (1769) — key catalyst.  |  जेम्स वाटद्वारा वाष्प इन्जिनको आविष्कार (१७६९) — मुख्य उत्प्रेरक।
+•	James Watt's improved steam engine (separate condenser, 1769) — key catalyst.  |  जेम्स वाटद्वारा वाष्प इन्जिनमा महत्त्वपूर्ण सुधार (अलग कन्डेन्सर, १७६९) — मुख्य उत्प्रेरक।
 •	Enclosure Movement drove rural people to cities as industrial labour.  |  एन्क्लोजर आन्दोलनले ग्रामीण जनतालाई सहरतिर धकेल्यो।
 •	Scientific revolution and spirit of invention/innovation.  |  वैज्ञानिक क्रान्ति र आविष्कारको भावना।
 •	Political stability and property rights protection in Britain.  |  ब्रिटेनमा राजनीतिक स्थिरता र सम्पत्ति अधिकारको सुरक्षा।
 Key Inventions & Events  (प्रमुख आविष्कार र घटनाहरू)
-Invention
-Inventor
-Year | वर्ष
-Steam Engine (वाष्प इन्जिन)
-James Watt (जेम्स वाट)
-1769
-Spinning Jenny (स्पिनिङ जेनी)
-James Hargreaves (जेम्स हार्ग्रिभ्स)
-1764
-Water Frame (वाटर फ्रेम)
-Richard Arkwright
-1769
-Power Loom (पावर लुम)
-Edmund Cartwright
-1785
-Steam Locomotive (रेलगाडी)
-George Stephenson
-1814
-Telegraph (टेलिग्राफ)
-Samuel Morse
-1837
-Cotton Gin (कटन जिन)
-Eli Whitney (USA)
-1793
+Invention / आविष्कार | Inventor / आविष्कारक | Year / वर्ष
+Improved Steam Engine (सुधारिएको वाष्प इन्जिन) | James Watt (जेम्स वाट) | 1769
+Spinning Jenny (स्पिनिङ जेनी) | James Hargreaves (जेम्स हार्ग्रिभ्स) | 1764
+Water Frame (वाटर फ्रेम) | Richard Arkwright | 1769
+Power Loom (पावर लुम) | Edmund Cartwright | 1785
+Steam Locomotive (रेलगाडी) | George Stephenson | 1814
+Telegraph (टेलिग्राफ) | Samuel Morse | 1837
+Cotton Gin (कटन जिन) | Eli Whitney (USA) | 1793
 •	First textile factory established in Cromford, England (1771) by Arkwright.  |  पहिलो वस्त्र कारखाना क्रम्फोर्ड, इङ्ल्यान्डमा (१७७१) आर्कराइटद्वारा।
 •	Railway era began with Stephenson's Rocket (1829).  |  स्टेफेन्सनको रकेटसँग रेलवे युग सुरु (१८२९)।
 •	Factory system replaced the cottage/putting-out system.  |  कारखाना प्रणालीले घरेलु/आउटसोर्स प्रणाली प्रतिस्थापन गर्यो।
@@ -118,36 +88,16 @@ Social Causes | सामाजिक कारणहरू
 •	Enlightenment ideas of Voltaire, Rousseau, Montesquieu spread.  |  भोल्टेयर, रुसो, मन्टेस्क्युका ज्ञानोदय विचारहरू फैलिए।
 •	Influence of American Revolution (1776) inspired French people.  |  अमेरिकी क्रान्ति (१७७६) को प्रभावले फ्रेन्च जनतालाई प्रेरित गर्यो।
 Key Events  (मुख्य घटनाहरू)
-Date | मिति
-Event | घटना
-Significance | महत्त्व
-May 1789
-Estates-General convened | इस्टेट्स-जेनरल बोलाइयो
-First meeting in 175 years | १७५ वर्षमा पहिलो बैठक
-June 1789
-Third Estate formed National Assembly | राष्ट्रिय सभा गठन
-Declared themselves sovereign | सार्वभौम घोषणा
-14 July 1789
-Storming of Bastille | बास्टिल आक्रमण
-Symbol of revolution; Bastille Day | क्रान्तिको प्रतीक
-Aug 1789
-Declaration of Rights of Man | मानव अधिकार घोषणा
-Liberty, equality, property rights | स्वतन्त्रता, समानता
-1791
-Constitutional monarchy established | संवैधानिक राजतन्त्र
-Limited king's power | राजाको शक्ति सीमित
-1792
-First French Republic declared | पहिलो फ्रेन्च गणतन्त्र
-End of monarchy | राजतन्त्र अन्त्य
-Jan 1793
-Louis XVI executed by guillotine | राजा लुई मृत्युदण्ड
-Reign of Terror began | आतंकको राज सुरु
-1793–94
-Reign of Terror (Robespierre) | रोब्सपियरको आतंक
-40,000+ executed | ४०,०००+ मृत्युदण्ड
-1799
-Napoleon Bonaparte's coup | नेपोलियनको सत्ता कब्जा
-End of Revolution | क्रान्तिको अन्त्य
+Date / मिति | Event / घटना | Significance / महत्त्व
+May 1789 | Estates-General convened / इस्टेट्स-जेनरल बोलाइयो | First meeting in 175 years / १७५ वर्षमा पहिलो बैठक
+June 1789 | Third Estate formed the National Assembly / तेस्रो एस्टेटले राष्ट्रिय सभा गठन गर्‍यो | Declared themselves sovereign / आफूलाई सार्वभौम घोषणा गरे
+14 July 1789 | Storming of the Bastille / बास्टिल आक्रमण | Symbol of the revolution; Bastille Day / क्रान्तिको प्रतीक
+Aug 1789 | Declaration of the Rights of Man / मानव अधिकार घोषणा | Liberty, equality, property rights / स्वतन्त्रता, समानता, सम्पत्ति अधिकार
+1791 | Constitutional monarchy established / संवैधानिक राजतन्त्र स्थापना | Limited the king's power / राजाको शक्ति सीमित
+1792 | First French Republic declared / पहिलो फ्रेन्च गणतन्त्र घोषणा | End of monarchy / राजतन्त्रको अन्त्य
+Jan 1793 | Louis XVI executed by guillotine / राजा लुईको गिलोटिनद्वारा मृत्युदण्ड | Reign of Terror began / आतंकको शासन सुरु
+1793–94 | Reign of Terror under Robespierre / रोब्सपियरको आतंक | Tens of thousands killed / हजारौं मारिए
+1799 | Napoleon Bonaparte's coup / नेपोलियन बोनापार्टको सत्ता कब्जा | End of the Revolution / क्रान्तिको अन्त्य
 Results / Significance  (परिणाम / महत्त्व)
 •	End of feudalism and absolute monarchy in France.  |  फ्रान्समा सामन्तवाद र निरपेक्ष राजतन्त्रको अन्त्य।
 •	Declaration of Rights of Man and Citizen — foundation of human rights.  |  मानव र नागरिक अधिकारको घोषणा — मानव अधिकारको आधार।
@@ -200,33 +150,15 @@ Immediate Causes | तत्कालीन कारणहरू
 •	Severe food shortages in Petrograd (St. Petersburg) in winter 1917.  |  सन् १९१७ को जाडोमा पेत्रोग्राडमा भीषण खाद्यान्न अभाव।
 •	Influence of Rasputin over Tsarina — undermined government credibility.  |  रासपुटिनको जारिनामाथि प्रभाव — सरकारको विश्वसनीयता कमजोर पार्यो।
 Key Events  (मुख्य घटनाहरू)
-Date | मिति
-Event | घटना
-Outcome | नतिजा
-March 1917
-February Revolution | फेब्रुअरी क्रान्ति
-Tsar Nicholas II abdicated | जार पदत्याग
-March 1917
-Provisional Government formed
-Kerensky led; kept Russia in WW1 | केरेन्स्की नेतृत्व
-April 1917
-Lenin returned from exile
-April Theses — 'All power to Soviets' | सोभियतमा सत्ता
-Nov 1917
-October Revolution (Bolshevik coup)
-Provisional Govt overthrown | सरकार पतन
-1918
-Treaty of Brest-Litovsk
-Russia left WW1 | रुस युद्धबाट बाहिरियो
-1918–21
-Russian Civil War
-Red Army (Bolsheviks) won | रातो सेनाको जित
-1922
-USSR established
-World's first communist state | पहिलो कम्युनिस्ट राज्य
-1924
-Lenin died; Stalin rose to power
-Stalinist era began | स्टालिनको युग
+Date / मिति | Event / घटना | Outcome / नतिजा
+March 1917 | February Revolution / फेब्रुअरी क्रान्ति | Tsar Nicholas II abdicated / जार निकोलस द्वितीयले पदत्याग गरे
+March 1917 | Provisional Government formed / अन्तरिम सरकार गठन | Kerensky led; Russia remained in WWI / केरेन्स्कीको नेतृत्व; रुस प्रथम विश्वयुद्धमा रह्यो
+April 1917 | Lenin returned from exile / लेनिन निर्वासनबाट फर्के | April Theses: “All power to the Soviets” / अप्रिल थेसिस: “सबै सत्ता सोभियतलाई”
+Nov 1917 | October Revolution (Bolshevik coup) / अक्टोबर क्रान्ति (बोल्शेभिक विद्रोह) | Provisional Government overthrown / अन्तरिम सरकार पतन
+1918 | Treaty of Brest-Litovsk / ब्रेस्ट-लिटोभस्क सन्धि | Russia left WWI / रुस प्रथम विश्वयुद्धबाट बाहिरियो
+1918–21 | Russian Civil War / रुसी गृहयुद्ध | Red Army (Bolsheviks) won / रेड आर्मी (बोल्शेभिक) विजयी
+1922 | USSR established / USSR स्थापना | World's first communist state / विश्वको पहिलो कम्युनिस्ट राज्य
+1924 | Lenin died; Stalin rose to power / लेनिनको मृत्यु; स्टालिन सत्तामा आए | Stalinist era began / स्टालिन युग सुरु
 Results  (परिणाम)
 •	End of 300-year Romanov (Tsar) dynasty in Russia.  |  रुसमा ३०० वर्षे रोमानोभ (जार) वंशको अन्त्य।
 •	Establishment of USSR — world's first communist/socialist state.  |  USSR को स्थापना — विश्वको पहिलो कम्युनिस्ट/समाजवादी राज्य।
@@ -236,30 +168,15 @@ Results  (परिणाम)
 •	Comintern (Communist International) formed to spread revolution globally.  |  विश्वभर क्रान्ति फैलाउन कमिन्टर्न (कम्युनिस्ट इन्टरनेशनल) गठन।
 6. WORLD WAR I (1914–1918)  (प्रथम विश्वयुद्ध)
 Quick Facts  (द्रुत तथ्यहरू)
-Aspect
-Details | विवरण
-Duration
-1914–1918 (4 years | ४ वर्ष)
-Alliances
-Allied Powers vs Central Powers
-Allied Powers
-Britain, France, Russia, Italy (1915), USA (1917)
-ब्रिटेन, फ्रान्स, रुस, इटाली, अमेरिका
-Central Powers
-Germany, Austria-Hungary, Ottoman Empire, Bulgaria
-जर्मनी, अस्ट्रिया-हंगेरी, ओटोमन साम्राज्य
-Trigger
-Assassination of Archduke Franz Ferdinand
-आर्कड्युक फ्रान्ज फर्डिनान्डको हत्या
-Place of trigger
-Sarajevo, Bosnia (28 June 1914)
-सराजेभो, बोस्निया
-Deaths
-~20 million (military + civilian)
-~२ करोड मृत्यु
-Ended by
-Treaty of Versailles (28 June 1919)
-भर्साइको सन्धि
+Aspect / पक्ष | Details / विवरण
+Duration / अवधि | 1914–1918 (4 years / ४ वर्ष)
+Alliances / गठबन्धन | Allied Powers vs. Central Powers
+Allied Powers / सहयोगी शक्तिहरू | Britain, France, Russia, Italy (1915), USA (1917) / ब्रिटेन, फ्रान्स, रुस, इटाली, अमेरिका
+Central Powers / केन्द्रीय शक्तिहरू | Germany, Austria-Hungary, Ottoman Empire, Bulgaria / जर्मनी, अस्ट्रिया-हंगेरी, ओटोमन साम्राज्य, बुल्गेरिया
+Trigger / तत्कालीन कारण | Assassination of Archduke Franz Ferdinand / आर्कड्युक फ्रान्ज फर्डिनान्डको हत्या
+Place of trigger / घटनास्थल | Sarajevo, Bosnia (28 June 1914) / सराजेभो, बोस्निया (२८ जुन १९१४)
+Deaths / मृत्यु | ~20 million (military + civilian) / ~२ करोड
+Ended by / अन्त्य गर्ने सन्धि | Treaty of Versailles (28 June 1919) / भर्साइको सन्धि (२८ जुन १९१९)
 Causes  (कारणहरू)
 MAIN Acronym: MAIN | मुख्य संक्षिप्त: MAIN
 •	M — Militarism: European powers built massive armies and navies.  |  M — सैन्यवाद: युरोपेली शक्तिहरूले विशाल सेना र नौसेना बनाए।
@@ -285,33 +202,16 @@ Results  (परिणाम)
 •	Economic devastation in Europe — set stage for rise of fascism and WWII.  |  युरोपमा आर्थिक विनाश — फासिवाद र द्वितीय विश्वयुद्धको लागि पृष्ठभूमि तयार।
 7. WORLD WAR II (1939–1945)  (द्वितीय विश्वयुद्ध)
 Quick Facts  (द्रुत तथ्यहरू)
-Aspect
-Details | विवरण
-Duration
-1939–1945 (6 years | ६ वर्ष)
-Sides
-Allies vs Axis Powers
-Allied Powers
-USA, UK, France, USSR, China
-अमेरिका, ब्रिटेन, फ्रान्स, USSR, चीन
-Axis Powers
-Germany, Italy, Japan
-जर्मनी, इटाली, जापान
-Start
-Germany invaded Poland — 1 Sept 1939
-जर्मनीले पोल्यान्डमाथि आक्रमण — १ सेप्टेम्बर १९३९
-Deaths
-~70–85 million (deadliest war in history)
-~७–८.५ करोड (इतिहासको सबैभन्दा घातक युद्ध)
-Holocaust
-~6 million Jews killed by Nazis
-~६० लाख यहुदीको नाजीद्वारा हत्या
-Ended (Europe)
-8 May 1945 (VE Day)
-८ मे १९४५ (VE दिन)
-Ended (Pacific)
-15 Aug 1945 (VJ Day) — Japan surrender
-१५ अगस्त १९४५ — जापानको आत्मसमर्पण
+Aspect / पक्ष | Details / विवरण
+Duration / अवधि | 1939–1945 (6 years / ६ वर्ष)
+Sides / पक्षहरू | Allies vs. Axis Powers
+Allied Powers / सहयोगी शक्तिहरू | USA, UK, France, USSR, China / अमेरिका, ब्रिटेन, फ्रान्स, USSR, चीन
+Axis Powers / अक्ष शक्तिहरू | Germany, Italy, Japan / जर्मनी, इटाली, जापान
+Start / सुरुवात | Germany invaded Poland — 1 Sept 1939 / जर्मनीले पोल्यान्डमाथि आक्रमण — १ सेप्टेम्बर १९३९
+Deaths / मृत्यु | ~70–85 million (deadliest war in history) / ~७–८.५ करोड (इतिहासकै सबैभन्दा घातक युद्ध)
+Holocaust / होलोकास्ट | ~6 million Jews killed by Nazis / नाजीहरूले ~६० लाख यहुदीको हत्या गरे
+Ended (Europe) / युरोपमा अन्त्य | 8 May 1945 (VE Day) / ८ मे १९४५ (VE Day)
+Ended (Pacific) / प्रशान्त क्षेत्रमा अन्त्य | 15 Aug 1945 (VJ Day) — Japan surrendered / १५ अगस्ट १९४५ (VJ Day) — जापानले आत्मसमर्पण गर्‍यो
 Causes  (कारणहरू)
 Long-term Causes | दीर्घकालीन कारणहरू
 •	Harsh Treaty of Versailles (1919) humiliated Germany — bred resentment.  |  भर्साइको कठोर सन्धि (१९१९) ले जर्मनीलाई अपमानित गर्यो — घृणा जन्म्यो।
@@ -322,42 +222,18 @@ Long-term Causes | दीर्घकालीन कारणहरू
 Immediate Cause | तत्कालीन कारण
 •	Germany invaded Poland on 1 September 1939 — Britain and France declared war on Germany.  |  जर्मनीले १ सेप्टेम्बर १९३९ मा पोल्यान्डमाथि आक्रमण — ब्रिटेन र फ्रान्सले जर्मनीविरुद्ध युद्ध घोषणा।
 Key Events  (मुख्य घटनाहरू)
-Date | मिति
-Event | घटना
-Significance | महत्त्व
-Sept 1939
-Germany invaded Poland | पोल्यान्डमाथि आक्रमण
-WW2 begins | WW2 सुरु
-June 1940
-Fall of France | फ्रान्सको पतन
-Germany occupied France | जर्मनीले फ्रान्स कब्जा
-1940
-Battle of Britain
-RAF defeated Luftwaffe | ब्रिटेनले जर्मनी रोक्यो
-June 1941
-Operation Barbarossa
-Germany invaded USSR | जर्मनीले USSR मा आक्रमण
-Dec 1941
-Pearl Harbor attacked by Japan
-USA entered WW2 | अमेरिका युद्धमा प्रवेश
-1942
-Battle of Stalingrad begins
-Turning point — Germany defeated | जर्मनी पराजित
-June 1944
-D-Day (Normandy landings)
-Allied invasion of Europe | सहयोगीको युरोप प्रवेश
-Apr 1945
-Hitler committed suicide
-Berlin fell to Allies | बर्लिन पतन
-8 May 1945
-VE Day — Germany surrendered
-War ended in Europe | युरोपमा युद्ध अन्त्य
-6 Aug 1945
-Atomic bomb on Hiroshima
-First nuclear weapon in war | पहिलो परमाणु बम
-9 Aug 1945
-Atomic bomb on Nagasaki
-Japan surrendered (15 Aug) | जापानको आत्मसमर्पण
+Date / मिति | Event / घटना | Significance / महत्त्व
+Sept 1939 | Germany invaded Poland / जर्मनीले पोल्यान्डमाथि आक्रमण | WWII begins / द्वितीय विश्वयुद्ध सुरु
+June 1940 | Fall of France / फ्रान्सको पतन | Germany occupied France / जर्मनीले फ्रान्स कब्जा गर्‍यो
+1940 | Battle of Britain / ब्रिटेनको युद्ध | RAF defeated Luftwaffe / RAF ले लुफ्टवाफेलाई पराजित गर्‍यो
+June 1941 | Operation Barbarossa / अपरेशन बार्बारोसा | Germany invaded USSR / जर्मनीले USSR माथि आक्रमण गर्‍यो
+Dec 1941 | Japan attacked Pearl Harbor / जापानले पर्ल हार्बरमा आक्रमण गर्‍यो | USA entered WWII / अमेरिका दोस्रो विश्वयुद्धमा प्रवेश गर्‍यो
+1942 | Battle of Stalingrad began / स्टालिनग्रादको युद्ध सुरु | Turning point; Germany defeated / निर्णायक मोड; जर्मनी पराजित
+June 1944 | D-Day (Normandy landings) / डी-डे (नर्मन्डी अवतरण) | Allied invasion of Europe / सहयोगी सेनाको युरोप प्रवेश
+Apr 1945 | Hitler committed suicide / हिटलरले आत्महत्या गरे | Berlin fell to the Allies / बर्लिन सहयोगी सेनाको कब्जामा गयो
+8 May 1945 | VE Day — Germany surrendered / VE Day — जर्मनीले आत्मसमर्पण गर्‍यो | War ended in Europe / युरोपमा युद्ध अन्त्य
+6 Aug 1945 | Atomic bomb dropped on Hiroshima / हिरोशिमामा परमाणु बम खसालियो | First nuclear weapon used in war / युद्धमा पहिलो परमाणु हतियार प्रयोग
+9 Aug 1945 | Atomic bomb dropped on Nagasaki / नागासाकीमा परमाणु बम खसालियो | Japan surrendered (15 Aug) / जापानले आत्मसमर्पण गर्‍यो (१५ अगस्ट)
 Results  (परिणाम)
 •	~70–85 million dead — worst human catastrophe in history.  |  ~७–८.५ करोड मृत — इतिहासको सबैभन्दा ठूलो मानव विपत्ति।
 •	United Nations (UN) founded in 1945 to maintain world peace.  |  विश्व शान्ति कायम राख्न संयुक्त राष्ट्रसंघ (UN) सन् १९४५ मा स्थापित।
@@ -380,48 +256,20 @@ Causes / Background  (कारणहरू / पृष्ठभूमि)
 •	High taxes, deindustrialisation of Indian handicrafts.  |  उच्च कर, भारतीय हस्तकलाको उद्योग विनाश।
 •	Partition of Bengal (1905) by Lord Curzon outraged Indians.  |  लर्ड कर्जनद्वारा बंगाल विभाजन (१९०५) ले भारतीयहरूलाई क्रोधित बनायो।
 Major Events  (प्रमुख घटनाहरू)
-Date | मिति
-Event | घटना
-Significance | महत्त्व
-1857
-Sepoy Mutiny (First War of Independence) | सिपाही विद्रोह
-First major revolt; East India Co. rule ended | पहिलो ठूलो विद्रोह
-1885
-Indian National Congress founded | INC स्थापना
-Political platform for independence | राजनीतिक मञ्च
-1905
-Partition of Bengal | बंगाल विभाजन
-Swadeshi Movement began | स्वदेशी आन्दोलन
-1906
-Muslim League founded | मुस्लिम लिग स्थापना
-Led to partition eventually | विभाजनको बीज
-1915
-Gandhi returned to India from South Africa
-Gandhi era of mass movements began | जनआन्दोलनको युग
-1919
-Jallianwala Bagh Massacre | जलियाँवाला बाग नरसंहार
-379+ killed; outrage against British | ब्रिटिशविरोधी आक्रोश
-1920–22
-Non-Cooperation Movement | असहयोग आन्दोलन
-Mass civil disobedience | सामूहिक सविनय अवज्ञा
-1930
-Salt March / Dandi March | दाण्डी मार्च
-Gandhi's 241-mile march against salt tax | नुन करविरुद्ध
-1930–34
-Civil Disobedience Movement | सविनय अवज्ञा आन्दोलन
-Large-scale non-violent resistance | अहिंसात्मक प्रतिरोध
-1942
-Quit India Movement | भारत छोड आन्दोलन
-'Do or Die' — mass revolt | 'करो या मरो'
-1943–45
-Indian National Army (INA/Azad Hind Fauj)
-Subhas Bose led against British | बोसको नेतृत्व
-1946
-Royal Indian Navy Mutiny
-Military joined independence movement | सेनाको सहभागिता
-15 Aug 1947
-Independence & Partition
-India & Pakistan created | भारत र पाकिस्तान निर्माण
+Date / मिति | Event / घटना | Significance / महत्त्व
+1857 | Sepoy Mutiny (First War of Independence) / सिपाही विद्रोह | First major revolt; East India Company rule ended / पहिलो ठूलो विद्रोह; ईस्ट इण्डिया कम्पनीको शासन अन्त्य
+1885 | Indian National Congress founded / भारतीय राष्ट्रिय काङ्ग्रेस स्थापना | Political platform for independence / स्वतन्त्रताका लागि राजनीतिक मञ्च
+1905 | Partition of Bengal / बंगाल विभाजन | Swadeshi Movement began / स्वदेशी आन्दोलन सुरु
+1906 | Muslim League founded / मुस्लिम लिग स्थापना | Eventually led to partition / अन्ततः विभाजनको आधार बन्यो
+1915 | Gandhi returned to India from South Africa / गान्धी दक्षिण अफ्रिकाबाट भारत फर्के | Gandhi era of mass movements began / जनआन्दोलनको युग सुरु
+1919 | Jallianwala Bagh Massacre / जलियाँवाला बाग नरसंहार | 379+ killed; outrage against British / ३७९+ जनाको मृत्यु; ब्रिटिशविरुद्ध आक्रोश
+1920–22 | Non-Cooperation Movement / असहयोग आन्दोलन | Mass civil disobedience / सामूहिक सविनय अवज्ञा
+1930 | Salt March (Dandi March) / दाण्डी मार्च | Gandhi's 241-mile march against the salt tax / नुन करविरुद्ध गान्धीको २४१-माइल यात्रा
+1930–34 | Civil Disobedience Movement / सविनय अवज्ञा आन्दोलन | Large-scale non-violent resistance / व्यापक अहिंसात्मक प्रतिरोध
+1942 | Quit India Movement / भारत छोड आन्दोलन | “Do or Die” — mass revolt / “करो या मरो” — जनविद्रोह
+1943–45 | Indian National Army (INA/Azad Hind Fauj) / भारतीय राष्ट्रिय सेना (आजाद हिन्द फौज) | Subhas Bose led against British / सुभाष बोसले ब्रिटिशविरुद्ध नेतृत्व गरे
+1946 | Royal Indian Navy Mutiny / शाही भारतीय नौसेना विद्रोह | Military joined the independence movement / सेनाले स्वतन्त्रता आन्दोलनलाई साथ दियो
+15 Aug 1947 | Independence and Partition / स्वतन्त्रता र विभाजन | India and Pakistan created / भारत र पाकिस्तान स्थापना
 Gandhi's Methods (Satyagraha)  (गान्धीको अहिंसक तरिका (सत्याग्रह))
 •	Satyagraha — 'Truth force' or non-violent resistance (developed in South Africa).  |  सत्याग्रह — 'सत्यको बल' वा अहिंसक प्रतिरोध (दक्षिण अफ्रिकामा विकसित)।
 •	Civil Disobedience — refusing to follow unjust British laws.  |  सविनय अवज्ञा — अन्यायी ब्रिटिश कानुन मान्न अस्वीकार।
@@ -448,7 +296,7 @@ Muslim leader of INC; opposed partition
 Results  (परिणाम)
 •	India became independent on 15 August 1947 — Nehru became first PM.  |  भारत १५ अगस्त १९४७ मा स्वतन्त्र — नेहरू पहिलो प्रधानमन्त्री बने।
 •	Partition — Pakistan (Muslim majority) created as separate nation.  |  विभाजन — पाकिस्तान (मुस्लिम बहुल) छुट्टै राष्ट्रको रूपमा निर्माण।
-•	~1–2 million killed in communal violence during partition.  |  विभाजनको दौरान साम्प्रदायिक हिंसामा ~१–२ करोड मृत्यु।
+•	~1–2 million killed in communal violence during partition.  |  विभाजनको दौरान साम्प्रदायिक हिंसामा ~१०–२० लाख मृत्यु।
 •	~10–15 million people displaced — largest migration in history.  |  ~१–१.५ करोड जनता विस्थापित — इतिहासको सबैभन्दा ठूलो बसाइसराइ।
 •	Gandhi assassinated by Nathuram Godse on 30 January 1948.  |  गान्धीको हत्या नाथुराम गोडसेद्वारा ३० जनवरी १९४८।
 •	Indian Constitution adopted on 26 November 1949; effective 26 January 1950 (Republic Day).  |  भारतीय संविधान २६ नोभेम्बर १९४९ मा अंगीकार; २६ जनवरी १९५० देखि लागू (गणतन्त्र दिन)।
@@ -456,86 +304,32 @@ Results  (परिणाम)
 •	Nepal's own political consciousness and 1951 democracy movement influenced by Indian example.  |  नेपालको राजनीतिक चेतना र १९५१ को प्रजातन्त्र आन्दोलन भारतीय उदाहरणबाट प्रभावित।
 QUICK REVISION — ALL EVENTS AT A GLANCE
 द्रुत पुनरावलोकन — सबै घटनाहरू एकैचोटि
-Event | घटना
-Date | मिति
-Key Fact | मुख्य तथ्य
-Magna Carta | म्याग्नाकार्टा
-15 June 1215
-Rule of Law; King John; 63 clauses | कानुनको शासन
-Industrial Revolution | औद्योगिक क्रान्ति
-1760–1840
-Began in Britain; Steam engine (Watt) | ब्रिटेनमा सुरु
-French Revolution | फ्रेन्च क्रान्ति
-1789–1799
-Storming Bastille; Liberty, Equality, Fraternity
-American Independence | अमेरिकी स्वतन्त्रता
-4 July 1776
-Declaration of Independence; George Washington
-Russian Revolution | रुसी क्रान्ति
-Feb & Oct 1917
-Lenin; Bolsheviks; USSR formed | सोभियत संघ
-World War I | प्रथम विश्वयुद्ध
-1914–1918
-Treaty of Versailles; ~20 million dead
-World War II | द्वितीय विश्वयुद्ध
-1939–1945
-Holocaust; Hiroshima; UN formed | ~70–85M dead
-Indian Independence | भारतीय स्वतन्त्रता
-15 Aug 1947
-Gandhi; Nehru; Partition; INC | विभाजन
+Event / घटना | Date / मिति | Key fact / मुख्य तथ्य
+Magna Carta / म्याग्नाकार्टा | 15 June 1215 | Rule of Law; King John; 63 clauses / कानुनको शासन
+Industrial Revolution / औद्योगिक क्रान्ति | 1760–1840 | Began in Britain; steam engine (Watt) / ब्रिटेनमा सुरु; वाष्प इन्जिन (वाट)
+French Revolution / फ्रेन्च क्रान्ति | 1789–1799 | Storming of the Bastille; Liberty, Equality, Fraternity
+American Independence / अमेरिकी स्वतन्त्रता | 4 July 1776 | Declaration of Independence; George Washington
+Russian Revolution / रुसी क्रान्ति | Feb & Oct 1917 | Lenin; Bolsheviks; USSR formed / लेनिन; बोल्शेभिक; USSR स्थापना
+World War I / प्रथम विश्वयुद्ध | 1914–1918 | Treaty of Versailles; ~20 million dead / भर्साइको सन्धि; ~२ करोड मृत्यु
+World War II / द्वितीय विश्वयुद्ध | 1939–1945 | Holocaust; Hiroshima; UN formed; ~70–85M dead
+Indian Independence / भारतीय स्वतन्त्रता | 15 Aug 1947 | Gandhi; Nehru; Partition; INC / गान्धी; नेहरू; विभाजन
 KEY PERSONALITIES | प्रमुख व्यक्तित्वहरू
-Person | व्यक्ति
-Event | घटना
-Role | भूमिका
-King John (राजा जोन)
-Magna Carta 1215
-Signed Magna Carta under pressure | दबाबमा हस्ताक्षर
-James Watt (जेम्स वाट)
-Industrial Revolution
-Invented practical steam engine (1769) | वाष्प इन्जिन
-Louis XVI (लुई सोह्रौँ)
-French Revolution
-Executed by guillotine 1793 | मृत्युदण्ड
-Robespierre
-French Revolution
-Led Reign of Terror | आतंकको राज
-Napoleon Bonaparte
-Post-French Revolution
-Consolidated and spread revolution | क्रान्ति प्रसार
-Thomas Jefferson
-American Independence
-Drafted Declaration of Independence | घोषणापत्र
-George Washington
-American Independence
-First President of USA | पहिलो राष्ट्रपति
-Lenin (लेनिन)
-Russian Revolution
-Led Bolshevik Revolution; founded USSR
-Karl Marx (मार्क्स)
-Communism
-Communist Manifesto 1848 | कम्युनिस्ट घोषणापत्र
-Archduke Franz Ferdinand
-World War I
-Assassination triggered WW1 | हत्याले WW1 सुरु
-Adolf Hitler (हिटलर)
-World War II
-Nazi Germany; Holocaust; invaded Poland
-Winston Churchill
-World War II
-British PM; led Allied resistance | सहयोगी नेतृत्व
-Franklin Roosevelt
-World War II
-US President; Allied leadership
-Mahatma Gandhi (गान्धी)
-Indian Independence
-Satyagraha; Non-violence; 'Father of Nation'
-Jawaharlal Nehru (नेहरू)
-Indian Independence
-First PM of India (1947) | पहिलो प्रधानमन्त्री
-Subhas Chandra Bose
-Indian Independence
-Indian National Army (INA) | आजाद हिन्द फौज
-Bhagat Singh (भगत सिंह)
-Indian Independence
-Revolutionary martyr; hanged 1931 | शहीद
+Person / व्यक्ति | Event / घटना | Role / भूमिका
+King John (राजा जोन) | Magna Carta (1215) | Signed Magna Carta under pressure / दबाबमा हस्ताक्षर
+James Watt (जेम्स वाट) | Industrial Revolution | Improved steam engine with separate condenser (1769) / सुधारिएको वाष्प इन्जिन
+Louis XVI (लुई सोह्रौँ) | French Revolution | Executed by guillotine (1793) / मृत्युदण्ड
+Robespierre | French Revolution | Led Reign of Terror / आतंकको राज
+Napoleon Bonaparte | Post-French Revolution | Consolidated and spread revolution / क्रान्ति प्रसार
+Thomas Jefferson | American Independence | Drafted Declaration of Independence / घोषणापत्र
+George Washington | American Independence | First President of USA / पहिलो राष्ट्रपति
+Lenin (लेनिन) | Russian Revolution | Led Bolshevik Revolution; founded USSR
+Karl Marx (मार्क्स) | Communism | Communist Manifesto (1848) / कम्युनिस्ट घोषणापत्र
+Archduke Franz Ferdinand | World War I | Assassination triggered WW1 / हत्याले WW1 सुरु
+Adolf Hitler (हिटलर) | World War II | Nazi Germany; Holocaust; invaded Poland
+Winston Churchill | World War II | British PM; led Allied resistance / सहयोगी नेतृत्व
+Franklin Roosevelt | World War II | US President; Allied leadership
+Mahatma Gandhi (गान्धी) | Indian Independence | Satyagraha; Non-violence; 'Father of Nation'
+Jawaharlal Nehru (नेहरू) | Indian Independence | First PM of India (1947) / पहिलो प्रधानमन्त्री
+Subhas Chandra Bose | Indian Independence | Indian National Army (INA) / आजाद हिन्द फौज
+Bhagat Singh (भगत सिंह) | Indian Independence | Revolutionary martyr; hanged 1931 / शहीद
 — END OF NOTES — लोकसेवा आयोग — विश्वको इतिहास —

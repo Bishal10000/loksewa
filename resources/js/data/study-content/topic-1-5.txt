@@ -11,33 +11,12 @@ Nepal's history is broadly divided into: Ancient
 period (Kirant, Lichhavi), Medieval period (Malla),
 and Modern period (Shah, Rana, Democratic,
 Republican).
-कालखण्ड / Period अनुमानित समय /
-Approx. Time
-प्रमुख राजवंश /
-Dynasty
-विशेषता / Key Feature
-किराँत काल / Kiranti
-Period
-~७०० BCE – ३०० CE किराँत / Kirant नेपालको पहिलो ज्ञात राजवंश First known dynasty of
-Nepal
-लिच्छवि काल / Lichhavi
-Period
-~३०० – ८७९ CE लिच्छवि / Lichhavi मल्ल काल / Malla
-Period
-~१२०० – १७६८ CE मल्ल / Malla शाह काल / Shah
-Period
-१७६८ – २००८ CE गणतन्त्र / Republic स्वर्णयुग, कला-संस्कृतिको विकास Golden Age, art &
-culture flourished
-शाह / Shah २०६८ BS / २००८ CE –
-संघीय लोकतान्त्रिक
-हालसम्म
-Federal
-कला, स्थापत्य, व्यापारको उत्कर्ष Peak of art,
-architecture & trade
-Democratic
-नेपाल एकीकरण र राजतन्त्र Unification & monarchy
-संघीय लोकतान्त्रिक गणतन्त्र Federal Democratic
-Republic
+कालखण्ड / Period | अनुमानित समय / Approx. Time | प्रमुख राजवंश / Dynasty | विशेषता / Key Feature
+किराँत काल / Kiranti Period | ~७०० BCE – ३०० CE | किराँत / Kirant | नेपालको पहिलो ज्ञात राजवंश / First known dynasty of Nepal
+लिच्छवि काल / Lichhavi Period | ~३०० – ८७९ CE | लिच्छवि / Lichhavi | स्वर्णयुग, कला-संस्कृतिको विकास / Golden Age; art and culture flourished
+मल्ल काल / Malla Period | ~१२०० – १७६८ CE | मल्ल / Malla | कला, स्थापत्य र व्यापारको उत्कर्ष / Peak of art, architecture, and trade
+शाह काल / Shah Period | १७६८ – २००८ CE | शाह / Shah | नेपाल एकीकरण र राजतन्त्र / Unification of Nepal and monarchy
+संघीय लोकतान्त्रिक गणतन्त्र / Federal Democratic Republic | २०६५ BS / २००८ CE – हालसम्म / present | गणतन्त्र / Republic | संघीय लोकतान्त्रिक गणतन्त्र / Federal democratic republic
 SECTION 1.5.1
 किराँत काल Kiranti Period (~700 BCE – 300 CE)
 किराँत नेपालको पहिलो ज्ञात राजवंश हो। महाभारत र पुराणमा
@@ -243,24 +222,13 @@ His political philosophy written in 'Divya Upadesh'; referred to Nepal as 'Asali
 १७७५ CE — पृथ्वीनारायण शाहको मृत्यु। एकीकरण अभियान उनका उत्तराधिकारीले जारी राखे। Died in 1775
 CE; unification campaign continued by his successors.
 शाह कालका प्रमुख घटनाहरू / Key Events of Shah Period
-१७६८ CE — इन्द्र जात्राको दिन काठमाडौं विजय। पाटन र भक्तपुर पनि एकीकृत। Conquered Kathmandu
-घटना (नेपाली) (Event – Nepali) मृत्यु / Death मिति/वर्ष
-(Year/Date)
-Event (English)
-१७७५ CE पृथ्वीनारायण शाहको मृत्यु, प्रतापसिंह शाह राजा Death of Prithvi Narayan Shah; Pratap Singh
-Shah crowned
-१७९२ CE चीन-नेपाल युद्ध (तिब्बत आक्रमण) र सुगौली सन्धिपूर्व
-अवस्था
-Nepal-China war (Tibet invasion) — later Sugauli
-Treaty precursor
-१८१४–१६ एंग्लो-नेपाल युद्ध (British East India Company vs
-Nepal)
-Anglo-Nepal War (British East India Company vs.
-Nepal)
-१८१६ CE सुगौली सन्धि — नेपालले ठूलो भूभाग गुमायो Treaty of Sugauli — Nepal ceded large territories
-to British India
-१८४६ CE कोत पर्व — जंगबहादुर राणाले सत्ता कब्जा गरे Kot Massacre — Jung Bahadur Rana seized
-power
+मिति/वर्ष (Year/Date) | घटना (नेपाली) (Event – Nepali) | Event (English)
+१७६८ CE | इन्द्र जात्राको दिन काठमाडौं विजय। पाटन र भक्तपुर पनि एकीकृत। | Conquered Kathmandu on Indra Jatra day; Patan and Bhaktapur were also unified.
+१७७५ CE | पृथ्वीनारायण शाहको मृत्यु, प्रतापसिंह शाह राजा | Death of Prithvi Narayan Shah; Pratap Singh Shah crowned
+१७९२ CE | चीन-नेपाल युद्ध (तिब्बत आक्रमण) र सुगौली सन्धिपूर्व अवस्था | Nepal-China War (Tibet invasion) — a precursor to the later Sugauli Treaty
+१८१४–१६ | एंग्लो-नेपाल युद्ध (British East India Company vs Nepal) | Anglo-Nepal War (British East India Company vs. Nepal)
+१८१६ CE | सुगौली सन्धि — नेपालले ठूलो भूभाग गुमायो | Treaty of Sugauli — Nepal ceded large territories to British India
+१८४६ CE | कोत पर्व — जंगबहादुर राणाले सत्ता कब्जा गरे | Kot Massacre — Jung Bahadur Rana seized power
 राणाशासन (१८४६–१९५१ CE) Rana Oligarchy (1846–1951 CE)
 कोत पर्व (१८४६) पछि जंगबहादुर राणाले सत्ता हातमा लिए र
 श्री ३ महाराज को पद सिर्जना गरे। राणाशासनमा राजा
@@ -359,10 +327,10 @@ Grab
 शान्ति प्रक्रिया Peace
 Process
 • आर्थिक असमानता, भूमिसुधारको माग • पुष्पकमल
-• ग्रामीण नेपालमा सशस्त्र विद्रोह सुरु (फेब्रुअरी १२,
+• ग्रामीण नेपालमा सशस्त्र विद्रोह सुरु (फेब्रुअरी १३,
 दाहाल (प्रचण्ड) नेतृत्वमा नेकपा-माओवादी •
 Economic inequality, land reform
-(Feb 12, 1996)
+(Feb 13, 1996)
 demands • CPN (Maoist) led by Pushpa
 Kamal Dahal (Prachanda)
 • माओवादी युद्ध र राजनीतिक अस्थिरताको फाइदा •
@@ -374,8 +342,8 @@ Seven-party alliance + Maoist unity (Nov
 १९९६) • Armed insurgency began in rural Nepal
 • राजाले सत्ता हातमा लिए (फेब्रुअरी १, २००५) • King
 seized direct power (Feb 1, 2005)
-• व्यापक शान्ति सम्झौता (नोभेम्बर २०, २००६) •
-Comprehensive Peace Agreement (Nov 20,
+• व्यापक शान्ति सम्झौता (नोभेम्बर २१, २००६) •
+Comprehensive Peace Agreement (Nov 21,
 2006)
 दोस्रो जनआन्दोलन (२०६२/०६३ BS / २००५–०६ CE) / Second People's Movement (Jana Andolan
 II)
@@ -415,109 +383,42 @@ Nepal 2015
 मौलिक हक / Fundamental Rights ३१ वटा मौलिक हकहरू / 31 Fundamental Rights
 धर्म / State Religion धर्म निरपेक्ष (Secular) राज्य / Secular State
 द्रुत पुनरावलोकन / Quick Revision Summary
-• नेपालको पहिलो ज्ञात राजवंश / First known
-dynasty of Nepal
-किराँत / Kirant / Kirant
-• किराँतको पहिलो राजा / First Kirant King यलम्बर (Yalambar) / Yalambar
-• किराँतको धार्मिक ग्रन्थ / Kirant religious
-scripture
-मुन्धुम (Mundhum) / Mundhum
-• लिच्छवि कालको स्वर्णयुग राजा / Most powerful
-Lichhavi king
-अंशुवर्मा / Amshuvarma / Amshuvarma
-• नेपालको पहिलो ऐतिहासिक राजा / First historically
-documented king
-मानदेव / Manadeva / Manadeva (Lichhavi)
-• नेपालको सबैभन्दा पुरानो अभिलेख / Nepal's oldest
-inscription
-चाँगुनारायण अभिलेख (४६४ CE) / Changu Narayan Inscription (464
-CE)
-• भृकुटी को हुन्? / Who is Bhrikuti? • मल्ल कालका तीन राज्य / Three kingdoms of
-Malla period
-• अन्तिम मल्ल राजाहरू / Last Malla kings • नेपाल एकीकरण / Nepal Unification अंशुवर्माकी छोरी, तिब्बती राजाकी रानी / Daughter of Amshuvarma,
-Queen of Tibetan King Srong-tsen Gampo
-काठमाडौं, भक्तपुर, पाटन / Kathmandu, Bhaktapur, Patan
-Prakash, Ranjit Malla, Tej Narsingh Malla
-War
-जयप्रकाश (काठमाडौं), रणजित (भक्तपुर), तेज नरसिंह (पाटन) / Jaya
-पृथ्वीनारायण शाह, १७६८ CE / Prithvi Narayan Shah, 1768 CE
-१८१६ CE, Anglo-Nepal War पछि / 1816 CE, after Anglo-Nepal
-१८४६ CE, जंगबहादुर राणाको सत्तारोहण / 1846 CE, Jung Bahadur
-Rana's rise to power
-२००७ BS / १९५१ CE, दिल्ली सम्झौता / 1951 CE, Delhi Compromise
-२०१७–२०४७ BS / १९६०–१९९० CE / 1960–1990 CE
-• कोत पर्व / Kot Massacre • प्रथम जनआन्दोलन / First Jana Andolan २०४६ BS / १९९० CE / 1990 CE
-• माओवादी जनयुद्ध सुरु / Maoist People's War
-began
-फाल्गुन १, २०५२ BS / February 13, 1996 / February 13, 1996
-• व्यापक शान्ति सम्झौता / Comprehensive Peace
-Agreement
-मंसिर ५, २०६३ BS / November 21, 2006 / November 21, 2006
-• गणतन्त्र घोषणा / Republic Declaration जेठ १५, २०६५ BS / May 28, 2008 / May 28, 2008
-• नेपालको संविधान, २०७२ जारी / Constitution of
-Nepal 2015 promulgated
-असोज ३, २०७२ BS / September 20, 2015 / September 20, 2015
-• चार जना राष्ट्रिय सहिद (प्रजापरिषद्) / Four
-National Martyrs (Praja Parishad)
-शुक्रराज शास्त्री, धर्मभक्त, दशरथ चन्द, गंगालाल श्रेष्ठ / Shukraraj
-Shastri, Dharmabhakta, Dasharath Chand, Gangalal Shrestha
+तथ्य / Fact | उत्तर / Answer
+नेपालको पहिलो ज्ञात राजवंश / First known dynasty of Nepal | किराँत / Kirant
+किराँतको पहिलो राजा / First Kirant king | यलम्बर / Yalambar
+किराँतको धार्मिक ग्रन्थ / Kirant religious scripture | मुन्धुम / Mundhum
+लिच्छवि कालका सर्वाधिक प्रतापी राजा / Most powerful Lichhavi king | अंशुवर्मा / Amshuvarma
+नेपालका पहिलो ऐतिहासिक राजा / Nepal's first historically documented king | मानदेव / Manadeva (Lichhavi)
+नेपालको सबैभन्दा पुरानो अभिलेख / Nepal's oldest inscription | चाँगुनारायण अभिलेख (४६४ CE) / Changu Narayan Inscription (464 CE)
+भृकुटी को हुन्? / Who was Bhrikuti? | अंशुवर्माकी छोरी, तिब्बती राजाकी रानी / Daughter of Amshuvarma and queen of Tibetan King Srong-tsen Gampo
+मल्ल कालका तीन राज्य / Three Malla kingdoms | काठमाडौं, भक्तपुर, पाटन / Kathmandu, Bhaktapur, Patan
+अन्तिम मल्ल राजाहरू / Last Malla rulers | जयप्रकाश (काठमाडौं), रणजित (भक्तपुर), तेज नरसिंह (पाटन) / Jaya Prakash, Ranjit Malla, Tej Narsingh Malla
+नेपाल एकीकरण / Nepal's unification | पृथ्वीनारायण शाह, १७६८ CE / Prithvi Narayan Shah, 1768 CE
+एंग्लो-नेपाल युद्ध / Anglo-Nepal War | १८१६ CE, युद्धपछि / 1816 CE, after the war
+राणाशासनको सुरुवात / Start of Rana rule | १८४६ CE, जंगबहादुर राणाको सत्तारोहण / 1846 CE, Jung Bahadur Rana's rise to power
+दिल्ली सम्झौता / Delhi Compromise | २००७ BS / १९५१ CE
+पञ्चायत व्यवस्था / Panchayat system | २०१७–२०४७ BS / १९६०–१९९० CE
+पहिलो जनआन्दोलन / First People's Movement | २०४६ BS / १९९० CE
+माओवादी जनयुद्धको सुरुवात / Start of Maoist People's War | फाल्गुन १, २०५२ BS / February 13, 1996
+व्यापक शान्ति सम्झौता / Comprehensive Peace Agreement | मंसिर ५, २०६३ BS / November 21, 2006
+गणतन्त्र घोषणा / Republic declared | जेठ १५, २०६५ BS / May 28, 2008
+नेपालको संविधान, २०७२ जारी / Constitution of Nepal promulgated | असोज ३, २०७२ BS / September 20, 2015
+चार राष्ट्रिय सहिद / Four National Martyrs | शुक्रराज शास्त्री, धर्मभक्त माथेमा, दशरथ चन्द, गंगालाल श्रेष्ठ / Shukraraj Shastri, Dharma Bhakta Mathema, Dasharath Chand, Gangalal Shrestha
 परीक्षामुखी महत्वपूर्ण तथ्यहरू Exam-Focused Key Facts (MCQ Pointer) — History
 of Nepal
-1. किराँत नेपालको पहिलो ज्ञात राजवंश हो। यलम्बर पहिलो र गस्ती अन्तिम किराँत राजा हुन्। Kirant is Nepal's first known
-dynasty. Yalambar was the first and Gasti the last Kirant king.
-2. लिच्छवि काल नेपालको स्वर्णयुग (Golden Age) हो। मानदेव पहिलो ऐतिहासिक राजा हुन्। चाँगुनारायण अभिलेख (४६४ CE)
-नेपालको सबैभन्दा पुरानो अभिलेख हो। Lichhavi period is Nepal's Golden Age. Manadeva is the first historical
-king. Changu Narayan Inscription (464 CE) is Nepal's oldest.
-3. अंशुवर्माले छोरी भृकुटीको विवाह तिब्बती राजा स्रोंचान गम्पोसँग गराए। भृकुटीले तिब्बतमा बौद्ध धर्म फैलाइन् र हरित तारा
-भनिन्छ। Amshuvarma gave his daughter Bhrikuti in marriage to Tibetan King Srong-tsen Gampo. She
-spread Buddhism in Tibet and is known as the Green Tara.
-4. 5. 6. 7. 8. मल्ल कालमा काठमाडौं उपत्यकामा तीन राज्य थिए: काठमाडौं (जयप्रकाश मल्ल), भक्तपुर (रणजित मल्ल) र पाटन (तेज नरसिंह
-मल्ल)। Malla period had three kingdoms in Kathmandu Valley: Kathmandu (Jaya Prakash Malla),
-Bhaktapur (Ranjit Malla) and Patan (Tej Narsingh Malla).
-पृथ्वीनारायण शाहले इन्द्र जात्राको दिन (१७६८ CE) काठमाडौं जिते। उनलाई नेपालको 'राष्ट्रपिता' भनिन्छ। Prithvi Narayan
-Shah conquered Kathmandu on Indra Jatra day (1768 CE). He is called the 'Father of the Nation' of
-Nepal.
-सुगौली सन्धि (१८१६) — एंग्लो-नेपाल युद्धपछि हस्ताक्षर। नेपालले सिक्किम, गढवाल-कुमाउँ र तराईको ठूलो भाग गुमायो।
-Treaty of Sugauli (1816) signed after Anglo-Nepal War. Nepal lost Sikkim, Garhwal-Kumaon, and a
-large part of the Terai.
-कोत पर्व (१८४६) मा जंगबहादुर राणाले सत्ता हातमा लिए र १०५ वर्षे राणाशासनको सुरुवात भयो। In the Kot Massacre
-(1846), Jung Bahadur Rana seized power, beginning 105 years of Rana oligarchy.
-प्रजापरिषद्का चार सहिद: शुक्रराज शास्त्री, धर्मभक्त माथेमा, दशरथ चन्द र गंगालाल श्रेष्ठ — माघ ५, १९९७ मा फाँसी दिइयो।
-Four martyrs of Praja Parishad: Shukraraj Shastri, Dharmabhakta Mathema, Dasharath Chand, and
-Gangalal Shrestha — hanged on Magh 5, 1997 BS.
-9. २००७ BS (१९५१ CE) मा दिल्ली सम्झौता — राणाशासनको अन्त र राजा त्रिभुवन फर्किए। नेपालमा प्रजातन्त्रको सुरुवात।
-1951 CE — Delhi Compromise ended Rana rule; King Tribhuvan returned; beginning of democracy
-in Nepal.
-10
-.
-राजा महेन्द्रले २०१७ BS (१९६०) मा संसद् भंग गरे र निर्दलीय पञ्चायत व्यवस्था लागू गरे। King Mahendra dissolved
-Parliament in 1960 and imposed the partyless Panchayat system.
-11
-.
-प्रथम जनआन्दोलन (२०४६ BS / १९९०) — नेपाली कांग्रेस र वाम मोर्चाको संयुक्त आन्दोलनले बहुदलीय प्रजातन्त्र र २०४७ को
-संविधान ल्यायो। First People's Movement (1990) — Joint NC and Left Front movement restored
-multiparty democracy and brought the 1990 Constitution.
-12
-.
-माओवादी जनयुद्ध फाल्गुन १, २०५२ BS (February 13, 1996) मा पुष्पकमल दाहाल (प्रचण्ड) नेतृत्वमा सुरु भयो। Maoist
-People's War began on Falgun 1, 2052 BS (Feb 13, 1996) under the leadership of Pushpa Kamal
-Dahal (Prachanda).
-13
-.
-दोस्रो जनआन्दोलन (२०६२/०६३) — राजा ज्ञानेन्द्रको निरंकुश शासनविरुद्ध। १९ दिने आन्दोलनले राजतन्त्र कमजोर पार्यो।
-Second People's Movement (2005–06) — against King Gyanendra's autocracy. The 19-day
-movement weakened the monarchy.
-14
-.
-व्यापक शान्ति सम्झौता: मंसिर ५, २०६३ BS (November 21, 2006)। माओवादी हतियार व्यवस्थापन र मूलधारमा फर्के।
-Comprehensive Peace Agreement: Magh 5, 2063 BS (Nov 21, 2006). Maoists laid down arms and
-entered mainstream politics.
-15
-.
-नेपाल संघीय लोकतान्त्रिक गणतन्त्र घोषणा: जेठ १५, २०६५ BS (May 28, 2008) — राजतन्त्रको अन्त। Nepal declared
-a Federal Democratic Republic on Jestha 15, 2065 BS (May 28, 2008) — end of monarchy.
-16
-.
-नेपालको संविधान, २०७२ BS असोज ३ (September 20, 2015) मा जारी। ७ प्रदेश, ७७ जिल्ला, ७५३ स्थानीय तह।
-Constitution of Nepal promulgated on Asoj 3, 2072 BS (Sep 20, 2015). 7 Provinces, 77 Districts, 753
-Local Units.
+• किराँत नेपालको पहिलो ज्ञात राजवंश हो। यलम्बर पहिलो र गस्ती अन्तिम किराँत राजा हुन्। Kirant is Nepal's first known dynasty; Yalambar was the first and Gasti the last Kirant king.
+• लिच्छवि काल नेपालको स्वर्णयुग (Golden Age) हो। मानदेव पहिलो ऐतिहासिक राजा हुन्। चाँगुनारायण अभिलेख (४६४ CE) नेपालको सबैभन्दा पुरानो अभिलेख हो. The Lichhavi period is Nepal's Golden Age; Manadeva is the first historical king; the Changu Narayan Inscription (464 CE) is Nepal's oldest.
+• अंशुवर्माले छोरी भृकुटीको विवाह तिब्बती राजा स्रोंचान गम्पोसँग गराए। भृकुटीले तिब्बतमा बौद्ध धर्म फैलाइन् र हरित तारा भनिन्छ। Amshuvarma gave his daughter Bhrikuti in marriage to Tibetan King Srong-tsen Gampo; she spread Buddhism in Tibet and is known as the Green Tara.
+• मल्ल कालमा काठमाडौं उपत्यकामा तीन राज्य थिए: काठमाडौं (जयप्रकाश मल्ल), भक्तपुर (रणजित मल्ल) र पाटन (तेज नरसिंह मल्ल)। The Malla period had three kingdoms in Kathmandu Valley: Kathmandu (Jaya Prakash Malla), Bhaktapur (Ranjit Malla), and Patan (Tej Narsingh Malla).
+• पृथ्वीनारायण शाहले इन्द्र जात्राको दिन (१७६८ CE) काठमाडौं जिते। उनलाई नेपालको 'राष्ट्रपिता' भनिन्छ। Prithvi Narayan Shah conquered Kathmandu on Indra Jatra day (1768 CE); he is called the 'Father of the Nation' of Nepal.
+• सुगौली सन्धि (१८१६) — एंग्लो-नेपाल युद्धपछि हस्ताक्षर। नेपालले सिक्किम, गढवाल-कुमाउँ र तराईको ठूलो भाग गुमायो। The Treaty of Sugauli (1816) was signed after the Anglo-Nepal War; Nepal lost Sikkim, Garhwal-Kumaon, and a large part of the Terai.
+• कोत पर्व (१८४६) मा जंगबहादुर राणाले सत्ता हातमा लिए र १०५ वर्षे राणाशासनको सुरुवात भयो। In the Kot Massacre (1846), Jung Bahadur Rana seized power, beginning 105 years of Rana oligarchy.
+• चार राष्ट्रिय सहिदमध्ये शुक्रराज शास्त्री र धर्मभक्त माथेमालाई माघ ११, १९९७ (२४ जनवरी १९४१) मा फाँसी दिइयो; दशरथ चन्द र गंगालाल श्रेष्ठलाई माघ १५, १९९७ (२८ जनवरी १९४१) मा शोभा भगवतीमा गोली हानी मारियो। सहिद दिवस माघ १६ मा मनाइन्छ। Among the four national martyrs, Shukraraj Shastri and Dharma Bhakta Mathema were hanged on Magh 11, 1997 BS (24 January 1941); Dasharath Chand and Gangalal Shrestha were shot at Shobha Bhagawati on Magh 15, 1997 BS (28 January 1941). Martyrs' Day is observed on Magh 16.
+• २००७ BS (१९५१ CE) मा दिल्ली सम्झौता भयो — राणाशासनको अन्त र राजा त्रिभुवन फर्किए। नेपालमा प्रजातन्त्रको सुरुवात। The 1951 Delhi Compromise ended Rana rule; King Tribhuvan returned, beginning democracy in Nepal.
+• राजा महेन्द्रले २०१७ BS (१९६०) मा संसद् भंग गरे र निर्दलीय पञ्चायत व्यवस्था लागू गरे। King Mahendra dissolved Parliament in 1960 and imposed the partyless Panchayat system.
+• प्रथम जनआन्दोलन (२०४६ BS / १९९०) — नेपाली कांग्रेस र वाम मोर्चाको संयुक्त आन्दोलनले बहुदलीय प्रजातन्त्र र २०४७ को संविधान ल्यायो। The First People's Movement (1990), a joint Nepali Congress and Left Front movement, restored multiparty democracy and brought the 1990 Constitution.
+• माओवादी जनयुद्ध फाल्गुन १, २०५२ BS (February 13, 1996) मा पुष्पकमल दाहाल (प्रचण्ड) नेतृत्वमा सुरु भयो। The Maoist People's War began on Falgun 1, 2052 BS (Feb 13, 1996) under Pushpa Kamal Dahal (Prachanda).
+• दोस्रो जनआन्दोलन (२०६२/०६३) राजा ज्ञानेन्द्रको निरंकुश शासनविरुद्ध भयो। १९ दिने आन्दोलनले राजतन्त्र कमजोर पार्‍यो। The Second People's Movement (2005–06) opposed King Gyanendra's autocracy; the 19-day movement weakened the monarchy.
+• व्यापक शान्ति सम्झौता: मंसिर ५, २०६३ BS (November 21, 2006)। माओवादी हतियार व्यवस्थापन र मूलधारमा फर्के। The Comprehensive Peace Agreement was signed on Mangsir 5, 2063 BS (Nov 21, 2006); Maoists laid down arms and entered mainstream politics.
+• नेपाल संघीय लोकतान्त्रिक गणतन्त्र जेठ १५, २०६५ BS (May 28, 2008) मा घोषणा भयो — राजतन्त्रको अन्त। Nepal declared a Federal Democratic Republic on Jestha 15, 2065 BS (May 28, 2008), ending the monarchy.
+• नेपालको संविधान, २०७२ BS असोज ३ (September 20, 2015) मा जारी भयो। ७ प्रदेश, ७७ जिल्ला, ७५३ स्थानीय तह। The Constitution of Nepal was promulgated on Asoj 3, 2072 BS (Sep 20, 2015): 7 provinces, 77 districts, and 753 local units.

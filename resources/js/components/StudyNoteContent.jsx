@@ -1,12 +1,23 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
+  ArrowUp,
   BookOpen,
+  Bookmark,
+  BookmarkCheck,
+  Check,
   ChevronDown,
+  ChevronUp,
   Clock3,
+  Copy,
+  Highlighter,
   Lightbulb,
   List,
+  Maximize2,
+  Minimize2,
   Minus,
   Plus,
+  Search,
+  X,
 } from 'lucide-react';
 
 const sectionMarkerPattern = /^SECTION\s+(\d+(?:\.\d+)+)$/i;
@@ -14,6 +25,7 @@ const topicMarkerPattern = /^TOPIC\s+\d+(?:\.\d+)?$/i;
 const calloutPattern = /^(Exam Tip|Key Facts?|HOW TO USE)\s*:\s*(.*)$/i;
 const namedHeadingPattern = /^(Overview|Background(?:\s*\/\s*Causes)?|Causes|Results?(?:\s*\/\s*[^:]+)?|Key Provisions|Key Inventions(?:\s*&\s*Events)?|Major Ethnic Groups by Population|Industrial Highlights)\b/i;
 const headingContinuationPattern = /(?:\b(?:of|on|the|and|to|for|with|in|from|about|physical)\b|[,&:]|(?:र|को|का|की|मा|बाट|तथा))$/iu;
+const storagePrefix = 'loksewa-study-reader';
 
 function joinWrappedLines(first, second) {
   if (/[a-z]-$/.test(first) && /^[a-z]/.test(second)) {
@@ -49,7 +61,9 @@ function splitStudyPoints(text) {
       const nextCharacter = text[nextCharacterIndex];
       const isDecimalPoint = /\d/.test(text[index - 1] ?? '') && /\d/.test(nextCharacter);
       const currentPoint = text.slice(pointStart, index + 1).trim();
-      const isAbbreviation = /\b(?:e\.g|i\.e|u\.s|u\.k|mr|mrs|ms|dr|prof|etc|approx|no)\.$/i.test(currentPoint);
+      const isAbbreviation = /\b(?:e\.g|i\.e|u\.s|u\.k|mr|mrs|ms|dr|prof|etc|approx|no|mt|st|ft|vs|fig|vol|gen|col|lt|sgt|jr|sr|dept|est)\.$/i.test(currentPoint);
+      const isInitialism = /(?:^|[\s(])(?:[A-Za-z]\.){1,}$/.test(currentPoint)
+        || /^[A-Za-z]\./.test(text.slice(nextCharacterIndex, nextCharacterIndex + 2));
       const beginsNewSentence = /[A-Z\u0900-\u097F]/.test(nextCharacter);
 
       if (isDecimalPoint || isAbbreviation || !beginsNewSentence) {
@@ -455,16 +469,133 @@ function splitRankedTableRow(item, columnCount) {
   return cells;
 }
 
-function renderBlocks(blocks) {
+function blocksToPlainText(blocks) {
+  return blocks
+    .map((block) => {
+      if (block.type === 'heading') {
+        return [block.label, block.title].filter(Boolean).join(' ');
+      }
+
+      if (block.type === 'list') {
+        return block.items.join('\n');
+      }
+
+      if (block.type === 'ranked-list') {
+        return block.items.map((item) => `${item.rank}. ${item.text}`).join('\n');
+      }
+
+      if (block.type === 'callout') {
+        return `${block.label}: ${block.text}`;
+      }
+
+      if (block.type === 'table') {
+        return block.rows.map((row) => row.join(' | ')).join('\n');
+      }
+
+      return block.text;
+    })
+    .filter(Boolean)
+    .join('\n\n');
+}
+
+function escapeRegExp(value) {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function getHighlightSegments(text, query, savedHighlights) {
+  const source = String(text ?? '');
+  if (!source) {
+    return [];
+  }
+
+  const ranges = [];
+  const searchTerm = query.trim();
+  const terms = [
+    ...(searchTerm ? [{ value: searchTerm, kind: 'search' }] : []),
+    ...savedHighlights.map((value) => ({ value: value.trim(), kind: 'saved' })),
+  ];
+
+  terms.forEach(({ value, kind }) => {
+    if (value.length < 2) {
+      return;
+    }
+
+    const pattern = new RegExp(escapeRegExp(value), 'gi');
+    let match = pattern.exec(source);
+
+    while (match !== null) {
+      ranges.push({ start: match.index, end: match.index + match[0].length, kind });
+      if (match.index === pattern.lastIndex) {
+        pattern.lastIndex += 1;
+      }
+      match = pattern.exec(source);
+    }
+  });
+
+  if (ranges.length === 0) {
+    return [{ text: source, kind: null }];
+  }
+
+  ranges.sort((first, second) => first.start - second.start || second.end - first.end);
+
+  const mergedRanges = [];
+  ranges.forEach((range) => {
+    const previous = mergedRanges[mergedRanges.length - 1];
+    if (!previous || range.start >= previous.end) {
+      mergedRanges.push({ ...range });
+    } else if (range.end > previous.end) {
+      previous.end = range.end;
+    }
+  });
+
+  const segments = [];
+  let cursor = 0;
+  mergedRanges.forEach((range) => {
+    if (range.start > cursor) {
+      segments.push({ text: source.slice(cursor, range.start), kind: null });
+    }
+    segments.push({ text: source.slice(range.start, range.end), kind: range.kind });
+    cursor = range.end;
+  });
+
+  if (cursor < source.length) {
+    segments.push({ text: source.slice(cursor), kind: null });
+  }
+
+  return segments;
+}
+
+function renderHighlightedText(text, query, savedHighlights) {
+  return getHighlightSegments(text, query, savedHighlights).map((segment, index) => {
+    if (segment.kind === 'search') {
+      return (
+        <mark key={`search-${index}`} className="study-reader-search-hit">
+          {segment.text}
+        </mark>
+      );
+    }
+
+    if (segment.kind === 'saved') {
+      return (
+        <mark key={`saved-${index}`} className="study-reader-user-mark">
+          {segment.text}
+        </mark>
+      );
+    }
+
+    return <React.Fragment key={`text-${index}`}>{segment.text}</React.Fragment>;
+  });
+}
+
+function renderBlocks(blocks, highlight = (text) => text) {
   return blocks.map((block, index) => {
     if (block.type === 'heading') {
       return (
-        <h4
-          key={`heading-${index}`}
-          className="study-reader-subheading"
-        >
-          {block.label && <span className="study-reader-subheading-label">{block.label}</span>}
-          {block.title}
+        <h4 key={`heading-${index}`} className="study-reader-subheading">
+          {block.label && (
+            <span className="study-reader-subheading-label">{highlight(block.label)}</span>
+          )}
+          {highlight(block.title)}
         </h4>
       );
     }
@@ -473,7 +604,7 @@ function renderBlocks(blocks) {
       return (
         <ul key={`list-${index}`} className="study-reader-list">
           {block.items.map((item, itemIndex) => (
-            <li key={`${itemIndex}-${item.slice(0, 20)}`}>{item}</li>
+            <li key={`${itemIndex}-${item.slice(0, 20)}`}>{highlight(item)}</li>
           ))}
         </ul>
       );
@@ -489,7 +620,7 @@ function renderBlocks(blocks) {
           {block.items.map((item, itemIndex) => (
             <li key={`${item.rank}-${itemIndex}`}>
               <span>{item.rank}</span>
-              <p>{item.text}</p>
+              <p>{highlight(item.text)}</p>
             </li>
           ))}
         </ol>
@@ -508,10 +639,10 @@ function renderBlocks(blocks) {
             <Lightbulb size={18} />
           </span>
           <div>
-            <p className="study-reader-callout-label">{block.label}</p>
+            <p className="study-reader-callout-label">{highlight(block.label)}</p>
             <ul className="study-reader-callout-points">
               {splitStudyPoints(block.text).map((point, pointIndex) => (
-                <li key={pointIndex}>{point}</li>
+                <li key={pointIndex}>{highlight(point)}</li>
               ))}
             </ul>
           </div>
@@ -534,7 +665,7 @@ function renderBlocks(blocks) {
               <thead>
                 <tr>
                   {headers.map((cell, cellIndex) => (
-                    <th key={`header-${cellIndex}`} scope="col">{cell}</th>
+                    <th key={`header-${cellIndex}`} scope="col">{highlight(cell)}</th>
                   ))}
                 </tr>
               </thead>
@@ -544,7 +675,7 @@ function renderBlocks(blocks) {
                 {rows.map((row, rowIndex) => (
                   <tr key={`row-${rowIndex}`}>
                     {row.map((cell, cellIndex) => (
-                      <td key={`cell-${cellIndex}`}>{cell}</td>
+                      <td key={`cell-${cellIndex}`}>{highlight(cell)}</td>
                     ))}
                   </tr>
                 ))}
@@ -564,10 +695,10 @@ function renderBlocks(blocks) {
             <li key={pointIndex}>
               {label ? (
                 <>
-                  <strong>{label[1]}</strong>
-                  {label[2] && ` ${label[2]}`}
+                  <strong>{highlight(label[1])}</strong>
+                  {label[2] && <> {highlight(label[2])}</>}
                 </>
-              ) : point}
+              ) : highlight(point)}
             </li>
           );
         })}
@@ -576,160 +707,609 @@ function renderBlocks(blocks) {
   });
 }
 
-export default function StudyNoteContent({ content }) {
+function readStoredJson(key, fallback) {
+  if (typeof window === 'undefined') {
+    return fallback;
+  }
+
+  try {
+    const stored = window.localStorage.getItem(key);
+    return stored ? JSON.parse(stored) : fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+function writeStoredJson(key, value) {
+  if (typeof window === 'undefined') {
+    return;
+  }
+
+  try {
+    window.localStorage.setItem(key, JSON.stringify(value));
+  } catch {
+    // Storage may be unavailable (private mode or quota); features still work in memory.
+  }
+}
+
+async function writeToClipboard(text) {
+  try {
+    if (navigator.clipboard?.writeText) {
+      await navigator.clipboard.writeText(text);
+      return true;
+    }
+  } catch {
+    // Fall through to the legacy textarea copy approach.
+  }
+
+  try {
+    const textarea = document.createElement('textarea');
+    textarea.value = text;
+    textarea.setAttribute('readonly', '');
+    textarea.style.position = 'fixed';
+    textarea.style.opacity = '0';
+    document.body.appendChild(textarea);
+    textarea.select();
+    const didCopy = document.execCommand('copy');
+    document.body.removeChild(textarea);
+    return didCopy;
+  } catch {
+    return false;
+  }
+}
+
+export default function StudyNoteContent({ content, noteKey = 'default' }) {
+  const readerRef = useRef(null);
+  const searchInputRef = useRef(null);
+  const copyTimerRef = useRef(null);
+  const lastScrollTargetRef = useRef('');
   const [fontSize, setFontSize] = useState(17);
   const [readingProgress, setReadingProgress] = useState(0);
+  const [showBackToTop, setShowBackToTop] = useState(false);
   const [closedSections, setClosedSections] = useState({});
+  const [bookmarkedSections, setBookmarkedSections] = useState({});
+  const [bookmarkedOnly, setBookmarkedOnly] = useState(false);
+  const [savedHighlights, setSavedHighlights] = useState([]);
+  const [pendingHighlight, setPendingHighlight] = useState('');
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [searchQuery, setSearchQuery] = useState('');
+  const [searchMatchIndex, setSearchMatchIndex] = useState(0);
+  const [searchMatchCount, setSearchMatchCount] = useState(0);
+  const [activeSectionId, setActiveSectionId] = useState('');
+  const [focusMode, setFocusMode] = useState(false);
+  const [copiedSectionId, setCopiedSectionId] = useState('');
+
+  const bookmarkStorageKey = `${storagePrefix}:bookmarks:${noteKey}`;
+  const highlightStorageKey = `${storagePrefix}:highlights:${noteKey}`;
   const blocks = useMemo(() => parseStudyContent(content), [content]);
   const { introduction, groups } = useMemo(() => groupStudyBlocks(blocks), [blocks]);
   const wordCount = content.trim().split(/\s+/).filter(Boolean).length;
   const readingMinutes = Math.max(1, Math.ceil(wordCount / 190));
-  const allExpanded = groups.every((group) => closedSections[group.id] !== true);
+  const searchTerm = searchQuery.trim();
+  const bookmarkCount = groups.filter((group) => bookmarkedSections[group.id]).length;
+  const visibleGroups = bookmarkedOnly && !searchTerm
+    ? groups.filter((group) => bookmarkedSections[group.id])
+    : groups;
+  const allExpanded = visibleGroups.every((group) => closedSections[group.id] !== true);
+  const highlight = useCallback(
+    (text) => renderHighlightedText(text, searchTerm, savedHighlights),
+    [searchTerm, savedHighlights]
+  );
 
   useEffect(() => {
-    const updateProgress = () => {
+    setBookmarkedSections(readStoredJson(bookmarkStorageKey, {}));
+    setSavedHighlights(readStoredJson(highlightStorageKey, []));
+    setClosedSections({});
+    setSearchQuery('');
+    setSearchOpen(false);
+    setSearchMatchIndex(0);
+    setSearchMatchCount(0);
+    setBookmarkedOnly(false);
+    setPendingHighlight('');
+    setActiveSectionId('');
+    setFocusMode(false);
+    lastScrollTargetRef.current = '';
+  }, [bookmarkStorageKey, highlightStorageKey]);
+
+  useEffect(() => {
+    const updateScrollState = () => {
       const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight;
       const nextProgress = scrollableHeight > 0
         ? Math.round((window.scrollY / scrollableHeight) * 100)
         : 0;
 
       setReadingProgress(Math.max(0, Math.min(100, nextProgress)));
+      setShowBackToTop(window.scrollY > 480);
+
+      const sections = readerRef.current?.querySelectorAll('.study-reader-section');
+      if (sections && sections.length > 0) {
+        let currentSection = '';
+        const activationLine = Math.min(220, window.innerHeight * 0.35);
+        sections.forEach((section) => {
+          if (section.getBoundingClientRect().top <= activationLine) {
+            currentSection = section.id;
+          }
+        });
+        setActiveSectionId((current) => (current === currentSection ? current : currentSection));
+      } else {
+        setActiveSectionId('');
+      }
     };
 
-    updateProgress();
-    window.addEventListener('scroll', updateProgress, { passive: true });
-    window.addEventListener('resize', updateProgress);
+    updateScrollState();
+    window.addEventListener('scroll', updateScrollState, { passive: true });
+    window.addEventListener('resize', updateScrollState);
 
     return () => {
-      window.removeEventListener('scroll', updateProgress);
-      window.removeEventListener('resize', updateProgress);
+      window.removeEventListener('scroll', updateScrollState);
+      window.removeEventListener('resize', updateScrollState);
     };
+  }, []);
+
+  useEffect(() => {
+    if (!searchTerm) {
+      lastScrollTargetRef.current = '';
+      return;
+    }
+
+    const lowered = searchTerm.toLocaleLowerCase();
+    const matchingIds = groups
+      .filter((group) => {
+        const groupText = `${group.label ?? ''} ${group.title} ${blocksToPlainText(group.blocks)}`;
+        return groupText.toLocaleLowerCase().includes(lowered);
+      })
+      .map((group) => group.id);
+
+    setClosedSections((sections) => {
+      let didChange = false;
+      const next = { ...sections };
+      matchingIds.forEach((id) => {
+        if (next[id]) {
+          next[id] = false;
+          didChange = true;
+        }
+      });
+      return didChange ? next : sections;
+    });
+  }, [searchTerm, groups]);
+
+  useEffect(() => {
+    const matches = readerRef.current
+      ? Array.from(readerRef.current.querySelectorAll('mark.study-reader-search-hit'))
+      : [];
+
+    if (!searchTerm) {
+      setSearchMatchCount((count) => (count === 0 ? count : 0));
+      return;
+    }
+
+    matches.forEach((match, index) => {
+      match.classList.toggle('is-active-match', index === searchMatchIndex);
+    });
+    setSearchMatchCount((count) => (count === matches.length ? count : matches.length));
+
+    const target = matches[searchMatchIndex];
+    const targetKey = `${searchTerm}|${searchMatchIndex}|${matches.length}`;
+    if (target && lastScrollTargetRef.current !== targetKey) {
+      lastScrollTargetRef.current = targetKey;
+      target.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    }
+  });
+
+  useEffect(() => {
+    if (searchOpen) {
+      searchInputRef.current?.focus();
+    }
+  }, [searchOpen]);
+
+  useEffect(() => () => {
+    window.clearTimeout(copyTimerRef.current);
   }, []);
 
   const toggleAllSections = () => {
     const shouldClose = allExpanded;
-    setClosedSections(
-      Object.fromEntries(groups.map((group) => [group.id, shouldClose]))
-    );
+    setClosedSections((sections) => ({
+      ...sections,
+      ...Object.fromEntries(visibleGroups.map((group) => [group.id, shouldClose])),
+    }));
   };
 
+  const toggleBookmark = (sectionId) => {
+    setBookmarkedSections((current) => {
+      const next = { ...current };
+      if (next[sectionId]) {
+        delete next[sectionId];
+      } else {
+        next[sectionId] = true;
+      }
+      writeStoredJson(bookmarkStorageKey, next);
+      return next;
+    });
+  };
+
+  const copySection = async (group) => {
+    const sectionText = [
+      group.label ? `${group.label} ${group.title}` : group.title,
+      blocksToPlainText(group.blocks),
+    ]
+      .filter(Boolean)
+      .join('\n\n');
+
+    const didCopy = await writeToClipboard(sectionText);
+    if (!didCopy) {
+      return;
+    }
+
+    setCopiedSectionId(group.id);
+    window.clearTimeout(copyTimerRef.current);
+    copyTimerRef.current = window.setTimeout(() => setCopiedSectionId(''), 1600);
+  };
+
+  const captureSelection = () => {
+    const selection = window.getSelection();
+    if (!selection || selection.isCollapsed || !readerRef.current) {
+      return;
+    }
+
+    const anchorNode = selection.anchorNode;
+    if (anchorNode && !readerRef.current.contains(anchorNode)) {
+      return;
+    }
+
+    const selectedText = selection.toString().replace(/\s+/g, ' ').trim();
+    if (selectedText.length >= 2 && selectedText.length <= 400) {
+      setPendingHighlight(selectedText);
+    }
+  };
+
+  const addHighlight = () => {
+    const snippet = pendingHighlight.replace(/\s+/g, ' ').trim();
+    if (snippet.length < 2) {
+      return;
+    }
+
+    setSavedHighlights((current) => {
+      if (current.some((item) => item.toLocaleLowerCase() === snippet.toLocaleLowerCase())) {
+        return current;
+      }
+
+      const next = [...current, snippet];
+      writeStoredJson(highlightStorageKey, next);
+      return next;
+    });
+
+    window.getSelection()?.removeAllRanges();
+    setPendingHighlight('');
+  };
+
+  const clearHighlights = () => {
+    setSavedHighlights([]);
+    writeStoredJson(highlightStorageKey, []);
+  };
+
+  const handleOutlineClick = (group) => {
+    if (closedSections[group.id]) {
+      setClosedSections((sections) => ({ ...sections, [group.id]: false }));
+    }
+  };
+
+  const changeSearchQuery = (value) => {
+    setSearchQuery(value);
+    setSearchMatchIndex(0);
+    lastScrollTargetRef.current = '';
+  };
+
+  const goToMatch = (direction) => {
+    if (searchMatchCount <= 0) {
+      return;
+    }
+
+    lastScrollTargetRef.current = '';
+    setSearchMatchIndex((index) => (index + direction + searchMatchCount) % searchMatchCount);
+  };
+
+  const isSearching = searchTerm.length > 0;
+
   return (
-    <div className="study-reader">
-      <header className="study-reader-header">
-        <div className="study-reader-heading">
-          <span className="study-reader-book-icon" aria-hidden="true">
-            <BookOpen size={22} />
-          </span>
-          <div>
-            <p className="study-reader-eyebrow">NaSu · General Knowledge</p>
-            <h3>Read, review, remember</h3>
-          </div>
-        </div>
-        <div className="study-reader-stats">
-          <span><List size={15} /> {groups.length || 1} sections</span>
-          <span><Clock3 size={15} /> {readingMinutes} min read</span>
-        </div>
-      </header>
-
-      <div className="study-reader-toolbar" aria-label="Reading controls">
-        <div className="study-reader-progress" aria-live="polite">
-          <div className="study-reader-progress-track" aria-hidden="true">
-            <span style={{ width: `${readingProgress}%` }} />
-          </div>
-          <span>{readingProgress}% read</span>
-        </div>
-        <div className="study-reader-controls">
-          {groups.length > 0 && (
-            <button type="button" onClick={toggleAllSections} className="study-reader-control-button">
-              {allExpanded ? <ChevronDown size={15} /> : <ChevronDown size={15} className="rotate-180" />}
-              {allExpanded ? 'Collapse all' : 'Expand all'}
-            </button>
-          )}
-          <div className="study-reader-font-controls" aria-label="Text size">
-            <button
-              type="button"
-              onClick={() => setFontSize((size) => Math.max(15, size - 1))}
-              disabled={fontSize <= 15}
-              aria-label="Decrease text size"
-            >
-              <Minus size={15} />
-            </button>
-            <span>Aa</span>
-            <button
-              type="button"
-              onClick={() => setFontSize((size) => Math.min(22, size + 1))}
-              disabled={fontSize >= 22}
-              aria-label="Increase text size"
-            >
-              <Plus size={15} />
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <div className="study-reader-body">
-        {groups.length > 1 && (
-          <nav aria-label="Jump to a note section" className="study-reader-outline">
-            <p className="study-reader-outline-title">Jump to a section</p>
-            <div className="study-reader-outline-items">
-              {groups.map((group) => (
-                <a key={group.id} href={`#${group.id}`} className="study-reader-outline-link">
-                  {group.label && <span>{group.label}</span>}
-                  {group.title}
-                </a>
-              ))}
+    <>
+      <div
+        ref={readerRef}
+        className={`study-reader ${focusMode ? 'is-focus-mode' : ''}`}
+        onMouseUp={captureSelection}
+        onKeyUp={captureSelection}
+      >
+        <header className="study-reader-header">
+          <div className="study-reader-heading">
+            <span className="study-reader-book-icon" aria-hidden="true">
+              <BookOpen size={22} />
+            </span>
+            <div>
+              <p className="study-reader-eyebrow">NaSu · General Knowledge</p>
+              <h3>Read, review, remember</h3>
             </div>
-          </nav>
-        )}
+          </div>
+          <div className="study-reader-stats">
+            <span><List size={15} /> {groups.length || 1} sections</span>
+            <span><Clock3 size={15} /> {readingMinutes} min read</span>
+          </div>
+        </header>
 
-        {introduction.length > 0 && (
-          <section className="study-reader-introduction" style={{ fontSize: `${fontSize}px` }}>
-            <p className="study-reader-introduction-label">Introduction</p>
-            {renderBlocks(introduction)}
-          </section>
-        )}
-
-        <div className="study-reader-sections">
-          {groups.map((group) => {
-            const isOpen = closedSections[group.id] !== true;
-
-            return (
-              <section id={group.id} key={group.id} className="study-reader-section">
+        <div className="study-reader-toolbar" aria-label="Reading controls">
+          <div className="study-reader-toolbar-row">
+            <div className="study-reader-progress" aria-live="polite">
+              <div className="study-reader-progress-track" aria-hidden="true">
+                <span style={{ width: `${readingProgress}%` }} />
+              </div>
+              <span>{readingProgress}% read</span>
+            </div>
+            <div className="study-reader-controls">
+              <button
+                type="button"
+                onClick={() => setSearchOpen((open) => !open)}
+                className={`study-reader-control-button ${searchOpen ? 'is-active' : ''}`}
+                aria-expanded={searchOpen}
+                aria-controls="study-reader-search-panel"
+              >
+                <Search size={15} />
+                Search
+              </button>
+              <button
+                type="button"
+                onClick={() => setFocusMode((active) => !active)}
+                className={`study-reader-control-button ${focusMode ? 'is-active' : ''}`}
+                aria-pressed={focusMode}
+                title={focusMode ? 'Exit focus mode' : 'Hide extra panels for distraction-free reading'}
+              >
+                {focusMode ? <Minimize2 size={15} /> : <Maximize2 size={15} />}
+                {focusMode ? 'Exit focus' : 'Focus'}
+              </button>
+              {groups.length > 0 && (
+                <button type="button" onClick={toggleAllSections} className="study-reader-control-button">
+                  {allExpanded
+                    ? <ChevronDown size={15} />
+                    : <ChevronDown size={15} className="rotate-180" />}
+                  {allExpanded ? 'Collapse all' : 'Expand all'}
+                </button>
+              )}
+              {groups.length > 0 && (
                 <button
                   type="button"
-                  className="study-reader-section-toggle"
-                  aria-expanded={isOpen}
-                  aria-controls={`${group.id}-content`}
-                  onClick={() => {
-                    setClosedSections((sections) => ({
-                      ...sections,
-                      [group.id]: isOpen,
-                    }));
-                  }}
+                  onClick={() => setBookmarkedOnly((active) => !active)}
+                  className={`study-reader-control-button ${bookmarkedOnly ? 'is-active' : ''}`}
+                  aria-pressed={bookmarkedOnly}
+                  title="Show only bookmarked sections"
                 >
-                  <span className="study-reader-section-title">
-                    {group.label && <span className="study-reader-section-label">{group.label}</span>}
-                    {group.title}
-                  </span>
-                  <ChevronDown size={20} className={isOpen ? '' : '-rotate-90'} />
+                  <Bookmark size={15} />
+                  Saved{bookmarkCount > 0 ? ` (${bookmarkCount})` : ''}
                 </button>
-                <div
-                  id={`${group.id}-content`}
-                  hidden={!isOpen}
-                  className="study-reader-section-content"
-                  style={{ fontSize: `${fontSize}px` }}
+              )}
+              <button
+                type="button"
+                onClick={addHighlight}
+                disabled={!pendingHighlight}
+                className="study-reader-control-button study-reader-highlight-button"
+                title="Select text in the notes, then click to save a highlight"
+              >
+                <Highlighter size={15} />
+                Highlight
+              </button>
+              {savedHighlights.length > 0 && (
+                <button
+                  type="button"
+                  onClick={clearHighlights}
+                  className="study-reader-icon-button study-reader-clear-highlights"
+                  aria-label="Clear saved highlights"
+                  title="Clear saved highlights"
                 >
-                  {renderBlocks(group.blocks)}
-                </div>
-              </section>
-            );
-          })}
+                  <X size={15} />
+                </button>
+              )}
+              <div className="study-reader-font-controls" aria-label="Text size">
+                <button
+                  type="button"
+                  onClick={() => setFontSize((size) => Math.max(15, size - 1))}
+                  disabled={fontSize <= 15}
+                  aria-label="Decrease text size"
+                >
+                  <Minus size={15} />
+                </button>
+                <span>Aa</span>
+                <button
+                  type="button"
+                  onClick={() => setFontSize((size) => Math.min(22, size + 1))}
+                  disabled={fontSize >= 22}
+                  aria-label="Increase text size"
+                >
+                  <Plus size={15} />
+                </button>
+              </div>
+            </div>
+          </div>
+
+          {searchOpen && (
+            <div id="study-reader-search-panel" className="study-reader-search">
+              <Search size={15} aria-hidden="true" className="study-reader-search-icon" />
+              <input
+                ref={searchInputRef}
+                type="search"
+                value={searchQuery}
+                onChange={(event) => changeSearchQuery(event.target.value)}
+                placeholder="Search these notes..."
+                aria-label="Search within these notes"
+              />
+              <span className="study-reader-search-count" role="status" aria-live="polite">
+                {searchTerm
+                  ? (searchMatchCount > 0
+                    ? `${searchMatchIndex + 1} / ${searchMatchCount}`
+                    : 'No matches')
+                  : 'Type to find text'}
+              </span>
+              <button
+                type="button"
+                onClick={() => goToMatch(-1)}
+                disabled={searchMatchCount === 0}
+                aria-label="Previous match"
+                title="Previous match"
+              >
+                <ChevronUp size={16} />
+              </button>
+              <button
+                type="button"
+                onClick={() => goToMatch(1)}
+                disabled={searchMatchCount === 0}
+                aria-label="Next match"
+                title="Next match"
+              >
+                <ChevronDown size={16} />
+              </button>
+              {searchQuery && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    changeSearchQuery('');
+                    searchInputRef.current?.focus();
+                  }}
+                  aria-label="Clear search"
+                  title="Clear search"
+                >
+                  <X size={16} />
+                </button>
+              )}
+            </div>
+          )}
         </div>
 
-        {groups.length === 0 && introduction.length === 0 && (
-          <p className="study-reader-empty">There is no note content to display yet.</p>
-        )}
+        <div className="study-reader-body">
+          {groups.length > 1 && (
+            <nav aria-label="Jump to a note section" className="study-reader-outline">
+              <p className="study-reader-outline-title">Jump to a section</p>
+              <div className="study-reader-outline-items">
+                {visibleGroups.map((group) => {
+                  const isActive = activeSectionId === group.id;
+
+                  return (
+                    <a
+                      key={group.id}
+                      href={`#${group.id}`}
+                      onClick={() => handleOutlineClick(group)}
+                      className={`study-reader-outline-link ${isActive ? 'is-active' : ''}`}
+                      aria-current={isActive ? 'location' : undefined}
+                    >
+                      {group.label && <span>{group.label}</span>}
+                      {group.title}
+                      {bookmarkedSections[group.id] && (
+                        <Bookmark size={13} aria-label="Bookmarked" className="study-reader-outline-bookmark" />
+                      )}
+                    </a>
+                  );
+                })}
+              </div>
+            </nav>
+          )}
+
+          {!bookmarkedOnly && introduction.length > 0 && (
+            <section className="study-reader-introduction" style={{ fontSize: `${fontSize}px` }}>
+              <p className="study-reader-introduction-label">Introduction</p>
+              {renderBlocks(introduction, highlight)}
+            </section>
+          )}
+
+          <div className="study-reader-sections">
+            {visibleGroups.map((group) => {
+              const isOpen = closedSections[group.id] !== true;
+              const isBookmarked = Boolean(bookmarkedSections[group.id]);
+
+              return (
+                <section
+                  id={group.id}
+                  key={group.id}
+                  className={`study-reader-section ${isBookmarked ? 'is-bookmarked' : ''}`}
+                >
+                  <div className="study-reader-section-header">
+                    <button
+                      type="button"
+                      className="study-reader-section-toggle"
+                      aria-expanded={isOpen}
+                      aria-controls={`${group.id}-content`}
+                      onClick={() => {
+                        setClosedSections((sections) => ({
+                          ...sections,
+                          [group.id]: isOpen,
+                        }));
+                      }}
+                    >
+                      <span className="study-reader-section-title">
+                        {group.label && <span className="study-reader-section-label">{group.label}</span>}
+                        {group.title}
+                      </span>
+                      <ChevronDown size={20} className={isOpen ? '' : '-rotate-90'} />
+                    </button>
+                    <div className="study-reader-section-actions">
+                      <button
+                        type="button"
+                        onClick={() => toggleBookmark(group.id)}
+                        className={`study-reader-icon-button ${isBookmarked ? 'is-active' : ''}`}
+                        aria-pressed={isBookmarked}
+                        aria-label={isBookmarked ? `Remove bookmark from ${group.title}` : `Bookmark ${group.title}`}
+                        title={isBookmarked ? 'Remove bookmark' : 'Bookmark this section'}
+                      >
+                        {isBookmarked ? <BookmarkCheck size={17} /> : <Bookmark size={17} />}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => copySection(group)}
+                        className="study-reader-icon-button"
+                        aria-label={`Copy text of ${group.title}`}
+                        title={copiedSectionId === group.id ? 'Copied!' : 'Copy section text'}
+                      >
+                        {copiedSectionId === group.id
+                          ? <Check size={17} aria-hidden="true" />
+                          : <Copy size={17} aria-hidden="true" />}
+                      </button>
+                    </div>
+                  </div>
+                  <div
+                    id={`${group.id}-content`}
+                    hidden={!isOpen}
+                    className="study-reader-section-content"
+                    style={{ fontSize: `${fontSize}px` }}
+                  >
+                    {isOpen && renderBlocks(group.blocks, highlight)}
+                  </div>
+                </section>
+              );
+            })}
+          </div>
+
+          {bookmarkedOnly && !isSearching && visibleGroups.length === 0 && (
+            <p className="study-reader-empty">
+              No bookmarked sections yet. Click the bookmark icon on any section to save it here.
+            </p>
+          )}
+
+          {isSearching && searchMatchCount === 0 && (
+            <p className="study-reader-empty" role="status">
+              No matches found for “{searchTerm}” in these notes.
+            </p>
+          )}
+
+          {groups.length === 0 && introduction.length === 0 && (
+            <p className="study-reader-empty">There is no note content to display yet.</p>
+          )}
+        </div>
       </div>
-    </div>
+
+      {showBackToTop && (
+        <button
+          type="button"
+          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+          className="study-reader-back-to-top"
+          aria-label="Back to top"
+        >
+          <ArrowUp size={17} />
+          <span>Top</span>
+        </button>
+      )}
+    </>
   );
 }

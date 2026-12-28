@@ -38,18 +38,18 @@ medicine and genetic disease diagnosis
 भनेको वैज्ञानिक ज्ञानको व्यावहारिक प्रयोग हो। यी दुईले मिलेर
 आधुनिक मानव जीवनका हरेक पक्षलाई रूपान्तरण गरेका छन्।
 क. कृषि र खाद्य उत्पादन
-हरित क्रान्ति (१९६०-७०): उच्च उत्पादन बीउ ,
+हरित क्रान्ति (१९६०–७०): उच्च उत्पादनशील जातका बीउ (HYV),
 रासायनिक मल र सिँचाइले खाद्य उत्पादन तिनगुणा
-जैव-प्रविधि बाली : कीटनाशक-प्रतिरोधी र
+जैव-प्रविधि बाली (GMO): कीटनाशक-प्रतिरोधी र
 खडेरी-सहिष्णु जात
-परिशुद्ध खेती: , ड्रोन र सेन्सरले इनपुट अनुकूलन
+परिशुद्ध खेती: GPS, ड्रोन र सेन्सरले कृषि सामग्रीको प्रयोग अनुकूलन
 कोल्ड चेन र खाद्य संरक्षण: प्रशीतन, पाश्चुरीकरण
 यान्त्रिकीकरण: ट्र्याक्टर, हार्भेस्टरले मानव श्रम कम
 ख. चिकित्सा र स्वास्थ्यसेवा
 खोपले बिफर, पोलियो, दादुरा नियन्त्रण/उन्मूलन गर्यो
 एन्टिबायोटिक (पेनिसिलिन — अलेक्ज्याण्डर फ्लेमिङ,
 १९२८) ले संक्रमण उपचारमा क्रान्ति
-निदान इमेजिङ: एक्स-रे (रोन्टजेन, १८९५), ,  स्क्यान,
+निदान इमेजिङ: एक्स-रे (रोन्टजेन, १८९५), MRI, CT स्क्यान,
 अल्ट्रासाउण्ड
 अंग प्रत्यारोपण, डायलेसिस र जीवन-समर्थन मेसिनहरू
 टेलिमेडिसिन र डिजिटल स्वास्थ्य रेकर्डले ग्रामीण पहुँच सुधार
@@ -85,25 +85,23 @@ Watt–Steam Engine.
 ग. सञ्चार र सूचना
 मुद्रण यन्त्र (गुटेनबर्ग, १४४०): सामूहिक साक्षरता र ज्ञान
 प्रसार
-टेलिग्राफ  टेलिफोन (बेल, १८७६)  रेडियो  टेलिभिजन
-इन्टरनेट
-इन्टरनेट ( १९६९; वर्ल्ड वाइड वेब — टिम
+टेलिग्राफ → टेलिफोन (बेल, १८७६) → रेडियो → टेलिभिजन → इन्टरनेट
+इन्टरनेट (ARPANET, १९६९; वर्ल्ड वाइड वेब — टिम
 बर्नर्स-ली, १९८९)
 मोबाइल फोन र स्मार्टफोन: सार्वत्रिक सञ्चार
-स्याटेलाइट: , मौसम पूर्वानुमान, विपद् प्रारम्भिक चेतावनी
+स्याटेलाइट सञ्चार: GPS, मौसम पूर्वानुमान, विपद् प्रारम्भिक चेतावनी
 सामाजिक सञ्जाल: तत्काल वैश्विक सूचना आदान-प्रदान
 घ. यातायात र ऊर्जा
-वाष्प इन्जिन (जेम्स वाट, १७६९)  रेलवे, जहाज, औद्योगिक
+वाष्प इन्जिन (जेम्स वाट, १७६९) → रेलवे, जहाज, औद्योगिक
 क्रान्ति
 आन्तरिक दहन इन्जिन: अटोमोबाइल (बेन्ज, १८८५), वायुयान
 (राइट ब्रदर्स, १९०३)
-परमाणु ऊर्जा: विद्युत उत्पादन (पहिलो परमाणु संयन्त्र,
-, १९५४)
+परमाणु ऊर्जा: विद्युत उत्पादन (पहिलो परमाणु संयन्त्र, USSR, १९५४)
 नवीकरणीय ऊर्जा: सौर्य, पवन, जलविद्युत
-बत्ती: साधारण बल्बभन्दा ८०% बढी ऊर्जा-कुशल
+LED बत्ती: साधारण बल्बभन्दा ८०% बढी ऊर्जा-कुशल
 परीक्षा सुझाव: आविष्कारक–आविष्कार जोडी सम्झनुस्:
-फ्लेमिङ–पेनिसिलिन; रोन्टजेन–-रे; बेल–टेलिफोन; बेन्ज–मोटरकार;
-राइट ब्रदर्स–हवाईजहाज; बर्नर्स-ली–; वाट–वाष्प इन्जिन।
+फ्लेमिङ–पेनिसिलिन; रोन्टजेन–एक्स-रे; बेल–टेलिफोन; बेन्ज–मोटरकार;
+राइट ब्रदर्स–हवाईजहाज; बर्नर्स-ली–वर्ल्ड वाइड वेब (WWW); वाट–वाष्प इन्जिन।
 1.8.2 Alternative Energy,
 ICT & Biotechnology
 १.८.२ वैकल्पिक ऊर्जा, सूचना-सञ्चार प्रविधि र
@@ -125,16 +123,17 @@ energy.
 Types of Alternative Energy वैकल्पिक ऊर्जाका प्रकारहरू
 Solar Energy: photovoltaic (PV) cells convert
 sunlight to electricity; solar thermal for heating
-सौर्य ऊर्जा: फोटोभोल्टेइक  सेलले सूर्यप्रकाशलाई विद्युतमा
+सौर्य ऊर्जा: फोटोभोल्टेइक (PV) सेलले सूर्यप्रकाशलाई विद्युतमा
 रूपान्तरण
 Wind Energy: wind turbines; Denmark leads
 globally (~50% electricity from wind)
 पवन ऊर्जा: पवन टर्बाइन; डेनमार्क विश्वमा अग्रणी (~५०%
 पवनबाट)
-Hydropower: Nepal's main renewable; 83,000
-MW potential, ~2,800 MW installed
-जलविद्युत: नेपालको मुख्य नवीकरणीय; ८३,०००  सम्भावना,
-~२,८००  स्थापित
+Hydropower: Nepal's main renewable; about
+83,000 MW theoretical potential, ~3,250 MW
+hydropower installed (2025)
+जलविद्युत: नेपालको मुख्य नवीकरणीय ऊर्जा; करिब ८३,००० MW
+सैद्धान्तिक सम्भावना, ~३,२५० MW स्थापित क्षमता (२०२५)
 Biogas: methane from organic waste/dung;
 widely used in Nepal's rural areas
 बायोग्यास: जैव अपशिष्ट/गोबरबाट मिथेन; नेपालको ग्रामीण क्षेत्रमा
@@ -148,7 +147,7 @@ potential in coastal areas
 ज्वारभाटा ऊर्जा: समुद्री ज्वार-भाटाले टर्बाइन चलाउँछ
 Hydrogen Energy: H2 fuel cells; zero emission;
 future fuel
-हाइड्रोजन ऊर्जा: 2 फ्युल सेल; शून्य उत्सर्जन; भविष्यको इन्धन
+हाइड्रोजन ऊर्जा: H2 फ्युल सेल; शून्य उत्सर्जन; भविष्यको इन्धन
 • Nepal's Biogas Support Programme (BSP) —
 installed 500,000+ biogas plants
 • Alternative Energy Promotion Centre
@@ -184,38 +183,38 @@ Blockchain: decentralised ledger; used in
 cryptocurrency (Bitcoin)
 5G Networks: ultra-fast mobile internet; enables
 IoT at scale
-बायोग्यास सहयोग कार्यक्रम  — ५,००,०००+
+बायोग्यास सहयोग कार्यक्रम (BSP) — ५,००,०००+
 बायोग्यास संयन्त्र स्थापना
-वैकल्पिक ऊर्जा प्रवर्द्धन केन्द्र  — सरकारी
+वैकल्पिक ऊर्जा प्रवर्द्धन केन्द्र (AEPC) — सरकारी
 नवीकरणीय ऊर्जा निकाय
 नेपालका दूरदराजका पहाडी क्षेत्रमा सौर्य होम सिस्टम
 व्यापक
 सुधारिएको चुल्होले जैव ऊर्जा प्रयोग र इनडोर वायु प्रदूषण
 कम
-परीक्षा सुझाव:  (वैकल्पिक ऊर्जा प्रवर्द्धन केन्द्र) प्रमुख
-सरकारी निकाय हो।  ले ५ लाखभन्दा बढी बायोग्यास संयन्त्र
+परीक्षा सुझाव: AEPC (वैकल्पिक ऊर्जा प्रवर्द्धन केन्द्र) प्रमुख
+सरकारी निकाय हो। BSP ले ५ लाखभन्दा बढी बायोग्यास संयन्त्र
 स्थापना गर्यो। नेपालमा ततोपानी क्षेत्रमा भूतापीय ऊर्जाको
 सम्भावना छ।
-ख. सूचना-सञ्चार प्रविधि
-ले दूरसञ्चार, प्रसारण मिडिया, ध्वनि-दृश्य प्रशोधन र
+ख. सूचना-सञ्चार प्रविधि (ICT)
+ICT ले दूरसञ्चार, प्रसारण मिडिया, ध्वनि-दृश्य प्रशोधन र
 प्रसारण प्रणालीहरूको व्यवस्थापनमा प्रयुक्त सबै प्रविधिहरू
 समेट्छ। यो आधुनिक ज्ञान अर्थव्यवस्थाको मेरुदण्ड हो।
-का प्रमुख घटकहरू
-हार्डवेयर: , , , हार्ड डिस्क, इनपुट/आउटपुट यन्त्र
+ICT का प्रमुख घटकहरू
+हार्डवेयर: CPU, RAM, ROM, हार्ड डिस्क, इनपुट/आउटपुट यन्त्र
 सफ्टवेयर: अपरेटिङ सिस्टम, अनुप्रयोग सफ्टवेयर, प्रोग्रामिङ भाषा
-इन्टरनेट: वैश्विक नेटवर्क;  — टिम बर्नर्स-ली (१९८९)
+इन्टरनेट: वैश्विक नेटवर्क; वर्ल्ड वाइड वेब (WWW) — टिम बर्नर्स-ली (१९८९)
 क्लाउड कम्प्युटिङ: इन्टरनेटमार्फत माग-अनुसारका कम्प्युटिङ स्रोत
-कृत्रिम बुद्धिमत्ता : मेसिन लर्निङ, प्राकृतिक भाषा प्रशोधन,
+कृत्रिम बुद्धिमत्ता (AI): मेसिन लर्निङ, प्राकृतिक भाषा प्रशोधन,
 रोबोटिक्स
 ब्लकचेन: विकेन्द्रीकृत लेजर; क्रिप्टोकरेन्सी (बिटकोइन) मा प्रयोग
-5 नेटवर्क: अति-द्रुत मोबाइल इन्टरनेट;  लाई व्यापक सक्षम
+5G नेटवर्क: अति-द्रुत मोबाइल इन्टरनेट; IoT लाई व्यापक सक्षम
 बनाउँछ
 Nepal: Nepal Telecom and Ncell as major
 providers; IT Policy 2015; Digital Nepal
 Framework 2019
-नेपाल: नेपाल टेलिकम र  प्रमुख सेवाप्रदायक;  नीति
+नेपाल: नेपाल टेलिकम र Ncell प्रमुख सेवाप्रदायक; IT नीति
 २०१५; डिजिटल नेपाल फ्रेमवर्क २०१९
-C. Biotechnology (-) जैव-प्रविधि
+C. Biotechnology / जैव-प्रविधि
 Biotechnology is the use of living systems and
 organisms to develop or make products.
 Modern biotechnology includes genetic
@@ -223,19 +222,19 @@ engineering, recombinant DNA technology,
 cloning, and stem cell research.
 जैव-प्रविधि भनेको जीवित प्रणाली र जीवहरूको प्रयोग गरेर
 उत्पादन विकास गर्ने विज्ञान हो। आधुनिक जैव-प्रविधिमा
-आनुवंशिक इन्जिनियरिङ, पुनः संयोजन  प्रविधि, क्लोनिङ र
+आनुवंशिक इन्जिनियरिङ, पुनः संयोजन DNA प्रविधि, क्लोनिङ र
 स्टेम सेल अनुसन्धान समावेश छन्।
 Biotechnology Applications जैव-प्रविधिका प्रयोगहरू
 Insulin production: E.coli bacteria engineered to
 produce human insulin (1982)
-इन्सुलिन उत्पादन: मानव इन्सुलिन उत्पादन गर्न .
+इन्सुलिन उत्पादन: मानव इन्सुलिन उत्पादन गर्न E. coli
 ब्याक्टेरिया इन्जिनियर (१९८२)
 Bt Crops (Bacillus thuringiensis): pest-resistant
 genetically modified crops
-बाली: कीट-प्रतिरोधी आनुवंशिक रूपान्तरित बाली
+Bt बाली: कीट-प्रतिरोधी आनुवंशिक रूपान्तरित बाली
 PCR (Polymerase Chain Reaction): amplifies DNA;
 used in COVID-19 testing
-:  प्रवर्धन; -19 परीक्षणमा प्रयोग
+PCR ले DNA प्रवर्धन गर्छ; COVID-19 परीक्षणमा प्रयोग
 Cloning: Dolly the sheep — first cloned mammal
 (1996, Scotland)
 क्लोनिङ: डली भेडी — पहिलो क्लोन स्तनधारी (१९९६, स्कटल्यान्ड)
@@ -245,7 +244,7 @@ mapped all ~20,500 human genes
 नक्सा
 CRISPR-Cas9: gene editing tool; potential cure for
 genetic diseases
--9: जिन सम्पादन उपकरण; आनुवंशिक रोगको
+CRISPR-Cas9: जिन सम्पादन उपकरण; आनुवंशिक रोगको
 सम्भावित उपचार
 Biofuels: ethanol from sugarcane/corn; biodiesel
 from algae
@@ -257,17 +256,11 @@ Nobel Prize 1993). CRISPR-Cas9 = Jennifer
 Doudna & Emmanuelle Charpentier (Nobel
 2020).
 परीक्षा सुझाव: डली भेडी (१९९६) = पहिलो क्लोन स्तनधारी।
-मानव जीनोम परियोजना २००३ मा सम्पन्न।  = क्यारी मुलिस
-(१९८३)। -9 = डाउडना र चार्पेन्टियर (नोबेल २०२०)।
-1.8.3 Evolution &
-Heredity | Health,
-Diseases, Vaccines |
-Food, Nutrition &
-Sanitation
-१.८.३ विकास र वंशाणु | स्वास्थ्य, रोग, खोप |
-खाना, पोषण र सरसफाइ
-A. Evolution & Heredity (
-) विकास र वंशाणु
+मानव जीनोम परियोजना २००३ मा सम्पन्न। PCR = क्यारी मुलिस
+(१९८३)। CRISPR-Cas9 = डाउडना र चार्पेन्टियर (नोबेल २०२०)।
+1.8.3 Evolution & Heredity, Health, Diseases, Vaccines, Food, Nutrition & Sanitation
+१.८.३ विकास र वंशाणु, स्वास्थ्य, रोग र खोप, खाना, पोषण र सरसफाइ
+A. Evolution & Heredity / विकास र वंशाणु
 Evolution is the change in the heritable
 characteristics of biological populations over
 successive generations. Heredity is the
@@ -296,16 +289,16 @@ Segregation and Independent Assortment (1865)
 वर्गीकरणका नियम (१८६५)
 DNA: Deoxyribonucleic Acid — carries genetic
 information; double helix (Watson & Crick, 1953)
-: डिअक्सिराइबोन्यूक्लिइक एसिड; द्विकुण्डलित संरचना
+DNA: डिअक्सिराइबोन्यूक्लिइक एसिड; द्विकुण्डलित संरचना
 (वाटसन र क्रिक, १९५३)
 Mutation: random change in DNA sequence;
 source of genetic variation
-उत्परिवर्तन :  अनुक्रममा अनियमित परिवर्तन;
+उत्परिवर्तन: DNA अनुक्रममा अनियमित परिवर्तन;
 आनुवंशिक विविधताको स्रोत
 Chromosomes in humans: 46 (23 pairs); sex
 chromosomes: XX (female), XY (male)
-मानवमा क्रोमोसोम: ४६ (२३ जोडी); लिंग क्रोमोसोम:  (महिला),
-(पुरुष)
+मानवमा क्रोमोसोम: ४६ (२३ जोडी); लिंग क्रोमोसोम: XX (महिला),
+XY (पुरुष)
 B. Health & Communicable Diseases
 स्वास्थ्य र संक्रामक रोग
 Major Communicable Diseases प्रमुख संक्रामक रोगहरू
@@ -325,7 +318,8 @@ HIV/AIDS: Human Immunodeficiency Virus;
 destroys CD4 T-cells; no cure, managed with ARV
 Leprosy (Kusta): Mycobacterium leprae; affects
 skin and nerves; MDT treatment
-Major Non-Communicable Diseases (NCD) Cardiovascular Disease (CVD): leading cause of
+Major Non-Communicable Diseases (NCD)
+Cardiovascular Disease (CVD): leading cause of
 death worldwide; includes heart attack, stroke
 Diabetes: Type 1 (insulin deficiency) and Type 2
 (insulin resistance); blood sugar disorder
@@ -333,7 +327,8 @@ Cancer: uncontrolled cell growth; lung, breast,
 cervical, colorectal most common
 Hypertension (High BP): 'silent killer'; major risk
 factor for CVD
-C. Vaccines ( / ) A vaccine is a biological preparation that
+C. Vaccines / खोपहरू
+A vaccine is a biological preparation that
 provides active acquired immunity to a
 particular disease. It typically contains an
 agent resembling a disease-causing
@@ -346,11 +341,11 @@ Tuberculosis; given at birth
 औलो : प्लाज्मोडियम परजीवी; एनोफिलिज मादा
 लामखुट्टेबाट फैलिन्छ
 डेंगु: एडिस एजिप्टाई लामखुट्टे; कुनै विशेष खोप छैन
--19: --2 कोरोनाभाइरस; महामारी २०२०-२०२२
-हैजा : भिब्रियो कोलेरी; जलजन्य;  मुख्य उपचार
-टाइफाइड: साल्मोनेला टाइफी; खाना/पानी दूषण;  खोप
-/: मानव प्रतिरक्षा न्यूनता भाइरस; 4 -कोशिका नष्ट
-गर्छ;  उपचार
+-19: SARS-CoV-2 कोरोनाभाइरस; महामारी २०२०-२०२२
+हैजा: भिब्रियो कोलेरी; जलजन्य; ORS मुख्य उपचार
+टाइफाइड: साल्मोनेला टाइफी; खाना/पानी दूषण; Vi खोप
+HIV/AIDS: मानव प्रतिरक्षा न्यूनता भाइरस; CD4 T-कोशिका नष्ट
+गर्छ; ARV उपचार
 कुष्ठरोग: माइकोब्याक्टेरियम लेप्री; छाला र नसालाई असर;
 उपचार
 प्रमुख गैर-संक्रामक रोगहरू
@@ -364,7 +359,7 @@ Tuberculosis; given at birth
 प्रतिरक्षा प्रदान गर्छ। एडवर्ड जेनरले पहिलो खोप विकास गरे
 (बिफर, १७९६)।
 महत्त्वपूर्ण खोपहरू
-: क्षयरोगविरुद्ध; जन्मकै दिन दिइन्छ
+BCG: क्षयरोगविरुद्ध; जन्मकै दिन दिइन्छ
 OPV/IPV (Oral/Inactivated Polio Vaccine):
 eradicated polio in Nepal (2014)
 DPT (Diphtheria, Pertussis, Tetanus): combined
@@ -383,7 +378,8 @@ Louis Pasteur = developed germ theory and
 rabies vaccine. Nepal achieved polio-free status
 in 2014.
 D. Food, Nutrition & Sanitation
-(,   ) Nutrients — Types and Functions Carbohydrates: main energy source; glucose,
+Nutrients — Types and Functions
+Carbohydrates: main energy source; glucose,
 starch, cellulose; 4 kcal/g
 Proteins: body-building; enzymes, hormones,
 antibodies; 4 kcal/g; amino acids (20 types)
@@ -397,27 +393,25 @@ Water: 60-70% of body weight; essential for all
 metabolic processes
 Fibre (Roughage): aids digestion; found in fruits,
 vegetables, whole grains
-/ (पोलियो खोप): नेपालमा पोलियो उन्मूलन (२०१४)
+OPV/IPV (पोलियो खोप): नेपालमा पोलियो उन्मूलन (२०१४)
 (डिप्थेरिया, काली खोकी, धनुष्टंकार): संयुक्त खोप
 (दादुरा, गाँठे रोग, रुबेला): ३ भाइरल रोगविरुद्ध
-हेपाटाइटिस : जन्मकै दिन; कलेजोको रोगविरुद्ध
--19 खोप:  (फाइजर, मोडर्ना), भाइरल भेक्टर
+हेपाटाइटिस B: जन्मकै दिन; कलेजोको रोगविरुद्ध
+COVID-19 खोप: mRNA (फाइजर, मोडर्ना), भाइरल भेक्टर
 (एस्ट्राजेनेका)
-खोप: सर्वाइकल क्यान्सर रोकथाम; ९-१४ वर्षका बालिकालाई
-नेपालको राष्ट्रिय खोप कार्यक्रम: , , --,
-, , ,
+HPV खोप: सर्वाइकल क्यान्सर रोकथाम; ९-१४ वर्षका बालिकालाई
+नेपालको राष्ट्रिय खोप कार्यक्रम: BCG, OPV,
+DPT-HepB-Hib, PCV, MMR, JE, TT
 परीक्षा सुझाव: एडवर्ड जेनर = प्रतिरक्षाविज्ञानका जनक
 (बिफर खोप, १७९६)। लुई पाश्चर = जीवाणु सिद्धान्त र रेबिज खोप।
 नेपाल २०१४ मा पोलियोमुक्त।
 खाना, पोषण र सरसफाइ
 पोषक तत्त्वहरू — प्रकार र कार्य
-कार्बोहाइड्रेट: मुख्य ऊर्जा स्रोत; ग्लुकोज, स्टार्च, सेलुलोज; ४
-/
-प्रोटिन: शरीर निर्माण; इन्जाइम, हर्मोन, एन्टिबडी; ४ /;
+कार्बोहाइड्रेट: मुख्य ऊर्जा स्रोत; ग्लुकोज, स्टार्च, सेलुलोज; ४ kcal/g
+प्रोटिन: शरीर निर्माण; इन्जाइम, हर्मोन, एन्टिबडी; ४ kcal/g;
 अमिनो एसिड (२०)
-बोसो/लिपिड: ऊर्जा भण्डार, ताप संरक्षण, हर्मोन संश्लेषण; ९
-/
-भिटामिन: जैव यौगिक; वसामा घुल्ने (,,,) र पानीमा घुल्ने (,)
+बोसो/लिपिड: ऊर्जा भण्डार, ताप संरक्षण, हर्मोन संश्लेषण; ९ kcal/g
+भिटामिन: जैव यौगिक; वसामा घुल्ने (A, D, E, K) र पानीमा घुल्ने (B, C)
 खनिज: क्याल्सियम (हड्डी), आइरन (हेमोग्लोबिन), आयोडिन
 (थाइरोइड), जिंक (प्रतिरक्षा)
 पानी: शरीरको ६०-७०%; सबै चयापचय प्रक्रियाका लागि आवश्यक
@@ -443,32 +437,36 @@ Sanitation refers to conditions relating to
 public health, especially adequate clean water
 supply and sewage disposal. Nepal's Open
 Defecation Free (ODF) declaration came in
-2019. WASH (Water, Sanitation, Hygiene) is
-the global framework addressing these issues.
+2019 (Ashoj 2076 BS; news reports place the
+announcement on 30 September/1 October 2019,
+so the exact day differs by source). WASH
+(Water, Sanitation, Hygiene) is the global
+framework addressing these issues.
 Exam Tip: Nepal declared itself Open
-Defecation Free (ODF) on November 20, 2019
-(World Children's Day). Goitre is due to iodine
-deficiency. Night blindness = Vitamin A
+Defecation Free (ODF) in 2019 (Ashoj 2076 BS;
+some sources give 1 October 2019). Goitre is due
+to iodine deficiency. Night blindness = Vitamin A
 deficiency. Rickets = Vitamin D deficiency.
 भिटामिन कमीका रोगहरू
-भिटामिन  कमी: रतन्धो ; जिरोफ्थाल्मिया
-भिटामिन 1 (थायामिन) कमी: बेरी-बेरी (स्नायु/हृदयरोग)
-भिटामिन 3 (नायासिन) कमी: पेलाग्रा (4: झाडापखाला, छाला रोग,
+भिटामिन A कमी: रतन्धो; जिरोफ्थाल्मिया
+भिटामिन B1 (थायामिन) कमी: बेरी-बेरी (स्नायु/हृदयरोग)
+भिटामिन B3 (नायासिन) कमी: पेलाग्रा (4D: झाडापखाला, छाला रोग,
 मानसिक रोग)
-भिटामिन 12 कमी: पर्निसियस एनिमिया; तन्त्रिका क्षति
-भिटामिन  (एस्कर्बिक एसिड) कमी: स्कर्भी — मसुडामा रगत,
+भिटामिन B12 कमी: पर्निसियस एनिमिया; तन्त्रिका क्षति
+भिटामिन C (एस्कर्बिक एसिड) कमी: स्कर्भी — मसुडामा रगत,
 कमजोरी
-भिटामिन  कमी: रिकेट्स (बालबालिका — नरम हड्डी);
+भिटामिन D कमी: रिकेट्स (बालबालिका — नरम हड्डी);
 ओस्टियोमलेसिया (वयस्क)
 आयोडिन कमी: घेंगा रोग ; नवजातमा क्रेटिनिज्म
 आइरन कमी: रक्त-अल्पता  — थकान, पहेंलो छाला
 सरसफाइ भनेको सार्वजनिक स्वास्थ्यसँग सम्बन्धित अवस्था हो
 — विशेषगरी सुरक्षित पानी आपूर्ति र ढल व्यवस्थापन। नेपालले
-२०१९ मा खुला दिसामुक्त  घोषणा गर्यो।  (पानी,
+२०१९ मा खुला दिसामुक्त (ODF) घोषणा गर्यो। WASH (पानी,
 सरसफाइ, स्वच्छता) वैश्विक ढाँचा हो।
-परीक्षा सुझाव: नेपालले २०१९ नोभेम्बर २० (विश्व बाल दिवस) मा
-खुला दिसामुक्त  घोषणा गर्यो। घेंगा = आयोडिन कमी। रतन्धो =
-भिटामिन  कमी। रिकेट्स = भिटामिन  कमी।
+परीक्षा सुझाव: नेपालले सन् २०१९ (असोज २०७६) मा खुला
+दिसामुक्त (ODF) घोषणा गर्यो। घेंगा = आयोडिन कमी। रतन्धो =
+भिटामिन A कमी। रिकेट्स = भिटामिन D कमी। केही स्रोतले ODF घोषणाको मिति
+१ अक्टोबर २०१९ उल्लेख गर्छन्।
 1.8.4 Materials Used in
 Daily Life: Soap, Plastics,
 Fibre, Glass, Fertilisers,
@@ -486,21 +484,21 @@ outward and hydrophobic (water-fearing) tails
 pointing inward, forming micelles.
 साबुन एक फ्याटी एसिडको लवण हो जुन सफाइमा प्रयोग हुन्छ। यो
 साबुनीकरण प्रक्रियाद्वारा बनाइन्छ — बोसो/तेललाई कडा क्षार
-( = कडा साबुन;  = नरम/तरल साबुन) सँग प्रतिक्रिया
+(NaOH = कडा साबुन; KOH = नरम/तरल साबुन) सँग प्रतिक्रिया
 गराएर। साबुनले माइसेल बनाएर ग्रिज र फोहोरलाई पानीसँग
 मिसाउन मद्दत गर्छ।
 Soap — Key Chemistry साबुनको रसायन
 Saponification: Fat + NaOH → Soap (sodium salt
 of fatty acid) + Glycerol
-साबुनीकरण: बोसो +   साबुन (सोडियम फ्याटी एसिड लवण) +
+साबुनीकरण: बोसो + NaOH → साबुन (सोडियम फ्याटी एसिड लवण) +
 ग्लिसरोल
 Hard soap: uses NaOH (sodium hydroxide) — e.g.
 toilet soap, laundry soap
-कडा साबुन:  (सोडियम हाइड्रोक्साइड) — जस्तै: नुहाउने, धुने
+कडा साबुन: NaOH (सोडियम हाइड्रोक्साइड) — जस्तै: नुहाउने, धुने
 साबुन
 Soft/liquid soap: uses KOH (potassium hydroxide)
 — e.g. shaving cream
-नरम/तरल साबुन:  (पोटासियम हाइड्रोक्साइड) — जस्तै: शेभिंग
+नरम/तरल साबुन: KOH (पोटासियम हाइड्रोक्साइड) — जस्तै: शेभिंग
 क्रिम
 Detergents: synthetic; work in hard water (unlike
 soap which forms scum)
@@ -538,7 +536,9 @@ Note: Plastic pollution is a major environmental
 concern. Single-use plastics (SUP) are banned in
 Nepal from 2023. Microplastics enter food chains
 via oceans.
-C. Fibre ( / ) Natural and Synthetic Fibres Cotton (Kapas): cellulose; from cotton plant;
+C. Fibre / तन्तु
+Natural and Synthetic Fibres
+Cotton (Kapas): cellulose; from cotton plant;
 breathable, absorbent
 Silk (Reshi): protein (fibroin); from silkworm
 (Bombyx mori) cocoon; lustrous
@@ -554,16 +554,16 @@ Rayon (Artificial Silk): regenerated cellulose from
 wood pulp; semi-synthetic
 Pashmina (Nepal): fine cashmere from Himalayan
 Chyangra (pashmina goat)
-: पानीका बोतल, खाना डब्बा — पुनःप्रयोगयोग्य
-: दूधका जग, डिटर्जेन्ट बोतल, पाइप
-: पाइप, तार, फ्लोरिङ — क्लोरिन युक्त
+PET: पानीका बोतल, खाना डब्बा — पुनःप्रयोगयोग्य
+HDPE: दूधका जग, डिटर्जेन्ट बोतल, पाइप
+PVC: पाइप, तार, फ्लोरिङ — क्लोरिन युक्त
 पोलिस्टाइरिन: स्टाइरोफोम कप, प्याकेजिङ
 बेकेलाइट: पहिलो कृत्रिम प्लास्टिक (बेकल्यान्ड, १९०७);
 थर्मोसेटिङ; सकेट, ह्यान्डल
 नायलन: सिन्थेटिक पोलिअमाइड फाइबर; बलियो; टुथब्रस, मोजा, डोरी
 टेफ्लन : भाँडाको नन-स्टिक कोटिङ; उच्च ताप प्रतिरोध
 नोट: प्लास्टिक प्रदूषण एक प्रमुख वातावरणीय समस्या हो।
-एकल-प्रयोग प्लास्टिक  नेपालमा २०२३ देखि प्रतिबन्धित।
+एकल-प्रयोग प्लास्टिक (SUP) नेपालमा २०२३ देखि प्रतिबन्धित।
 माइक्रोप्लास्टिक समुद्रमार्फत खाद्य शृंखलामा प्रवेश गर्छ।
 तन्तु / रेशा
 प्राकृतिक र कृत्रिम तन्तुहरू
@@ -586,20 +586,21 @@ combined with soda ash (Na2CO3) and
 limestone (CaCO3). It is produced by melting
 these raw materials at ~1700°C and then
 rapidly cooling (annealing).
-काँच मुख्यतः सिलिका (2, बालुवा), सोडा एश (23) र
-चुनढुंगा (3) मिसाएर बनाइएको अक्रिस्टलीय ठोस पदार्थ
-हो। यी कच्चा सामग्रीहरू ~१७०० मा पग्लाएर द्रुत गतिले
+काँच मुख्यतः सिलिका (SiO2, बालुवा), सोडा एश (Na2CO3) र
+चुनढुंगा (CaCO3) मिसाएर बनाइएको अक्रिस्टलीय ठोस पदार्थ
+हो। यी कच्चा सामग्रीहरू ~१७००°C मा पग्लाएर द्रुत गतिले
 चिसाएर (एनिलिङ) उत्पादन गरिन्छ।
 Types of Glass काँचका प्रकारहरू
 Soda-lime glass: most common (window panes,
 bottles); SiO2 + Na2O + CaO
-सोडा-लाइम काँच: सर्वसामान्य (झ्याल, बोतल); 2 + 2 +
+सोडा-लाइम काँच: सर्वसामान्य (झ्याल, बोतल); SiO2 + Na2O +
+CaO
 Borosilicate glass (Pyrex): heat-resistant; lab
 glassware, cookware
 बोरोसिलिकेट काँच (पाइरेक्स): ताप-प्रतिरोधी; प्रयोगशाला, भाँडाकुँडा
 Lead crystal glass: contains PbO; high refractive
 index; decorative items
-लेड क्रिस्टल काँच:  युक्त; उच्च अपवर्तन सूचकांक; सजावटी
+लेड क्रिस्टल काँच: PbO युक्त; उच्च अपवर्तन सूचकांक; सजावटी
 Tempered/Safety glass: rapidly cooled; 5×
 stronger; car windshields
 टेम्पर्ड/सुरक्षित काँच: द्रुत चिसाइ; ५ गुणा बलियो; गाडीको अगाडिको
@@ -617,21 +618,21 @@ added to soil to supply plant nutrients,
 primarily nitrogen (N), phosphorus (P), and
 potassium (K) — collectively NPK. They
 significantly increase agricultural productivity.
-मल भनेको मुख्यतः नाइट्रोजन , फस्फोरस  र पोटासियम
-— सामूहिक  — प्रदान गर्न माटोमा थपिने रासायनिक वा
+मल भनेको मुख्यतः नाइट्रोजन (N), फस्फोरस (P) र पोटासियम
+(K) — सामूहिक NPK — प्रदान गर्न माटोमा थपिने रासायनिक वा
 प्राकृतिक पदार्थ हो। यसले कृषि उत्पादकत्व उल्लेखनीय रूपमा
 बढाउँछ।
 Types of Fertilisers मलका प्रकारहरू
 Nitrogen fertilisers: Urea (CO(NH2)2 — 46% N);
 ammonium sulphate; promotes leaf growth
-नाइट्रोजन मल: युरिया ((2)2 — ४६% ); अमोनियम सल्फेट;
+नाइट्रोजन मल: युरिया (CO(NH2)2 — ४६% N); अमोनियम सल्फेट;
 पत्ती वृद्धि
 Phosphate fertilisers: superphosphate, DAP;
 promote root and flower development
-फस्फेट मल: सुपरफस्फेट, ; जरा र फूल विकास
+फस्फेट मल: सुपरफस्फेट, DAP; जरा र फूल विकास
 Potassium fertilisers: potash (KCl, K2SO4);
 improves disease resistance and fruit quality
-पोटासियम मल: पोटास (, 24); रोग प्रतिरोध र फलको
+पोटासियम मल: पोटास (KCl, K2SO4); रोग प्रतिरोध र फलको
 गुणस्तर
 NPK compound fertilisers: contain all three; used
 in modern farming
@@ -641,12 +642,12 @@ green manure, vermicompost
 जैविक मल: कम्पोस्ट, गोबर मल, हरियो मल, भर्मिकम्पोस्ट
 Biofertilisers: Rhizobium (fixes N in legumes),
 Azolla, Mycorrhizae
-जैव मल: राइजोबियम (दलहनमा  स्थिरीकरण), एजोला, माइकोराइजी
+जैव मल: राइजोबियम (दलहनमा N स्थिरीकरण), एजोला, माइकोराइजी
 Urea — most widely used nitrogen fertiliser in
 Nepal
 युरिया — नेपालमा सर्वाधिक प्रयोग हुने नाइट्रोजन मल
-F. Insecticides / Pesticides ( /
-) कीटनाशक / पीडानाशक
+F. Insecticides / Pesticides
+कीटनाशक / पीडानाशक
 Pesticides are substances used to destroy
 insects, weeds, fungi, or other organisms
 harmful to crops or humans. They are
@@ -658,11 +659,11 @@ nature.
 Types of Pesticides कीटनाशकका प्रकारहरू
 Insecticides: kill insects; e.g. DDT (now banned),
 Malathion, Chlorpyrifos
-इन्सेक्टिसाइड: कीटहरू मार्छ;  (अहिले प्रतिबन्धित),
+इन्सेक्टिसाइड: कीटहरू मार्छ; DDT (अहिले प्रतिबन्धित),
 म्यालाथियन
 Herbicides (Weedicides): kill weeds; e.g. 2,4-D;
 Glyphosate (Roundup)
-हर्बिसाइड (झारनाशक): झारहरू मार्छ; 2,4-; ग्लाइफोसेट
+हर्बिसाइड (झारनाशक): झारहरू मार्छ; 2,4-D; ग्लाइफोसेट
 (राउन्डअप)
 Fungicides: control fungal diseases; e.g.
 Mancozeb, Copper sulphate
@@ -675,7 +676,7 @@ Carbofuran
 नेमाटिसाइड: भूमि कृमि मार्छ; कार्बोफुरान
 Organochlorines (OC): e.g. DDT, Aldrin —
 persistent; banned in many countries
-अर्गानोक्लोरिन: , एल्ड्रिन — दीर्घस्थायी; धेरै देशमा
+अर्गानोक्लोरिन: DDT, एल्ड्रिन — दीर्घस्थायी; धेरै देशमा
 प्रतिबन्धित
 Organophosphates (OP): e.g. Malathion,
 Parathion — less persistent; affect nervous
@@ -703,28 +704,29 @@ Fleming(penicillin), Darwin(evolution),
 Mendel(genetics), Watson+Crick(DNA)
 • Alternative energy: Solar, Wind, Hydro, Biogas,
 Geothermal — AEPC promotes in Nepal
-• Nepal ODF declared: 20 Nov 2019 | Polio-free:
-2014
+• Nepal ODF declared: 2019 (Ashoj 2076 BS); polio-free: 2014
 • Vitamin deficiencies: A=night blindness,
 C=scurvy, D=rickets, B1=beri-beri, Iodine=goitre
-• Soap: fat + NaOH (saponification) | Bakelite: first
+• Soap: fat + NaOH (saponification); Bakelite: first
 synthetic plastic (1907)
-• Urea: 46% N (highest fertiliser) | DDT: banned
+• Urea: 46% N (highest fertiliser); DDT: banned
 (Stockholm Conv, 2001)
-नोट:  (डाइक्लोरोडाइफेनाइलट्राइक्लोरोइथेन) व्यापक
+नोट: DDT (डाइक्लोरोडाइफेनाइलट्राइक्लोरोइथेन) व्यापक
 कीटनाशक थियो तर खाद्य शृंखलामा जैव-विवर्धन र वन्यजन्तु
 (विशेषगरी चरा) लाई हानिका कारण प्रतिबन्धित भयो। राचेल
-कार्सनको 'साइलेन्ट स्प्रिङ' (१९६२) ले  खतरा उजागर गर्यो।
+कार्सनको 'साइलेन्ट स्प्रिङ' (१९६२) ले DDT को खतरा उजागर गर्यो।
 परीक्षा सुझाव: युरियामा सर्वाधिक नाइट्रोजन (४६%) छ।
-प्रतिबन्धित (स्टकहोम कन्भेन्सन, २००१)। बेकेलाइट = पहिलो
-कृत्रिम प्लास्टिक (१९०७)। साबुनीकरण = बोसो +   साबुन।
+DDT प्रतिबन्धित (स्टकहोम कन्भेन्सन, २००१)। बेकेलाइट = पहिलो
+कृत्रिम प्लास्टिक (१९०७)। साबुनीकरण = बोसो + NaOH → साबुन।
 रेशम = बम्बिक्स मोरी रेशम किराबाट।
 संक्षिप्त सार — विषय १.८
 प्रमुख आविष्कारक: जेनर(खोप), फ्लेमिङ(पेनिसिलिन),
-डार्विन(विकास), मेन्डेल(जेनेटिक्स), वाटसन+क्रिक
-नेपाल : २०१९ नोभेम्बर २० | पोलियोमुक्त: २०१४
-भिटामिन कमी: =रतन्धो, =स्कर्भी, =रिकेट्स, 1=बेरी-बेरी,
+डार्विन(विकास), मेन्डेल(जेनेटिक्स), वाटसन+क्रिक(DNA)
+नेपाल: सन् २०१९ (असोज २०७६) मा खुला दिसामुक्त; पोलियोमुक्त: २०१४
+वैकल्पिक ऊर्जा: सौर्य, पवन, जलविद्युत, बायोग्यास, भूतापीय;
+नेपालमा AEPC ले प्रवर्द्धन गर्छ।
+भिटामिन कमी: A=रतन्धो, C=स्कर्भी, D=रिकेट्स, B1=बेरी-बेरी,
 आयोडिन=घेंगा
-साबुन: बोसो +  (साबुनीकरण) | बेकेलाइट: पहिलो कृत्रिम
+साबुन: बोसो + NaOH (साबुनीकरण); बेकेलाइट: पहिलो कृत्रिम
 प्लास्टिक (१९०७)
-युरिया: ४६%  | : प्रतिबन्धित (स्टकहोम, २००१)
+युरिया: ४६% N; DDT प्रतिबन्धित (स्टकहोम, २००१)

@@ -55,8 +55,8 @@ Saturn, Uranus, Neptune.
 शुक्र / Venus | 108.2 million km | 0 | सबैभन्दा गर्म / Hottest planet
 पृथ्वी / Earth | 149.6 million km | 1 | जीवन भएको / Only planet with life
 मंगल / Mars | 227.9 million km | 2 | रातो ग्रह / Red Planet
-बृहस्पति / Jupiter | 778.5 million km | 95+ | सबैभन्दा ठूलो / Largest planet
-शनि / Saturn | 1,432 million km | 146+ | वलय भएको / Has rings
+बृहस्पति / Jupiter | 778.5 million km | 95 | सबैभन्दा ठूलो / Largest planet
+शनि / Saturn | 1,432 million km | 274+ | सबैभन्दा बढी उपग्रह / Most moons; has rings
 अरुण / Uranus | 2,867 million km | 27 | ठेठ घुम्छ / Rotates on its side
 वरुण / Neptune | 4,515 million km | 16 | सबैभन्दा चिसो / Coldest planet
 उपग्रह / प्राकृतिक उपग्रह (Natural Satellites / Moons)
@@ -64,8 +64,8 @@ Saturn, Uranus, Neptune.
 उपग्रह (Moon) भनेको ग्रहको वरिपरि परिक्रमा गर्ने
 A moon (natural satellite) is a natural celestial
 प्राकृतिक खगोलीय पिण्ड हो। पृथ्वीको एउटा मात्र
-प्राकृतिक उपग्रह छ — चन्द्रमा। बृहस्पतिको सबैभन्दा बढी
-उपग्रह छन् (९५+)। शनिको टाइटन सबैभन्दा ठूलो
+प्राकृतिक उपग्रह छ — चन्द्रमा। शनिको सबैभन्दा बढी
+उपग्रह छन् (२७४+, २०२५ सम्म); बृहस्पतिको ९५+ छन्। शनिको टाइटन सबैभन्दा ठूलो
 उपग्रहमध्ये एक हो। बृहस्पतिको गेनिमेड (Ganymede)
 सौरमण्डलको सबैभन्दा ठूलो उपग्रह हो।
 क्षुद्रग्रह (Asteroid) चट्टान र धातुका साना खगोलीय
@@ -75,8 +75,8 @@ Solar System.
 मंगल र बृहस्पतिको बीचमा रहेको 'क्षुद्रग्रह पट्टी'
 (Asteroid Belt) मा पाइन्छन्। सबैभन्दा ठूलो क्षुद्रग्रह
 सेरेस (Ceres) हो जसलाई अहिले 'बौने ग्रह'को दर्जा दिइएको
-satellite — the Moon. Jupiter has the most moons
-(95+). Saturn's Titan is one of the largest moons.
+satellite — the Moon. Saturn has the most moons
+(274+ as of 2025), while Jupiter has 95+. Saturn's Titan is one of the largest moons.
 Jupiter's Ganymede is the largest moon in the
 Asteroids are small rocky and metallic bodies
 that orbit the Sun. Most asteroids are found in
@@ -101,8 +101,7 @@ and gas. When nearing the Sun, the heat
 vaporises the ice forming a bright 'tail' that
 always points away from the Sun. Halley's Comet
 is the most famous, visible approximately every
-75–76 years — last seen in 1986, next expected in
-2061.
+75–76 years — last seen in 1986, next expected in 2061.
 धूमकेतुका भागहरू / Parts of a Comet
 • न्यूक्लियस (Nucleus): बरफ र धुलोको केन्द्रीय भाग / Icy, dusty core • कोमा (Coma): न्यूक्लियस वरिपरिको धुलो र ग्यासको बादल /
 Hazy cloud around nucleus • पुच्छर (Tail): दुई प्रकार — आयन पुच्छर र धुलो पुच्छर / Two types: Ion tail & Dust tail
@@ -155,9 +154,9 @@ cause day-night cycles, seasonal changes, and
 other geographical phenomena.
 गति (Motion) | अवधि (Duration) | अक्ष झुकाव (Axis Tilt) | परिणाम (Result)
 आफ्नै अक्षमा घुमाइ (Rotation/Self-rotation) | २३ घण्टा ५६ मिनेट (23 hrs 56 mins) | २३.५° | दिन र रात (Day and Night)
-सूर्यको परिक्रमा (Revolution/Orbital motion) | ३६५ दिन ६ घण्टा (365 days 6 hrs) | २३.५° | ऋतु परिवर्तन (Seasons)
+सूर्यको परिक्रमा (Revolution/Orbital motion) | ३६५ दिन ५ घण्टा ४८ मिनेट (365 days 5 hrs 48 min) | २३.५° | ऋतु परिवर्तन (Seasons)
 घुमाइ (Rotation) — विस्तृत विवरण / Rotation in Detail
-• पृथ्वी पश्चिमबाट पूर्वतर्फ (WestEast) घुम्छ — त्यसैले सूर्य पूर्वबाट उदाउँछ। Earth rotates West to East — hence
+• पृथ्वी पश्चिमबाट पूर्वतर्फ (West → East) घुम्छ — त्यसैले सूर्य पूर्वबाट उदाउँछ। Earth rotates West to East — hence
 the Sun rises in the East. • एक घुमाइमा २३ घन्टा ५६ मिनेट ४ सेकेन्ड लाग्छ (Sidereal Day)। One complete rotation
 takes 23 hrs 56 min 4 sec (Sidereal Day). • सौर दिन (Solar Day) = २४ घन्टा। / Solar Day = 24 hours. • घुमाइको
 गति भूमध्यरेखामा सबैभन्दा बढी (~१,६७५ km/h) र ध्रुवमा शून्य हुन्छ। Rotation speed is highest at Equator (~1,675
@@ -171,87 +170,39 @@ causes the change of seasons. • पेरिहेलियन (Perihelion): �
 Perihelion: ~Jan 3 — closest point to Sun (~147 million km). • अफेलियन (Aphelion): जुलाई ४ — सूर्यबाट सबैभन्दा
 टाढा (~१५.२ करोड km)। Aphelion: ~Jul 4 — farthest from Sun (~152 million km).
 द्रुत पुनरावलोकन / Quick Revision Summary
-• सौरमण्डलमा ग्रह संख्या / Number of planets in
-Solar System
-8 (बुध, शुक्र, पृथ्वी, मंगल, बृहस्पति, शनि, अरुण, वरुण) / 8 (Mercury,
-Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune)
-• सूर्यबाट सबैभन्दा नजिकको ग्रह / Closest planet
-to Sun
-बुध (Mercury) / Mercury
-• सूर्यबाट सबैभन्दा टाढाको ग्रह / Farthest planet
-from Sun
-वरुण (Neptune) / Neptune
-• सबैभन्दा ठूलो ग्रह / Largest planet बृहस्पति (Jupiter) / Jupiter
-• सबैभन्दा सानो ग्रह / Smallest planet बुध (Mercury) / Mercury
-• सबैभन्दा गर्म ग्रह / Hottest planet शुक्र (Venus) — ग्रीनहाउस प्रभावले / Venus (due to greenhouse
-effect)
-• सबैभन्दा चिसो ग्रह / Coldest planet वरुण (Neptune) / Neptune
-• वलय भएको ग्रह / Planet with most visible
-rings
-• पृथ्वीको प्राकृतिक उपग्रह / Earth's natural
-satellite
-• सबैभन्दा बढी उपग्रह भएको ग्रह / Planet with
-most moons
-शनि (Saturn) — सबैभन्दा प्रसिद्ध; अरुण र वरुणलाई पनि छ / Saturn
-(Uranus & Neptune also have rings)
-चन्द्रमा (Moon) / Moon
-• हेली धूमकेतुको अवधि / Halley's Comet period • पृथ्वीको अक्ष झुकाव / Earth's axial tilt • पृथ्वीको परिक्रमा अवधि / Earth's revolution
-period
-बृहस्पति (Jupiter) — ९५+ / Jupiter (95+)
-~७५–७६ वर्ष / ~75–76 years
-२३.५° / 23.5°
-• पृथ्वीको घुमाइ अवधि / Earth's rotation period • Big Bang कहिले भयो? / When did Big Bang
-occur?
-३६५ दिन ५ घण्टा ४८ मिनेट / 365 days 5 hrs 48 min
-२३ घण्टा ५६ मिनेट (Sidereal) / 23 hrs 56 min (Sidereal)
-~१३.८ अर्ब वर्ष पहिले / ~13.8 billion years ago
-• पृथ्वीको उमेर / Age of Earth ~४.५४ अर्ब वर्ष / ~4.54 billion years
-• सूर्यको प्रकाश पृथ्वी पुग्ने समय / Sunlight travel
-time to Earth
-~८ मिनेट १९ सेकेन्ड / ~8 minutes 19 seconds
-• IAU ले प्लुटोलाई कहिले हटायो? / When was Pluto
-reclassified?
-सन् २००६ / Year 2006
+तथ्य / Fact | उत्तर / Answer
+सौरमण्डलमा ग्रह संख्या / Number of planets in the Solar System | ८ / 8
+सूर्यबाट सबैभन्दा नजिकको ग्रह / Closest planet to the Sun | बुध / Mercury
+सूर्यबाट सबैभन्दा टाढाको ग्रह / Farthest planet from the Sun | वरुण / Neptune
+सबैभन्दा ठूलो ग्रह / Largest planet | बृहस्पति / Jupiter
+सबैभन्दा सानो ग्रह / Smallest planet | बुध / Mercury
+सबैभन्दा गर्म ग्रह / Hottest planet | शुक्र (ग्रीनहाउस प्रभावले) / Venus (due to the greenhouse effect)
+सबैभन्दा चिसो ग्रह / Coldest planet | वरुण / Neptune
+सबैभन्दा स्पष्ट वलय भएको ग्रह / Planet with the most visible rings | शनि / Saturn
+पृथ्वीको प्राकृतिक उपग्रह / Earth's natural satellite | चन्द्रमा / Moon
+सबैभन्दा बढी उपग्रह भएको ग्रह / Planet with the most moons | शनि — २७४+ / Saturn — 274+
+हेली धूमकेतुको अवधि / Halley's Comet period | ~७५–७६ वर्ष / ~75–76 years
+पृथ्वीको अक्ष झुकाव / Earth's axial tilt | २३.५° / 23.5°
+पृथ्वीको परिक्रमा अवधि / Earth's revolution period | ३६५ दिन ५ घण्टा ४८ मिनेट / 365 days 5 hrs 48 min
+पृथ्वीको घुमाइ अवधि / Earth's rotation period | २३ घण्टा ५६ मिनेट (Sidereal) / 23 hrs 56 min (Sidereal)
+Big Bang कहिले भयो? / When did the Big Bang occur? | ~१३.८ अर्ब वर्ष पहिले / ~13.8 billion years ago
+पृथ्वीको उमेर / Age of Earth | ~४.५४ अर्ब वर्ष / ~4.54 billion years
+सूर्यको प्रकाश पृथ्वी पुग्ने समय / Sunlight travel time to Earth | ~८ मिनेट १९ सेकेन्ड / ~8 minutes 19 seconds
+IAU ले प्लुटोलाई कहिले हटायो? / When was Pluto reclassified? | सन् २००६ / 2006
 परीक्षामा आउने महत्वपूर्ण तथ्यहरू / Exam-Focused Key Facts
 परीक्षामा आउने महत्वपूर्ण तथ्यहरू Exam-Focused Key Facts (MCQ Pointer)
-1. सूर्यको सतहको तापक्रम ~५,५०० °C र केन्द्रको ~१.५ करोड °C हो। Sun's surface temp ~5,500 °C; core ~15 million
-°C.
-2. सूर्यमा ७३% हाइड्रोजन र २५% हिलियम छ। ऊर्जा Nuclear Fusion बाट आउँछ। Sun is ~73% hydrogen, ~25%
-helium. Energy comes from nuclear fusion.
-3. बृहस्पति (Jupiter) सौरमण्डलको सबैभन्दा ठूलो ग्रह र शुक्र (Venus) सबैभन्दा गर्म ग्रह हो। Jupiter is the largest
-planet; Venus is the hottest planet.
-4. शनि (Saturn) मा सबैभन्दा स्पष्ट वलय (Rings) छन्। यो ग्यास ग्रह हो र पानीमा तैरिन्छ! Saturn has the most visible
-rings. It is less dense than water — it would float!
-5. 6. 7. 8. 9. 10
-.
-अरुण (Uranus) आफ्नो अक्षमा यस्तो ढल्केको छ कि यो 'छेउ' परेर घुम्छ (९७.७° tilt)। Uranus has an extreme axial
-tilt of 97.7° — it rolls on its side.
-पृथ्वीको आकार जियोइड (Geoid) हो — ध्रुवमा चेप्टो, भूमध्यमा फुलेको। Earth's shape is Geoid — flattened at
-poles, bulging at equator.
-पृथ्वी पश्चिमबाट पूर्वतर्फ घुम्छ  सूर्य पूर्वबाट उदाउँछ। Earth rotates WestEast  Sun rises in the East.
-अधिवर्ष (Leap Year) मा ३६६ दिन हुन्छ — हरेक ४ वर्षमा; तर १०० को गुणनफलले भाग लाग्ने तर ४०० ले नलाग्ने वर्षमा हुँदैन।
-Leap Year has 366 days every 4 years; except centuries not divisible by 400.
-हेली धूमकेतु (Halley's Comet) हरेक ~७५–७६ वर्षमा देखिन्छ; अन्तिम पटक १९८६, अर्को पटक २०६१ मा। Halley's
-Comet appears every ~75–76 years; last in 1986, next in 2061.
-Meteoroid (अन्तरिक्षमा)  Meteor (जल्दा/वायुमण्डलमा)  Meteorite (जमिनमा खस्दा)। Meteoroids in space
-Meteors when burning  Meteorites when they land.
-क्षुद्रग्रह पट्टी (Asteroid Belt) मंगल र बृहस्पतिको बीचमा छ। Asteroid Belt is located between Mars and
-11
-.
-Jupiter.
-12
-.
-पृथ्वीको भित्री क्रोड (Inner Core) ठोस र बाहिरी क्रोड (Outer Core) तरल अवस्थामा छ। Earth's inner core is solid;
-outer core is liquid.
-13
-.
-IAU ले सन् २००६ मा प्लुटोलाई ग्रहको दर्जाबाट हटायो। हाल सौरमण्डलमा ८ ग्रह छन्। In 2006, IAU reclassified Pluto.
-Solar System now has 8 planets.
-14
-.
-पेरिहेलियन (Perihelion): जनवरी ३ (सूर्यको नजिक); अफेलियन (Aphelion): जुलाई ४ (सूर्यबाट टाढा)। Perihelion ~Jan 3
-(closest to Sun); Aphelion ~Jul 4 (farthest from Sun).
-15
-.
-गेनिमेड (Ganymede, बृहस्पतिको उपग्रह) सौरमण्डलको सबैभन्दा ठूलो उपग्रह हो। Ganymede (moon of Jupiter) is
-the largest moon in the Solar System.
+• सूर्यको सतहको तापक्रम ~५,५०० °C र केन्द्रको ~१.५ करोड °C हो। Sun's surface temp ~5,500 °C; core ~15 million °C.
+• सूर्यमा ७३% हाइड्रोजन र २५% हिलियम छ। ऊर्जा Nuclear Fusion बाट आउँछ। Sun is ~73% hydrogen, ~25% helium. Energy comes from nuclear fusion.
+• बृहस्पति (Jupiter) सौरमण्डलको सबैभन्दा ठूलो ग्रह र शुक्र (Venus) सबैभन्दा गर्म ग्रह हो। Jupiter is the largest planet; Venus is the hottest planet.
+• शनि (Saturn) मा सबैभन्दा स्पष्ट वलय (Rings) छन्। यो ग्यास ग्रह हो र पानीमा तैरिन्छ! Saturn has the most visible rings. It is less dense than water — it would float!
+• अरुण (Uranus) आफ्नो अक्षमा यस्तो ढल्केको छ कि यो 'छेउ' परेर घुम्छ (९७.७° tilt)। Uranus has an extreme axial tilt of 97.7° — it rolls on its side.
+• पृथ्वीको आकार जियोइड (Geoid) हो — ध्रुवमा चेप्टो, भूमध्यमा फुलेको। Earth's shape is Geoid — flattened at poles, bulging at equator.
+• पृथ्वी पश्चिमबाट पूर्वतर्फ घुम्छ, त्यसैले सूर्य पूर्वबाट उदाउँछ। Earth rotates West to East, so the Sun rises in the East.
+• अधिवर्ष (Leap Year) मा ३६६ दिन हुन्छ — हरेक ४ वर्षमा; तर १०० को गुणनफलले भाग लाग्ने र ४०० ले नलाग्ने वर्षमा हुँदैन। Leap Year has 366 days every 4 years, except centuries not divisible by 400.
+• हेली धूमकेतु (Halley's Comet) हरेक ~७५–७६ वर्षमा देखिन्छ; अन्तिम पटक १९८६, अर्को पटक २०६१ मा। Halley's Comet appears every ~75–76 years; last in 1986, next in 2061.
+• उल्काश्म (Meteoroid) अन्तरिक्षमा हुन्छ, वायुमण्डलमा जल्दा उल्का (Meteor) देखिन्छ, र जमिनमा खसेको भाग उल्कापिण्ड (Meteorite) हो. Meteoroids are in space, meteors burn in the atmosphere, and meteorites reach the ground.
+• क्षुद्रग्रह पट्टी (Asteroid Belt) मंगल र बृहस्पतिको बीचमा छ। The Asteroid Belt lies between Mars and Jupiter.
+• पृथ्वीको भित्री क्रोड (Inner Core) ठोस र बाहिरी क्रोड (Outer Core) तरल अवस्थामा छ। Earth's inner core is solid; the outer core is liquid.
+• IAU ले सन् २००६ मा प्लुटोलाई ग्रहको दर्जाबाट हटायो। हाल सौरमण्डलमा ८ ग्रह छन्। In 2006, the IAU reclassified Pluto; the Solar System has 8 planets.
+• पेरिहेलियन (Perihelion): जनवरी ३ मा सूर्यको नजिक; अफेलियन (Aphelion): जुलाई ४ मा सूर्यबाट टाढा। Perihelion is around Jan 3 (closest to the Sun); Aphelion is around Jul 4 (farthest from the Sun).
+• गेनिमेड (Ganymede, बृहस्पतिको उपग्रह) सौरमण्डलको सबैभन्दा ठूलो उपग्रह हो। Ganymede, a moon of Jupiter, is the largest moon in the Solar System.

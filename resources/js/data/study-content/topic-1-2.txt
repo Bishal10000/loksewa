@@ -2,18 +2,14 @@
 १. महादेशहरू
 A continent is one of Earth's seven major landmasses. Continents are large, continuous, distinct landmasses
 separated by large bodies of water. They are arranged from largest to smallest as follows:
-Rank | Continent | Area (km²) | % Earth's Land | Countries
-1 Asia  एसिया 44,579,000 29.5% 49
-2 Africa  अफ्रिका 30,370,000 20.4% 54
-3 North America उत्तर अमेरिका 24,709,000 16.5% 23
-4 South America दक्षिण अमेरिका 17,840,000 12.0% 12
-5
-Antarctica
-अन्टार्कटिका 14,000,000 9.2% 0
-6 Europe  युरोप 10,530,000 6.8% 44
-7 Australia/Oceania
-अस्ट्रेलिया/ओसियानि
-या 7,687,000 5.9% 14
+Rank | Continent | महादेश | Area (km²) | Earth's Land | Countries
+1 | Asia | एसिया | 44,579,000 | 29.5% | 49
+2 | Africa | अफ्रिका | 30,370,000 | 20.4% | 54
+3 | North America | उत्तर अमेरिका | 24,709,000 | 16.5% | 23
+4 | South America | दक्षिण अमेरिका | 17,840,000 | 12.0% | 12
+5 | Antarctica | अन्टार्कटिका | 14,000,000 | 9.2% | 0
+6 | Europe | युरोप | 10,530,000 | 6.8% | 44
+7 | Australia/Oceania | अस्ट्रेलिया/ओसियानिया | 7,687,000 | 5.9% | 14
 Key Facts: Asia is the largest and most populous continent. Antarctica is the coldest, driest, and windiest
 continent. Australia is both a continent and a country. The total land area of all continents is approximately
 148.9 million km² (29% of Earth's surface).
@@ -25,20 +21,12 @@ continent. Australia is both a continent and a country. The total land area of a
 २. महासागरहरू
 Oceans cover approximately 71% of Earth's surface with a total area of about 361 million km². There are five
 officially recognized oceans.
-Rank | Ocean | Area (million km²) | Max Depth (m) | Notable Feature
-1 Pacific Ocean प्रशान्त महासागर 165.25 10,994 (Mariana
-Trench) Largest & Deepest
-2 Atlantic Ocean अटलान्टिक महासागर 106.46 8,376 (Puerto Rico
-Trench) Saltiest Ocean
-3 Indian Ocean हिन्द महासागर 70.56 7,258 (Java Trench) Warmest Ocean
-4 Southern (Antarctic)
-Ocean
-दक्षिणी (अन्टार्कटिक)
-महासागर
-21.96 7,236 (South
-Sandwich Trench) Coldest, Windiest
-5 Arctic Ocean आर्कटिक महासागर 14.06 5,625 (Fram Basin) Smallest &
-Shallowest
+Rank | Ocean | महासागर | Area (million km²) | Max Depth (m) | Notable Feature
+1 | Pacific Ocean | प्रशान्त महासागर | 165.25 | 10,994 (Mariana Trench) | Largest & Deepest
+2 | Atlantic Ocean | अटलान्टिक महासागर | 106.46 | 8,376 (Puerto Rico Trench) | Saltiest Ocean
+3 | Indian Ocean | हिन्द महासागर | 70.56 | 7,258 (Java Trench) | Warmest Ocean
+4 | Southern (Antarctic) Ocean | दक्षिणी (अन्टार्कटिक) महासागर | 21.96 | 7,236 (South Sandwich Trench) | Coldest, Windiest
+5 | Arctic Ocean | आर्कटिक महासागर | 14.06 | 5,625 (Fram Basin) | Smallest & Shallowest
 Key Facts: The Pacific Ocean alone is larger than all land areas combined. The deepest point on Earth is
 the Challenger Deep in the Mariana Trench (Pacific Ocean) at 10,994 m. The International Date Line passes
 through the Pacific Ocean.
@@ -48,13 +36,13 @@ through the Pacific Ocean.
 महासागर सबैभन्दा सानो महासागर हो।
 3. Poles — North & South
 ३. उत्तर र दक्षिण ध्रुव
-Feature North Pole  South Pole
-Location Centre of Arctic Ocean (90°N) Centre of Antarctica (90°S)
-Land/Water Floating sea ice — no land Landmass (Antarctica)
-Avg Temperature -43°C (winter); 0°C (summer) -49°C (annual avg); -89.2°C (record low)
-First Reached Robert Peary (USA), 1909 Roald Amundsen (Norway), 14 Dec 1911
-Daylight 6 months day, 6 months night 6 months day, 6 months night (opposite)
-Governing Body International Arctic Waters / UNCLOS Antarctic Treaty (1961) — 54 countries
+Feature | North Pole | South Pole
+Location | Centre of Arctic Ocean (90°N) | Centre of Antarctica (90°S)
+Land/Water | Floating sea ice — no land | Landmass (Antarctica)
+Avg Temperature | -43°C (winter); 0°C (summer) | -49°C (annual avg); -89.2°C (record low)
+First Reached | Robert Peary (USA), 1909 | Roald Amundsen (Norway), 14 Dec 1911
+Daylight | 6 months day, 6 months night | 6 months day, 6 months night (opposite)
+Governing Body | International Arctic Waters / UNCLOS | Antarctic Treaty (1961) — 54 countries
 ध्रुवहरू बारे मुख्य तथ्यहरू:
 उत्तर ध्रुव (९०) आर्कटिक महासागरको बीचमा तैरिरहेको समुद्री बरफमा अवस्थित छ। रोबर्ट पियरीले सन् १९०९ मा पहिलो पटक
 उत्तर ध्रुव पुगे। दक्षिण ध्रुव (९०) अन्टार्कटिका महाद्वीपमा अवस्थित छ। रोल्ड अमुन्डसेनले १४ डिसेम्बर १९११ मा पहिलो पटक
@@ -65,42 +53,40 @@ Governing Body International Arctic Waters / UNCLOS Antarctic Treaty (1961) — 
 ४क. अक्षांश
 Latitude lines (also called parallels) are imaginary horizontal lines that run east-west around the Earth, measuring
 angular distance north or south of the Equator. The Equator is at 0° latitude.
-Line of Latitude   Degrees Significance
-Equator भूमध्य रेखा 0° Divides N & S hemispheres; longest latitude line
-Tropic of Cancer कर्कट रेखा 23.5°N Sun directly overhead at summer solstice (Jun 21)
-Tropic of Capricorn मकर रेखा 23.5°S Sun directly overhead at winter solstice (Dec 22)
-Arctic Circle आर्कटिक वृत्त 66.5°N Midnight sun & polar night begin
-Antarctic Circle अन्टार्कटिक वृत्त 66.5°S Southern limit of midnight sun
-North Pole उत्तर ध्रुव 90°N Northernmost point on Earth
-South Pole दक्षिण ध्रुव 90°S Southernmost point on Earth
+Line of Latitude | अक्षांश रेखा | Degrees | Significance
+Equator | भूमध्य रेखा | 0° | Divides N & S hemispheres; longest latitude line
+Tropic of Cancer | कर्कट रेखा | 23.5°N | Sun directly overhead at summer solstice (Jun 21)
+Tropic of Capricorn | मकर रेखा | 23.5°S | Sun directly overhead at winter solstice (Dec 22)
+Arctic Circle | आर्कटिक वृत्त | 66.5°N | Midnight sun & polar night begin
+Antarctic Circle | अन्टार्कटिक वृत्त | 66.5°S | Southern limit of midnight sun
+North Pole | उत्तर ध्रुव | 90°N | Northernmost point on Earth
+South Pole | दक्षिण ध्रुव | 90°S | Southernmost point on Earth
 4b. Longitude
 ४ख. देशान्तर
 Longitude lines (also called meridians) are imaginary vertical lines running north-south, measuring angular
 distance east or west of the Prime Meridian (0°). There are 360 meridians total.
-Meridian   Degrees Significance
-Prime Meridian
-(Greenwich Meridian) प्रमुख देशान्तर रेखा 0° Passes through Greenwich, London; divides E & W
-hemispheres
-International Date Line अन्तर्राष्ट्रिय मिति रेखा 180° Opposite to Prime Meridian; date changes here
-Nepal Standard Time नेपाल मानक समय 88°45'E Nepal: UTC +5:45; unique 45-minute offset
+Meridian | देशान्तर | Degrees | Significance
+Prime Meridian (Greenwich Meridian) | प्रमुख देशान्तर रेखा | 0° | Passes through Greenwich, London; divides E & W hemispheres
+International Date Line | अन्तर्राष्ट्रिय मिति रेखा | 180° | Opposite to Prime Meridian; date changes here
+Nepal Standard Time | नेपाल मानक समय | 88°45'E | Nepal: UTC +5:45; unique 45-minute offset
 Key Facts: 1° of latitude ≈ 111 km. Total latitudinal lines = 181 (including equator). Total longitudinal lines =
 360. Nepal lies between 26°22'N – 30°27'N latitude and 80°04'E – 88°12'E longitude.
 अक्षांश र देशान्तर बारे मुख्य तथ्यहरू:
 अक्षांश रेखाहरू पूर्व-पश्चिम दिशामा चल्छन् र भूमध्य रेखाबाट उत्तर वा दक्षिण कोणात्मक दूरी नाप्छन्। भूमध्य रेखा (०) पृथ्वीलाई
-उत्तरी र दक्षिणी गोलार्धमा विभाजन गर्छ। प्रमुख देशान्तर रेखा (०) लन्डनको ग्रीनविचबाट गुज्रन्छ। नेपाल अक्षांश २६'
-उत्तरदेखि ३०७' उत्तर र देशान्तर ८००४' पूर्वदेखि ८८१२' पूर्वको बीचमा अवस्थित छ। नेपालको मानक समय +५:४५ छ।
+उत्तरी र दक्षिणी गोलार्धमा विभाजन गर्छ। प्रमुख देशान्तर रेखा (०) लन्डनको ग्रीनविचबाट गुज्रन्छ। नेपाल अक्षांश २६°२२′ उत्तरदेखि ३०°२७′ उत्तर र देशान्तर ८०°०४′ पूर्वदेखि ८८°१२′ पूर्वको बीचमा अवस्थित छ। नेपालको मानक समय +५:४५ छ।
 5. International Date Line & Time Zones
 ५. अन्तर्राष्ट्रिय मिति रेखा र समय क्षेत्र
 The International Date Line (IDL) is an imaginary line located at approximately 180° longitude (opposite the
 Prime Meridian). It serves as the boundary between two consecutive calendar dates.
-Feature Details
-Location Approximately 180° longitude in the Pacific Ocean
-Shape Not perfectly straight — zigzags to avoid splitting countries & islands (e.g., Fiji, Kiribati, Samoa)
-Date Change Crossing westward: add 1 day | Crossing eastward: subtract 1 day
-Time Zones Earth divided into 24 time zones (1 hour each, = 15° longitude each)
-UTC Coordinated Universal Time (UTC) is the global time standard based on the Prime Meridian
-First to see New Day Kiribati (Line Islands) — UTC +14
-Last to see New Day Baker Island / Howland Island (USA) — UTC -12
+Feature | Details
+Location | Approximately 180° longitude in the Pacific Ocean
+Shape | Not perfectly straight — zigzags to avoid splitting countries & islands (e.g., Fiji, Kiribati, Samoa)
+Date Change — crossing westward | Add 1 day
+Date Change — crossing eastward | Subtract 1 day
+Time Zones | Earth divided into 24 time zones (1 hour each; 15° longitude each)
+UTC | Coordinated Universal Time (UTC) is the global time standard based on the Prime Meridian
+First to see New Day | Kiribati (Line Islands) — UTC +14
+Last to see New Day | Baker Island / Howland Island (USA) — UTC -12
 Key Formula: For every 15° of longitude eastward → 1 hour ahead of UTC. For every 15° westward → 1
 hour behind UTC. Total time zones = 360° ÷ 15° = 24 zones.
 अन्तर्राष्ट्रिय मिति रेखा र समय क्षेत्र बारे मुख्य तथ्यहरू:
@@ -113,34 +99,30 @@ Mountains are elevated landforms rising at least 300 m above surrounding terrain
 concentrated in the Himalayan-Karakoram ranges of Asia.
 World's Highest Mountains — Top 10
 विश्वका सर्वोच्च पर्वतहरू — शीर्ष १०
-Rank Mountain  Height (m) Range Country
-1 Mt. Everest
-(Sagarmatha)
-सगरमाथा 8,848.86 Himalayas Nepal/China
-2 K2 (Godwin Austen) के–२ 8,611 Karakoram Pakistan/China
-3 Kangchenjunga कञ्चनजङ्घा 8,586 Himalayas Nepal/India
-4 Lhotse ल्होत्से 8,516 Himalayas Nepal/China
-5 Makalu मकालु 8,485 Himalayas Nepal/China
-6 Cho Oyu चो ओयु 8,188 Himalayas Nepal/China
-7 Dhaulagiri I धौलागिरि 8,167 Himalayas Nepal
-8 Manaslu मनासलु 8,163 Himalayas Nepal
-9 Nanga Parbat नङ्गा पर्बत 8,126 Himalayas Pakistan
-10 Annapurna I अन्नपूर्णा 8,091 Himalayas Nepal
+Rank | Mountain | नेपाली नाम | Height (m) | Range | Country
+1 | Mt. Everest (Sagarmatha) | सगरमाथा | 8,848.86 | Himalayas | Nepal/China
+2 | K2 (Godwin Austen) | के–२ | 8,611 | Karakoram | Pakistan/China
+3 | Kangchenjunga | कञ्चनजङ्घा | 8,586 | Himalayas | Nepal/India
+4 | Lhotse | ल्होत्से | 8,516 | Himalayas | Nepal/China
+5 | Makalu | मकालु | 8,485 | Himalayas | Nepal/China
+6 | Cho Oyu | चो ओयु | 8,188 | Himalayas | Nepal/China
+7 | Dhaulagiri I | धौलागिरि | 8,167 | Himalayas | Nepal
+8 | Manaslu | मनासलु | 8,163 | Himalayas | Nepal
+9 | Nanga Parbat | नङ्गा पर्बत | 8,126 | Himalayas | Pakistan
+10 | Annapurna I | अन्नपूर्णा | 8,091 | Himalayas | Nepal
 Key Facts: Nepal has 8 of the world's 14 peaks above 8,000 m (eight-thousanders). Mt. Everest was first
 summited by Sir Edmund Hillary (New Zealand) and Tenzing Norgay Sherpa (Nepal) on May 29, 1953.
 Major Mountain Ranges of the World
 विश्वका प्रमुख पर्वत श्रृंखलाहरू
-Range
-Location Highest Peak
-Himalayas हिमालय Asia (Nepal, India, China, Bhutan) Mt. Everest (8,848.86 m)
-Andes एन्डिज South America (7 countries) Aconcagua (6,961 m)
-Rockies रकी North America (USA, Canada) Mt. Elbert (4,399 m)
-Alps आल्प्स Europe (8 countries) Mont Blanc (4,808 m)
-Urals युराल Russia (Europe-Asia boundary) Mt. Narodnaya (1,895 m)
-Atlas Mountains एटलस पर्वत North Africa (Morocco, Algeria,
-Tunisia) Toubkal (4,167 m)
-Karakoram काराकोरम Pakistan, China, India K2 (8,611 m)
-Hindu Kush हिन्दुकुश Afghanistan, Pakistan Tirich Mir (7,708 m)
+Range | नेपाली नाम | Location | Highest Peak
+Himalayas | हिमालय | Asia (Nepal, India, China, Bhutan) | Mt. Everest (8,848.86 m)
+Andes | एन्डिज | South America (7 countries) | Aconcagua (6,961 m)
+Rockies | रकी | North America (USA, Canada) | Mt. Elbert (4,399 m)
+Alps | आल्प्स | Europe (8 countries) | Mont Blanc (4,808 m)
+Urals | युराल | Russia (Europe-Asia boundary) | Mt. Narodnaya (1,895 m)
+Atlas Mountains | एटलस पर्वत | North Africa (Morocco, Algeria, Tunisia) | Toubkal (4,167 m)
+Karakoram | काराकोरम | Pakistan, China, India | K2 (8,611 m)
+Hindu Kush | हिन्दुकुश | Afghanistan, Pakistan | Tirich Mir (7,708 m)
 पर्वतहरू बारे मुख्य तथ्यहरू:
 हिमालय पर्वत श्रृंखला विश्वकै सबैभन्दा अग्लो पर्वत श्रृंखला हो। नेपालमा ८,००० मिटर भन्दा अग्ला विश्वका १४ वटा शिखरहरू
 मध्ये ८ वटा अवस्थित छन्। सगरमाथा (८,८४८.८६ मिटर) विश्वको सबैभन्दा अग्लो शिखर हो। यसलाई सर एडमण्ड हिलारी र तेन्जिङ
@@ -149,22 +131,17 @@ Hindu Kush हिन्दुकुश Afghanistan, Pakistan Tirich Mir (7,708 m
 ७. मरुभूमिहरू
 A desert is any region that receives less than 250 mm (10 inches) of annual precipitation. Deserts cover about
 33% of Earth's land surface. They can be hot, cold, or polar.
-Rank Desert  Type Area (km²) Location
-1 Antarctic Desert अन्टार्कटिक मरुभूमि Polar (Cold) 14,200,000 Antarctica
-2 Arctic Desert आर्कटिक मरुभूमि Polar (Cold) 13,900,000 Arctic regions
-3 Sahara Desert सहारा मरुभूमि Subtropical
-(Hot) 9,200,000 North Africa
-4 Arabian Desert अरेबियन मरुभूमि Subtropical
-(Hot) 2,330,000 Middle East
-5 Gobi Desert गोबी मरुभूमि Cold Winter 1,295,000 China/Mongolia
-6 Patagonian Desert पटागोनियन मरुभूमि Cold Winter 673,000 Argentina
-7 Great Victoria
-Desert ग्रेट भिक्टोरिया मरुभूमि Subtropical
-(Hot) 647,000 Australia
-8 Kalahari Desert कालाहारी मरुभूमि Subtropical 570,000 Southern Africa
-9 Thar Desert थार मरुभूमि Subtropical
-(Hot) 200,000 India/Pakistan
-10 Atacama Desert अटाकामा मरुभूमि Coastal Cold 105,000 Chile/Peru
+Rank | Desert | नेपाली नाम | Type | Area (km²) | Location
+1 | Antarctic Desert | अन्टार्कटिक मरुभूमि | Polar (Cold) | 14,200,000 | Antarctica
+2 | Arctic Desert | आर्कटिक मरुभूमि | Polar (Cold) | 13,900,000 | Arctic regions
+3 | Sahara Desert | सहारा मरुभूमि | Subtropical (Hot) | 9,200,000 | North Africa
+4 | Arabian Desert | अरेबियन मरुभूमि | Subtropical (Hot) | 2,330,000 | Middle East
+5 | Gobi Desert | गोबी मरुभूमि | Cold Winter | 1,295,000 | China/Mongolia
+6 | Patagonian Desert | पटागोनियन मरुभूमि | Cold Winter | 673,000 | Argentina
+7 | Great Victoria Desert | ग्रेट भिक्टोरिया मरुभूमि | Subtropical (Hot) | 647,000 | Australia
+8 | Kalahari Desert | कालाहारी मरुभूमि | Subtropical | 570,000 | Southern Africa
+9 | Thar Desert | थार मरुभूमि | Subtropical (Hot) | 200,000 | India/Pakistan
+10 | Atacama Desert | अटाकामा मरुभूमि | Coastal Cold | 105,000 | Chile/Peru
 Key Facts: Antarctica is actually the world's largest desert. The Sahara is the largest hot desert. The
 Atacama Desert is the driest non-polar desert on Earth. The Thar Desert borders India and Pakistan.
 मरुभूमिहरू बारे मुख्य तथ्यहरू:
@@ -178,18 +155,14 @@ Atacama Desert is the driest non-polar desert on Earth. The Thar Desert borders 
 An earthquake is the shaking of Earth's surface caused by the sudden release of energy in the lithosphere,
 producing seismic waves. The point of origin inside the Earth is called the focus (Hypocenter) and the point on
 the surface directly above is the epicentre.
-Term  Explanation
-Focus / Hypocenter केन्द्र / हाइपोसेन्टर Origin point inside Earth where earthquake energy is released
-Epicentre उपरिकेन्द्र Point on Earth's surface directly above the focus
-Richter Scale रिक्टर स्केल Logarithmic scale measuring earthquake magnitude (0–9+); developed by
-Charles F. Richter (1935)
-Seismograph सिस्मोग्राफ Instrument used to record seismic waves
-Ring of Fire आगोको घेरा Horseshoe-shaped zone around Pacific Ocean with 90% of world's
-earthquakes & 75% of volcanoes
-Seismic Waves भूकम्पीय तरङ्ग P-waves (Primary/Compressional) and S-waves (Secondary/Shear) are
-main body waves
-Moment Magnitude
-(Mw) मोमेन्ट म्याग्नीच्यूड Now preferred scale over Richter for large earthquakes
+Term | नेपाली नाम | Explanation
+Focus / Hypocenter | केन्द्र / हाइपोसेन्टर | Origin point inside Earth where earthquake energy is released
+Epicentre | उपरिकेन्द्र | Point on Earth's surface directly above the focus
+Richter Scale | रिक्टर स्केल | Logarithmic scale measuring earthquake magnitude (0–9+); developed by Charles F. Richter (1935)
+Seismograph | सिस्मोग्राफ | Instrument used to record seismic waves
+Ring of Fire | आगोको घेरा | Horseshoe-shaped zone around Pacific Ocean with 90% of world's earthquakes & 75% of volcanoes
+Seismic Waves | भूकम्पीय तरङ्ग | P-waves (Primary/Compressional) and S-waves (Secondary/Shear) are main body waves
+Moment Magnitude (Mw) | मोमेन्ट म्याग्नीच्यूड | Now preferred scale over Richter for large earthquakes
 Nepal & Earthquakes: Nepal lies in a highly seismically active zone — the collision boundary of the Indian
 Plate and Eurasian Plate. The devastating 2015 Gorkha Earthquake measured Mw 7.8, killing over 9,000
 people.
@@ -197,21 +170,18 @@ people.
 ८ख. ज्वालामुखी
 A volcano is an opening in Earth's crust through which lava, ash, and gases erupt. The molten rock inside Earth is
 called magma; once it erupts, it is called lava.
-Type  Description
-Active Volcano सक्रिय ज्वालामुखी Currently erupting or likely to erupt (e.g. Mt. Etna, Italy; Mauna Loa,
-Hawaii)
-Dormant Volcano सुप्त ज्वालामुखी Not erupting but may in future (e.g. Mt. Fuji, Japan)
-Extinct Volcano शान्त/मृत ज्वालामुखी Unlikely to erupt again (e.g. Ben Nevis, Scotland)
-Volcano  Location Notable For
-Mauna Loa माउना लोआ Hawaii, USA World's largest active volcano (by
-volume)
-Mt. Vesuvius भेसुभियस Italy Destroyed Pompeii in 79 AD
-Krakatoa क्राकाटोआ Indonesia 1883 eruption caused global temperature
-drop
-Mt. St. Helens माउन्ट सेन्ट हेलेन्स Washington, USA Major 1980 eruption; Ring of Fire
-Etna एटना Sicily, Italy Tallest active volcano in Europe
-Cotopaxi कोटोपाक्सी Ecuador One of highest active volcanoes (5,897
-m)
+Type | नेपाली नाम | Description
+Active Volcano | सक्रिय ज्वालामुखी | Currently erupting or likely to erupt (e.g. Mt. Etna, Italy; Mauna Loa, Hawaii)
+Dormant Volcano | सुप्त ज्वालामुखी | Not erupting but may in future (e.g. Mt. Fuji, Japan)
+Extinct Volcano | शान्त/मृत ज्वालामुखी | Unlikely to erupt again (e.g. Ben Nevis, Scotland)
+
+Volcano | नेपाली नाम | Location | Notable For
+Mauna Loa | माउना लोआ | Hawaii, USA | World's largest active volcano (by volume)
+Mt. Vesuvius | भेसुभियस | Italy | Destroyed Pompeii in 79 AD
+Krakatoa | क्राकाटोआ | Indonesia | 1883 eruption caused global temperature drop
+Mt. St. Helens | माउन्ट सेन्ट हेलेन्स | Washington, USA | Major 1980 eruption; Ring of Fire
+Etna | एटना | Sicily, Italy | Tallest active volcano in Europe
+Cotopaxi | कोटोपाक्सी | Ecuador | One of highest active volcanoes (5,897 m)
 भूकम्प र ज्वालामुखी बारे मुख्य तथ्यहरू:
 भूकम्पको उत्पत्ति बिन्दुलाई केन्द्र (हाइपोसेन्टर) र पृथ्वीको सतहमा सोको माथिको बिन्दुलाई उपरिकेन्द्र भनिन्छ। 'आगोको घेरा'
 क्षेत्रमा विश्वका ९०% भूकम्प र ७५% ज्वालामुखी पर्छन्। नेपाल भारतीय प्लेट र युरेसियन प्लेटको टकरावमा रहेकाले भूकम्पको उच्च
@@ -220,17 +190,17 @@ m)
 ९. नदी र हिमनदीहरू
 9a. Major Rivers of the World
 ९क. विश्वका प्रमुख नदीहरू
-Rank River  Length (km) Continent Outflow
-1 Nile नाइल 6,650 Africa Mediterranean Sea
-2 Amazon अमेजन 6,400 S. America Atlantic Ocean
-3 Yangtze (Chang Jiang) याङ्त्जे 6,300 Asia East China Sea
-4 Mississippi-Missouri मिसिसिपी-मिसौरी 6,275 N. America Gulf of Mexico
-5 Yenisei-Angara येनिसी 5,539 Asia Arctic Ocean
-6 Yellow River (Huang He) पहेंलो नदी 5,464 Asia Bohai Sea
-7 Ob-Irtysh ओब-इर्तिश 5,410 Asia Arctic Ocean
-8 Congo (Zaire) कङ्गो 4,700 Africa Atlantic Ocean
-9 Amur-Argun अमुर 4,444 Asia Sea of Okhotsk
-10 Lena लेना 4,400 Asia Arctic Ocean
+Rank | River | नेपाली नाम | Length (km) | Continent | Outflow
+1 | Nile | नाइल | 6,650 | Africa | Mediterranean Sea
+2 | Amazon | अमेजन | 6,400 | S. America | Atlantic Ocean
+3 | Yangtze (Chang Jiang) | याङ्त्जे | 6,300 | Asia | East China Sea
+4 | Mississippi-Missouri | मिसिसिपी-मिसौरी | 6,275 | N. America | Gulf of Mexico
+5 | Yenisei-Angara | येनिसी | 5,539 | Asia | Arctic Ocean
+6 | Yellow River (Huang He) | पहेंलो नदी | 5,464 | Asia | Bohai Sea
+7 | Ob-Irtysh | ओब-इर्तिश | 5,410 | Asia | Arctic Ocean
+8 | Congo (Zaire) | कङ्गो | 4,700 | Africa | Atlantic Ocean
+9 | Amur-Argun | अमुर | 4,444 | Asia | Sea of Okhotsk
+10 | Lena | लेना | 4,400 | Asia | Arctic Ocean
 Key Facts: The Nile is the longest river but the Amazon carries the most water by volume (~20% of all fresh
 water discharged into oceans). Rivers originating from Nepal include the Koshi, Gandaki, and Karnali (all
 tributaries of the Ganges).
@@ -238,17 +208,13 @@ tributaries of the Ganges).
 ९ख. हिमनदीहरू
 A glacier is a large, slow-moving mass of compressed ice formed from accumulated snowfall over centuries.
 Glaciers cover about 10% of Earth's land surface and store about 69% of the world's fresh water.
-Glacier  Location Notable For
-Lambert-Fisher Glacier ल्याम्बर्ट हिमनदी Antarctica World's largest glacier (~400 km long)
-Malaspina Glacier मालास्पिना हिमनदी Alaska, USA Largest piedmont glacier in the world
-Siachen Glacier सियाचेन हिमनदी Karakoram, India/Pakistan Longest glacier outside polar regions
-(76 km)
-Gangotri Glacier गंगोत्री हिमनदी Uttarakhand, India Source of River Ganga; rapidly
-retreating
-Khumbu Glacier खुम्बु हिमनदी Nepal (Everest region) Highest glacier; starts near Everest
-Base Camp
-Perito Moreno Glacier पेरिटो मोरेनो हिमनदी Patagonia, Argentina One of few advancing glaciers in the
-world
+Glacier | नेपाली नाम | Location | Notable For
+Lambert-Fisher Glacier | ल्याम्बर्ट हिमनदी | Antarctica | World's largest glacier (~400 km long)
+Malaspina Glacier | मालास्पिना हिमनदी | Alaska, USA | Largest piedmont glacier in the world
+Siachen Glacier | सियाचेन हिमनदी | Karakoram, India/Pakistan | Longest glacier outside polar regions (76 km)
+Gangotri Glacier | गंगोत्री हिमनदी | Uttarakhand, India | Source of River Ganga; rapidly retreating
+Khumbu Glacier | खुम्बु हिमनदी | Nepal (Everest region) | Highest glacier; starts near Everest Base Camp
+Perito Moreno Glacier | पेरिटो मोरेनो हिमनदी | Patagonia, Argentina | One of few advancing glaciers in the world
 नदी र हिमनदीहरू बारे मुख्य तथ्यहरू:
 नाइल नदी (अफ्रिका, ६,६५० किमी) विश्वकै सबैभन्दा लामो नदी हो। अमेजन नदी सबैभन्दा धेरै पानी बहाउने नदी हो। नेपालबाट उत्पत्ति
 हुने प्रमुख नदीहरूमा कोशी, गण्डकी र कर्णाली छन् जुन गंगाका सहायक नदी हुन्। हिमनदीहरूले विश्वको लगभग ६९% मिठा पानी
@@ -257,88 +223,60 @@ world
 १०. तालहरू
 A lake is a body of water surrounded by land. Lakes can be freshwater or saltwater. They are formed by glacial
 activity, tectonic activity, volcanic craters, or human construction.
-Lake  Area (km²) Location Notable For
-Caspian Sea क्यास्पियन सागर 371,000 Europe/Asia (Russia,
-Kazakhstan, Iran...)
-World's largest lake
-(saltwater)
-Lake Superior सुपेरियर ताल 82,100 USA/Canada (Great Lakes) World's largest freshwater
-lake by surface area
-Lake Victoria भिक्टोरिया ताल 68,870 East Africa (Uganda, Tanzania,
-Kenya)
-Africa's largest lake;
-source of White Nile
-Lake Tanganyika टान्गान्यिका ताल 32,600 East Africa World's longest freshwater
-lake; 2nd deepest
-Lake Baikal बैकाल ताल 31,500 Siberia, Russia
-World's deepest lake
-(1,642 m); oldest (~25M
-yrs)
-Dead Sea मृत सागर 605 Jordan/Israel/Palestine Saltiest water body; lowest
-point on Earth (−430 m)
-Titicaca Lake टिटिकाका ताल 8,372 Bolivia/Peru World's highest navigable
-lake (3,812 m)
-Rara Lake रारा ताल 10.8 Mugu, Nepal Nepal's largest and
-deepest lake
-Phewa Lake फेवा ताल 4.43 Pokhara, Nepal Nepal's second-largest
-lake; famous tourist site
+Lake | नेपाली नाम | Area (km²) | Location | Notable For
+Caspian Sea | क्यास्पियन सागर | 371,000 | Europe/Asia (Russia, Kazakhstan, Iran...) | World's largest lake (saltwater)
+Lake Superior | सुपेरियर ताल | 82,100 | USA/Canada (Great Lakes) | World's largest freshwater lake by surface area
+Lake Victoria | भिक्टोरिया ताल | 68,870 | East Africa (Uganda, Tanzania, Kenya) | Africa's largest lake; source of White Nile
+Lake Tanganyika | टान्गान्यिका ताल | 32,600 | East Africa | World's longest freshwater lake; 2nd deepest
+Lake Baikal | बैकाल ताल | 31,500 | Siberia, Russia | World's deepest lake (1,642 m); oldest (~25M yrs)
+Dead Sea | मृत सागर | 605 | Jordan/Israel/Palestine | Saltiest water body; lowest point on Earth (−430 m)
+Titicaca Lake | टिटिकाका ताल | 8,372 | Bolivia/Peru | World's highest navigable lake (3,812 m)
+Rara Lake | रारा ताल | 10.6 | Mugu, Nepal | Largest freshwater lake in the Nepalese Himalayas; max depth ~167 m
+Phewa Lake | फेवा ताल | 5.7 | Pokhara, Nepal | Nepal's third-largest lake; most popular/visited lake in Nepal
 Key Facts: Lake Baikal holds ~20% of the world's unfrozen surface fresh water. The Dead Sea is 9.6×
 saltier than the ocean and sits 430 m below sea level. Lake Titicaca is the world's highest navigable lake.
-Nepal's largest lake is Rara Lake (Mugu district).
+Nepal's largest freshwater lake in the Himalayas is Rara Lake (Mugu district), with a maximum depth of about 167 m.
 तालहरू बारे मुख्य तथ्यहरू:
 क्यास्पियन सागर विश्वकै सबैभन्दा ठूलो ताल हो (लवण पानी)। लेक सुपेरियर सबैभन्दा ठूलो मिठा पानीको ताल हो। बैकाल ताल (रुस)
 विश्वकै सबैभन्दा गहिरो ताल हो (१,६४२ मिटर)। मृत सागर पृथ्वीको सबैभन्दा तल्लो बिन्दुमा (−४३० मिटर) अवस्थित छ। टिटिकाका
-ताल विश्वकै सबैभन्दा अग्लो नौवहन योग्य ताल हो। नेपालको सबैभन्दा ठूलो ताल रारा ताल (मुगु जिल्ला) हो।
+ताल विश्वकै सबैभन्दा अग्लो नौवहन योग्य ताल हो। नेपाली हिमालयको सबैभन्दा ठूलो मिठा पानीको ताल रारा ताल (मुगु जिल्ला) हो, जसको अधिकतम गहिराइ करिब १६७ मिटर छ।
 11. Climate, Trade Winds & Monsoon
 ११. जलवायु, व्यापारिक हावा र मनसुन
 11a. Climate Zones
 ११क. जलवायु क्षेत्रहरू
 Climate refers to the long-term average weather patterns of a region, typically averaged over 30 years. The
 Köppen Climate Classification is the most widely used system.
-Climate Zone
-Location
-(Latitude) Characteristics
-Tropical / Equatorial उष्णकटिबन्धीय 0° – 23.5° Hot & wet year-round; heavy rainfall; Amazon, Congo, SE
-Asia
-Subtropical / Arid उपोष्ण/शुष्क 23.5° – 35° Hot & dry; major deserts (Sahara, Arabian, Thar)
-Mediterranean भूमध्यसागरीय 30° – 45° Mild wet winters, hot dry summers; California, Mediterranean
-coast
-Temperate /
-Maritime शीतोष्ण/समुद्री 40° – 60° Moderate temperatures; well-distributed rainfall; W. Europe
-Continental महाद्वीपीय 40° – 70° Hot summers, cold winters; central USA, Central Asia,
-Russia
-Polar / Arctic ध्रुवीय/आर्कटिक 66.5° – 90° Extremely cold; very little precipitation; Arctic, Antarctica
-Mountain / Highland पहाडी/उच्च भूमि Varies Varies with altitude; Himalayas, Andes, Alps
+Climate Zone | नेपाली नाम | Location (Latitude) | Characteristics
+Tropical / Equatorial | उष्णकटिबन्धीय | 0° – 23.5° | Hot & wet year-round; heavy rainfall; Amazon, Congo, SE Asia
+Subtropical / Arid | उपोष्ण/शुष्क | 23.5° – 35° | Hot & dry; major deserts (Sahara, Arabian, Thar)
+Mediterranean | भूमध्यसागरीय | 30° – 45° | Mild wet winters, hot dry summers; California, Mediterranean coast
+Temperate / Maritime | शीतोष्ण/समुद्री | 40° – 60° | Moderate temperatures; well-distributed rainfall; W. Europe
+Continental | महाद्वीपीय | 40° – 70° | Hot summers, cold winters; central USA, Central Asia, Russia
+Polar / Arctic | ध्रुवीय/आर्कटिक | 66.5° – 90° | Extremely cold; very little precipitation; Arctic, Antarctica
+Mountain / Highland | पहाडी/उच्च भूमि | Varies | Varies with altitude; Himalayas, Andes, Alps
 11b. Trade Winds
 ११ख. व्यापारिक हावाहरू
 Trade Winds are steady, predictable winds blowing from subtropical high-pressure belts (30°N and 30°S) toward
 the equatorial low-pressure belt (Doldrums near 0°).
-Feature Details
-Direction (N. Hemisphere) Northeast Trade Winds — blow from NE to SW
-Direction (S. Hemisphere) Southeast Trade Winds — blow from SE to NW
-Latitude Range Between 30°N/S and the Equator (0°)
-Cause Differential heating of equator & subtropics; Earth's rotation deflects them (Coriolis Effect)
-Doldrums Region near equator with calm/light variable winds; low pressure; high rainfall; hot & humid
-Horse Latitudes 30°N and 30°S — high pressure belts with calm winds; where trade winds originate
-Importance Historically vital for sailing ships; influence rainfall patterns and ocean currents
+Feature | Details
+Direction (N. Hemisphere) | Northeast Trade Winds — blow from NE to SW
+Direction (S. Hemisphere) | Southeast Trade Winds — blow from SE to NW
+Latitude Range | Between 30°N/S and the Equator (0°)
+Cause | Differential heating of equator & subtropics; Earth's rotation deflects them (Coriolis Effect)
+Doldrums | Region near equator with calm/light variable winds; low pressure; high rainfall; hot & humid
+Horse Latitudes | 30°N and 30°S — high pressure belts with calm winds; where trade winds originate
+Importance | Historically vital for sailing ships; influence rainfall patterns and ocean currents
 11c. Monsoon
 ११ग. मनसुन
 The monsoon is a seasonal reversal of wind direction, causing wet and dry seasons. It is most pronounced in
 South and Southeast Asia. The word 'monsoon' derives from the Arabic word 'mausim' (meaning season).
-Type  Details
-Summer (SW)
-Monsoon ग्रीष्मकालीन मनसुन June–September; winds blow from ocean (SW) to land; brings heavy rainfall
-to South Asia, SE Asia
-Winter (NE) Monsoon शीतकालीन मनसुन October–March; winds blow from land (NE) to ocean; dry season in most of
-South Asia
-Onset in India भारतमा प्रवेश Southwest Monsoon arrives Kerala around June 1; reaches Nepal by
-mid-June
-Cause कारण Differential heating of land and sea; land heats faster, creating low pressure
-that draws moist oceanic winds inland
-Nepal's Monsoon नेपालको मनसुन June to September; brings ~80% of Nepal's annual rainfall; critical for
-agriculture
-Wettest Place सबैभन्दा बढी वर्षा Mawsynram, Meghalaya, India (avg. ~11,872 mm/year) — world's wettest
-place
+Type | नेपाली नाम | Details
+Summer (SW) Monsoon | ग्रीष्मकालीन मनसुन | June–September; winds blow from ocean (SW) to land; brings heavy rainfall to South Asia, SE Asia
+Winter (NE) Monsoon | शीतकालीन मनसुन | October–March; winds blow from land (NE) to ocean; dry season in most of South Asia
+Onset in India | भारतमा प्रवेश | Southwest Monsoon arrives Kerala around June 1; reaches Nepal by mid-June
+Cause | कारण | Differential heating of land and sea; land heats faster, creating low pressure that draws moist oceanic winds inland
+Nepal's Monsoon | नेपालको मनसुन | June to September; brings ~80% of Nepal's annual rainfall; critical for agriculture
+Wettest Place | सबैभन्दा बढी वर्षा | Mawsynram, Meghalaya, India (avg. ~11,872 mm/year) — world's wettest place
 Key Facts: The South Asian Monsoon affects over 2 billion people. El Niño weakens the South Asian
 Monsoon; La Niña strengthens it. The Coriolis Effect deflects trade winds right in N. Hemisphere, left in S.
 Hemisphere.
@@ -347,39 +285,32 @@ Hemisphere.
 हावाहरू प्रवाहित हुन्छन्। 'डोल्ड्रम्स' भूमध्य रेखाको नजिकको शान्त हावाको क्षेत्र हो। मनसुन एउटा मौसमी हावाको उल्टो प्रवाह हो
 जसले दक्षिण र दक्षिण-पूर्व एसियामा धेरै वर्षा गराउँछ। नेपालमा मनसुन जुनदेखि सेप्टेम्बरसम्म आउँछ र वार्षिक वर्षाको करिब
 ८०% यही मौसममा हुन्छ।
-Quick Revision — Important Facts at a Glance |
-# Fact /  Answer /
-1 Largest Continent /    Asia /  (44.6 million km²)
-2 Smallest Continent /    Australia/Oceania /
-3 Largest Ocean /    Pacific Ocean /
-4 Deepest Point on Earth /
-Challenger Deep, Mariana Trench (10,994 m)
-5 Highest Mountain /    Mt. Everest /  (8,848.86 m)
-6 Largest Desert /    Antarctic Desert (14.2 million km²)
-7 Largest Hot Desert /
-Sahara (9.2 million km²)
-8 Longest River /    Nile /  (6,650 km)
-9 Largest River by Volume /    Amazon /
-10 Deepest Lake /    Lake Baikal /   (1,642 m)
-11 Largest Lake /    Caspian Sea /   (371,000 km²)
-12 Saltiest Water Body /   Dead Sea /   (9.6x saltier than ocean)
-13 Highest Navigable Lake /
-Titicaca /  (3,812 m)
-14 Prime Meridian Passes Through /
-Greenwich, London / ,
-15 Nepal's Longitude Range /   80°04'E to 88°12'E
-16 Nepal's Latitude Range /   26°22'N to 30°27'N
-17 Nepal Standard Time /    UTC +5:45 (88°45'E meridian)
-18 Wettest Place on Earth /    Mawsynram, Meghalaya, India (~11,872 mm/yr)
-19 Tropic of Cancer /   23.5°N latitude
-20 Tropic of Capricorn /   23.5°S latitude
-21 Ring of Fire /   Pacific Ocean boundary; 90% earthquakes, 75% volcanoes
-22 Nepal Peaks above 8,000 m / ,
-8 of world's 14 eight-thousanders
-23 First Everest Summit /    Hillary & Tenzing Norgay, May 29, 1953
-24 Nepal's Largest Lake /
-Rara Lake /  , Mugu District
-25 Trade Wind Origin /
-30°N and 30°S (Horse Latitudes)
+Quick Revision — Important Facts at a Glance
+Fact | Answer
+Largest continent | Asia (44.6 million km²)
+Smallest continent | Australia/Oceania
+Largest ocean | Pacific Ocean
+Deepest point on Earth | Challenger Deep, Mariana Trench (10,994 m)
+Highest mountain | Mt. Everest (8,848.86 m)
+Largest desert | Antarctic Desert (14.2 million km²)
+Largest hot desert | Sahara (9.2 million km²)
+Longest river | Nile (6,650 km)
+Largest river by volume | Amazon
+Deepest lake | Lake Baikal (1,642 m)
+Largest lake | Caspian Sea (371,000 km²)
+Saltiest water body | Dead Sea (9.6 times saltier than the ocean)
+Highest navigable lake | Lake Titicaca (3,812 m)
+Prime Meridian passes through | Greenwich, London
+Nepal's longitude range | 80°04'E to 88°12'E
+Nepal's latitude range | 26°22'N to 30°27'N
+Nepal Standard Time | UTC +5:45 (88°45'E meridian)
+Wettest place on Earth | Mawsynram, Meghalaya, India (~11,872 mm/year)
+Tropic of Cancer | 23.5°N latitude
+Tropic of Capricorn | 23.5°S latitude
+Ring of Fire | Pacific Ocean boundary; 90% of earthquakes and 75% of volcanoes
+Nepal peaks above 8,000 m | 8 of the world's 14 eight-thousanders
+First Everest summit | Hillary and Tenzing Norgay, May 29, 1953
+Largest freshwater lake in the Nepalese Himalayas | Rara Lake, Mugu District (max depth ~167 m)
+Trade wind origin | 30°N and 30°S (Horse Latitudes)
 ✦ End of Topic 1.2 — Geography of the World ✦
 विषय १.२ — विश्वको भूगोल समाप्त

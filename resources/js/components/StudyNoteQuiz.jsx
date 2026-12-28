@@ -1,14 +1,67 @@
-import React, { useState } from 'react';
+import React, { useCallback, useMemo, useState } from 'react';
+import { Check, RefreshCw, RotateCcw, Shuffle, X } from 'lucide-react';
 
-export default function StudyNoteQuiz({ questions }) {
+const QUIZ_SIZE = 10;
+
+function shuffle(items) {
+  const copy = [...items];
+
+  for (let index = copy.length - 1; index > 0; index -= 1) {
+    const swapIndex = Math.floor(Math.random() * (index + 1));
+    [copy[index], copy[swapIndex]] = [copy[swapIndex], copy[index]];
+  }
+
+  return copy;
+}
+
+function buildQuiz(questions) {
+  const selected = shuffle(questions).slice(0, Math.min(QUIZ_SIZE, questions.length));
+
+  return selected.map((question, questionIndex) => {
+    const shuffledOptions = shuffle(
+      question.options.map((text, originalIndex) => ({
+        text,
+        isCorrect: originalIndex === question.answerIndex,
+      }))
+    );
+
+    return {
+      key: `${questionIndex}-${question.prompt}`,
+      prompt: question.prompt,
+      explanation: question.explanation,
+      options: shuffledOptions,
+      answerIndex: shuffledOptions.findIndex((option) => option.isCorrect),
+    };
+  });
+}
+
+export default function StudyNoteQuiz({ questions = [] }) {
+  const totalBankSize = questions.length;
+  const [attempt, setAttempt] = useState(0);
   const [selectedAnswers, setSelectedAnswers] = useState({});
+  const quizQuestions = useMemo(
+    () => buildQuiz(questions),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [questions, attempt]
+  );
+
+  const restartQuiz = useCallback(() => {
+    setSelectedAnswers({});
+    setAttempt((current) => current + 1);
+  }, []);
+
   const answeredCount = Object.keys(selectedAnswers).length;
-  const score = questions.reduce(
+  const score = quizQuestions.reduce(
     (total, question, index) => total + (selectedAnswers[index] === question.answerIndex ? 1 : 0),
     0
   );
+  const isComplete = answeredCount === quizQuestions.length && quizQuestions.length > 0;
+  const progressPercent = quizQuestions.length > 0
+    ? Math.round((answeredCount / quizQuestions.length) * 100)
+    : 0;
+  const scorePercent = isComplete ? Math.round((score / quizQuestions.length) * 100) : 0;
 
-  if (questions.length === 0) {
+  if (totalBankSize === 0) {
     return null;
   }
 
@@ -16,44 +69,68 @@ export default function StudyNoteQuiz({ questions }) {
     <section
       aria-labelledby="knowledge-check-title"
       style={{ backgroundColor: '#101827', borderColor: 'rgba(255,255,255,0.09)' }}
-      className="mt-10 rounded-2xl border p-5 sm:p-8"
+      className="study-quiz mt-10 rounded-2xl border p-5 sm:p-8"
     >
-      <header className="mb-6 flex flex-wrap items-end justify-between gap-4">
+      <header className="study-quiz-header mb-6 flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p style={{ color: '#93C5FD' }} className="mb-2 text-sm font-semibold uppercase tracking-wider">
+          <p style={{ color: '#93C5FD' }} className="mb-2 flex items-center gap-2 text-sm font-semibold uppercase tracking-wider">
+            <Shuffle size={15} />
             Quick knowledge check
           </p>
           <h2 id="knowledge-check-title" className="text-2xl font-bold">Test what you have read</h2>
           <p style={{ color: '#9CA3AF' }} className="mt-2 text-sm">
-            Choose an answer to see feedback and a short explanation.
+            {quizQuestions.length} randomized questions from this topic. Choose an answer to see feedback and an explanation.
           </p>
         </div>
-        <div
-          aria-live="polite"
-          style={{ backgroundColor: 'rgba(255,255,255,0.05)', color: '#D1D5DB' }}
-          className="rounded-lg px-4 py-2 text-sm font-medium"
-        >
-          Score: {score} / {questions.length}
-          <span style={{ color: '#9CA3AF' }} className="ml-2">
-            Answered: {answeredCount} / {questions.length}
+        <div className="study-quiz-score" aria-live="polite">
+          <span>
+            Score: <strong>{score}</strong> / {quizQuestions.length}
+          </span>
+          <span>
+            Answered: {answeredCount} / {quizQuestions.length}
           </span>
         </div>
       </header>
 
+      <div className="study-quiz-progress" aria-hidden="true">
+        <span style={{ width: `${progressPercent}%` }} />
+      </div>
+
+      {isComplete && (
+        <div
+          role="status"
+          aria-live="polite"
+          className={`study-quiz-summary ${scorePercent >= 60 ? 'is-pass' : 'is-retry'}`}
+        >
+          <div>
+            <p className="study-quiz-summary-title">
+              {scorePercent >= 80
+                ? 'Excellent! You have mastered this topic.'
+                : scorePercent >= 60
+                  ? 'Good work! Review the missed questions below.'
+                  : 'Keep going! Read the notes once more and try a fresh set.'}
+            </p>
+            <p className="study-quiz-summary-score">
+              You scored {score} out of {quizQuestions.length} ({scorePercent}%).
+            </p>
+          </div>
+        </div>
+      )}
+
       <ol className="space-y-5">
-        {questions.map((question, questionIndex) => {
+        {quizQuestions.map((question, questionIndex) => {
           const selectedAnswer = selectedAnswers[questionIndex];
           const isAnswered = selectedAnswer !== undefined;
           const isCorrect = selectedAnswer === question.answerIndex;
 
           return (
             <li
-              key={`${questionIndex}-${question.prompt}`}
+              key={question.key}
               style={{ backgroundColor: '#0B1220', borderColor: 'rgba(255,255,255,0.08)' }}
-              className="rounded-xl border p-4 sm:p-6"
+              className="study-quiz-question rounded-xl border p-4 sm:p-6"
             >
               <p style={{ color: '#9CA3AF' }} className="mb-3 text-xs font-semibold uppercase tracking-wider">
-                Question {questionIndex + 1} of {questions.length}
+                Question {questionIndex + 1} of {quizQuestions.length}
               </p>
               <h3 className="mb-5 text-lg font-semibold leading-7">{question.prompt}</h3>
 
@@ -61,29 +138,31 @@ export default function StudyNoteQuiz({ questions }) {
                 {question.options.map((option, optionIndex) => {
                   const isSelected = selectedAnswer === optionIndex;
                   const isCorrectOption = optionIndex === question.answerIndex;
-                  const optionStyle = isAnswered && isCorrectOption
-                    ? { backgroundColor: 'rgba(16,185,129,0.12)', borderColor: 'rgba(16,185,129,0.5)', color: '#A7F3D0' }
+                  const stateClass = isAnswered && isCorrectOption
+                    ? 'is-correct'
                     : isSelected
-                      ? { backgroundColor: 'rgba(248,113,113,0.12)', borderColor: 'rgba(248,113,113,0.5)', color: '#FECACA' }
-                      : { backgroundColor: 'rgba(255,255,255,0.035)', borderColor: 'rgba(255,255,255,0.1)', color: '#D1D5DB' };
+                      ? 'is-wrong'
+                      : '';
 
                   return (
                     <button
-                      key={option}
+                      key={option.text}
                       type="button"
                       disabled={isAnswered}
                       aria-pressed={isSelected}
                       onClick={() => setSelectedAnswers((answers) => ({ ...answers, [questionIndex]: optionIndex }))}
-                      style={optionStyle}
-                      className="flex min-h-12 items-center gap-3 rounded-lg border px-4 py-3 text-left text-sm transition hover:border-blue-400/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400 disabled:cursor-default"
+                      className={`study-quiz-option ${stateClass}`}
                     >
-                      <span
-                        style={{ backgroundColor: 'rgba(255,255,255,0.08)' }}
-                        className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-semibold"
-                      >
+                      <span className="study-quiz-option-letter">
                         {String.fromCharCode(65 + optionIndex)}
                       </span>
-                      <span>{option}</span>
+                      <span className="study-quiz-option-text">{option.text}</span>
+                      {isAnswered && isCorrectOption && (
+                        <Check size={18} aria-hidden="true" className="study-quiz-option-icon" />
+                      )}
+                      {isSelected && !isCorrectOption && (
+                        <X size={18} aria-hidden="true" className="study-quiz-option-icon" />
+                      )}
                     </button>
                   );
                 })}
@@ -93,14 +172,11 @@ export default function StudyNoteQuiz({ questions }) {
                 <div
                   role="status"
                   aria-live="polite"
-                  style={{
-                    backgroundColor: isCorrect ? 'rgba(16,185,129,0.09)' : 'rgba(248,113,113,0.09)',
-                    borderColor: isCorrect ? 'rgba(16,185,129,0.25)' : 'rgba(248,113,113,0.25)',
-                    color: isCorrect ? '#A7F3D0' : '#FECACA',
-                  }}
-                  className="mt-5 rounded-lg border px-4 py-3 text-sm leading-6"
+                  className={`study-quiz-feedback ${isCorrect ? 'is-correct' : 'is-wrong'}`}
                 >
-                  <strong>{isCorrect ? 'Correct.' : `Not quite. The answer is ${question.options[question.answerIndex]}.`}</strong>{' '}
+                  <strong>
+                    {isCorrect ? 'Correct.' : `Not quite. The answer is ${question.options[question.answerIndex].text}.`}
+                  </strong>{' '}
                   {question.explanation}
                 </div>
               )}
@@ -109,16 +185,18 @@ export default function StudyNoteQuiz({ questions }) {
         })}
       </ol>
 
-      {answeredCount > 0 && (
-        <button
-          type="button"
-          onClick={() => setSelectedAnswers({})}
-          style={{ color: '#93C5FD' }}
-          className="mt-5 rounded-lg px-3 py-2 text-sm font-semibold hover:bg-white/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400"
-        >
-          Try again
+      <div className="study-quiz-actions">
+        {answeredCount > 0 && !isComplete && (
+          <button type="button" onClick={restartQuiz} className="study-quiz-button">
+            <RotateCcw size={15} />
+            Start over
+          </button>
+        )}
+        <button type="button" onClick={restartQuiz} className="study-quiz-button is-primary">
+          <RefreshCw size={15} />
+          {answeredCount > 0 ? 'New shuffled quiz' : 'Shuffle and start'}
         </button>
-      )}
+      </div>
     </section>
   );
 }
