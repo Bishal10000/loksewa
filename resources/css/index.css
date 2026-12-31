@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -1136,6 +1135,57 @@ body {
   .study-reader-introduction {
     padding: 16px 15px;
   }
+}
+
+.seo-server-content {
+  min-height: 100vh;
+  padding: clamp(24px, 5vw, 72px);
+  color: #f9fafb;
+}
+
+.seo-server-content > * {
+  max-width: 72rem;
+  margin-inline: auto;
+}
+
+.seo-server-content h1,
+.seo-server-content h2,
+.seo-server-content h3 {
+  margin-block: 1.25rem 0.75rem;
+  color: #fff;
+}
+
+.seo-server-content p,
+.seo-server-content li {
+  max-width: 72rem;
+  margin-block: 0.5rem;
+  color: #d1d5db;
+  line-height: 1.75;
+}
+
+.seo-server-content a {
+  color: #bfdbfe;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.seo-server-content a:focus-visible {
+  outline: 2px solid #fca5a5;
+  outline-offset: 3px;
+}
+
+.seo-server-content ul,
+.seo-server-content ol {
+  padding-left: 1.5rem;
+}
+
+.seo-note-content {
+  overflow-x: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: #d1d5db;
+  font: inherit;
+  line-height: 1.7;
 }
 
 .study-reader-back-to-top {

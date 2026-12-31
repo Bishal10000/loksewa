@@ -1,15 +1,14 @@
 import React, { useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { Menu, X, BookOpen, FileText, Home } from 'lucide-react';
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const navigate = useNavigate();
-
   const navItems = [
     { label: 'Home', icon: Home, path: '/' },
     { label: 'Syllabus', icon: BookOpen, path: '/syllabus' },
     { label: 'Notes', icon: FileText, path: '/notes' },
+    { label: 'Guides', icon: BookOpen, path: '/guides' },
   ];
 
   return (
@@ -25,15 +24,15 @@ export default function Header() {
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center gap-8">
             {navItems.map((item) => (
-              <button
+              <Link
                 key={item.path}
-                onClick={() => navigate(item.path)}
-                className="flex items-center gap-2 whitespace-nowrap px-3 py-2 rounded-lg hover:bg-white/10 transition"
+                to={item.path}
+                className="flex items-center gap-2 whitespace-nowrap rounded-lg px-3 py-2 transition hover:bg-white/10"
                 style={{ color: '#9CA3AF' }}
               >
                 <item.icon size={18} />
                 <span className="font-medium">{item.label}</span>
-              </button>
+              </Link>
             ))}
             <a
               href="/admin/login"
@@ -46,9 +45,13 @@ export default function Header() {
 
           {/* Mobile Menu Button */}
           <button
+            type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="lg:hidden p-2 rounded-lg hover:bg-white/10 transition"
             style={{ color: '#9CA3AF' }}
+            aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-expanded={mobileMenuOpen}
+            aria-controls="mobile-navigation"
           >
             {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
@@ -56,12 +59,12 @@ export default function Header() {
 
         {/* Mobile Navigation */}
         {mobileMenuOpen && (
-          <div className="lg:hidden pb-4 space-y-2 border-t" style={{ borderTopColor: 'rgba(255,255,255,0.08)' }}>
+          <div id="mobile-navigation" className="lg:hidden pb-4 space-y-2 border-t" style={{ borderTopColor: 'rgba(255,255,255,0.08)' }}>
             {navItems.map((item) => (
-              <button
+              <Link
                 key={item.path}
+                to={item.path}
                 onClick={() => {
-                  navigate(item.path);
                   setMobileMenuOpen(false);
                 }}
                 className="w-full flex items-center gap-2 px-4 py-3 rounded-lg hover:bg-white/10 transition text-left"
@@ -69,7 +72,7 @@ export default function Header() {
               >
                 <item.icon size={18} />
                 <span className="font-medium">{item.label}</span>
-              </button>
+              </Link>
             ))}
             <a
               href="/admin/login"

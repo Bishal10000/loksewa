@@ -587,15 +587,23 @@ function renderHighlightedText(text, query, savedHighlights) {
   });
 }
 
+function renderLocalizedText(text, highlight) {
+  return text.split(/([\u0900-\u097F]+)/u).map((part, index) => (
+    /[\u0900-\u097F]/u.test(part)
+      ? <span key={`ne-${index}`} lang="ne">{highlight(part)}</span>
+      : <React.Fragment key={`text-${index}`}>{highlight(part)}</React.Fragment>
+  ));
+}
+
 function renderBlocks(blocks, highlight = (text) => text) {
   return blocks.map((block, index) => {
     if (block.type === 'heading') {
       return (
         <h4 key={`heading-${index}`} className="study-reader-subheading">
           {block.label && (
-            <span className="study-reader-subheading-label">{highlight(block.label)}</span>
+            <span className="study-reader-subheading-label">{renderLocalizedText(block.label, highlight)}</span>
           )}
-          {highlight(block.title)}
+          {renderLocalizedText(block.title, highlight)}
         </h4>
       );
     }
@@ -604,7 +612,7 @@ function renderBlocks(blocks, highlight = (text) => text) {
       return (
         <ul key={`list-${index}`} className="study-reader-list">
           {block.items.map((item, itemIndex) => (
-            <li key={`${itemIndex}-${item.slice(0, 20)}`}>{highlight(item)}</li>
+            <li key={`${itemIndex}-${item.slice(0, 20)}`}>{renderLocalizedText(item, highlight)}</li>
           ))}
         </ul>
       );
@@ -620,7 +628,7 @@ function renderBlocks(blocks, highlight = (text) => text) {
           {block.items.map((item, itemIndex) => (
             <li key={`${item.rank}-${itemIndex}`}>
               <span>{item.rank}</span>
-              <p>{highlight(item.text)}</p>
+              <p>{renderLocalizedText(item.text, highlight)}</p>
             </li>
           ))}
         </ol>
@@ -639,10 +647,10 @@ function renderBlocks(blocks, highlight = (text) => text) {
             <Lightbulb size={18} />
           </span>
           <div>
-            <p className="study-reader-callout-label">{highlight(block.label)}</p>
+            <p className="study-reader-callout-label">{renderLocalizedText(block.label, highlight)}</p>
             <ul className="study-reader-callout-points">
               {splitStudyPoints(block.text).map((point, pointIndex) => (
-                <li key={pointIndex}>{highlight(point)}</li>
+                <li key={pointIndex}>{renderLocalizedText(point, highlight)}</li>
               ))}
             </ul>
           </div>
@@ -665,7 +673,7 @@ function renderBlocks(blocks, highlight = (text) => text) {
               <thead>
                 <tr>
                   {headers.map((cell, cellIndex) => (
-                    <th key={`header-${cellIndex}`} scope="col">{highlight(cell)}</th>
+                    <th key={`header-${cellIndex}`} scope="col">{renderLocalizedText(cell, highlight)}</th>
                   ))}
                 </tr>
               </thead>
@@ -675,7 +683,7 @@ function renderBlocks(blocks, highlight = (text) => text) {
                 {rows.map((row, rowIndex) => (
                   <tr key={`row-${rowIndex}`}>
                     {row.map((cell, cellIndex) => (
-                      <td key={`cell-${cellIndex}`}>{highlight(cell)}</td>
+                      <td key={`cell-${cellIndex}`}>{renderLocalizedText(cell, highlight)}</td>
                     ))}
                   </tr>
                 ))}
@@ -695,10 +703,10 @@ function renderBlocks(blocks, highlight = (text) => text) {
             <li key={pointIndex}>
               {label ? (
                 <>
-                  <strong>{highlight(label[1])}</strong>
-                  {label[2] && <> {highlight(label[2])}</>}
+                  <strong>{renderLocalizedText(label[1], highlight)}</strong>
+                  {label[2] && <> {renderLocalizedText(label[2], highlight)}</>}
                 </>
-              ) : highlight(point)}
+              ) : renderLocalizedText(point, highlight)}
             </li>
           );
         })}

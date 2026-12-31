@@ -1,218 +1,119 @@
 import React from 'react';
-import { ExternalLink, Download } from 'lucide-react';
-// import Header from '../components/Header';
+import { Link } from 'react-router-dom';
 import ExamList from '../components/ExamList';
-import { exams, notes } from '../data';
-import { openPdfInNewTab } from '../lib/pdf';
+import { studyNotes } from '../data/studyNotes';
+import sitePages from '../../data/site-pages.json';
+
+const publishedNasuNotes = studyNotes.filter(
+  (note) => note.examSlugs.includes('nasu') && note.sourceFile
+);
 
 export default function HomePage() {
-  const handleViewPDF = (fileUrl) => {
-    void openPdfInNewTab(fileUrl);
-  };
-
-  const handleDownloadPDF = (fileUrl, title) => {
-    const link = document.createElement('a');
-    link.href = fileUrl;
-    link.download = `${title}.pdf`;
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-  };
   return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-950 to-slate-900">
-      {/* Header - TODO: Fix Vite React preamble error */}
-      {/* <Header /> */}
-
-      {/* Hero Section */}
-      <section className="hero-bg relative pt-32 pb-20 px-4">
+    <main className="min-h-screen bg-gradient-to-b from-slate-950 to-slate-900">
+      <section className="hero-bg relative px-4 pb-20 pt-24 sm:pt-32">
         <div className="mx-auto max-w-7xl text-center">
-          <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-2">
-            <span className="h-2 w-2 rounded-full bg-red-500"></span>
-            <span className="text-sm text-gray-300">Nepal's Loksewa Preparation Hub</span>
+          <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-2">
+            <span className="h-2 w-2 rounded-full bg-red-500" aria-hidden="true" />
+            <span className="text-sm text-gray-300">Independent Loksewa study resource</span>
           </div>
-
-          <h1 className="mb-4 text-5xl font-black text-white sm:text-6xl">
-            Clear Notes. Brilliant{' '}
-            <span className="bg-gradient-to-r from-red-500 to-orange-400 bg-clip-text text-transparent">
-              Structure
-            </span>
-            . Pass Loksewa.
+          <h1 className="mb-5 text-4xl font-black text-white sm:text-6xl">
+            Loksewa syllabus, notes and study guides
           </h1>
-
-          <p className="mx-auto mb-8 max-w-2xl text-lg text-gray-300">
-            Master Kharidar, Nayab Subba, Section Officer, and technical positions with expertly organized study materials and a focused, exam-first approach.
+          <p className="mx-auto mb-8 max-w-3xl text-lg leading-8 text-gray-300">
+            Find topic-based NaSu notes, an organized syllabus outline and practical preparation guidance.
+            Confirm current recruitment details with the official Public Service Commission notice.
           </p>
-
           <div className="flex flex-wrap justify-center gap-4">
-            <button className="btn-primary">Explore Exams</button>
-            <button className="btn-secondary">View All Notes</button>
-          </div>
-
-          {/* Stats */}
-          <div className="mt-16 grid grid-cols-2 gap-6 sm:grid-cols-4">
-            {[
-              { number: '6', label: 'Exam Positions' },
-              { number: '3', label: 'Service Levels' },
-              { number: '8+', label: 'Study Topics' },
-              { number: '∞', label: 'Your Potential' },
-            ].map((stat, idx) => (
-              <div key={idx} className="stats-item">
-                <div className="stats-number" style={{ color: '#DC143C' }}>
-                  {stat.number}
-                </div>
-                <div className="stats-label">{stat.label}</div>
-              </div>
-            ))}
+            <Link to="/syllabus" className="btn-primary">Browse syllabus</Link>
+            <Link to="/notes" className="btn-secondary">Explore study notes</Link>
           </div>
         </div>
       </section>
 
-      {/* Exams Section */}
       <ExamList />
 
-      {/* Notes Section */}
-      <section id="notes" className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-        <div className="mb-12 text-center">
-          <h2 className="section-title">Study Materials</h2>
-          <p className="section-subtitle">Comprehensive notes organized by topic and difficulty</p>
+      <section id="notes" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+        <header className="mb-9">
+          <h2 className="section-title">Published NaSu study notes</h2>
+          <p className="section-subtitle">
+            Topic-based reading with interactive knowledge checks where available.
+          </p>
+        </header>
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {publishedNasuNotes.map((note) => (
+            <article key={note.id} className="note-card">
+              <span className="note-tag generalknowledge">{note.categoryLabel}</span>
+              <h3 className="mt-4 text-lg font-bold text-white">{note.title}</h3>
+              <p className="mt-3 text-sm leading-6 text-gray-300">
+                Read the topic notes and use the knowledge check to review key ideas.
+              </p>
+              <Link
+                to={`/notes/nasu/${note.slug}`}
+                className="mt-5 inline-flex font-semibold text-blue-200 underline underline-offset-4 hover:text-white"
+              >
+                Read {note.title} notes
+              </Link>
+            </article>
+          ))}
         </div>
+        <Link to="/notes/nasu" className="mt-7 inline-flex font-semibold text-blue-200 underline underline-offset-4">
+          Browse all published NaSu notes
+        </Link>
+      </section>
 
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-          {notes.map((note) => (
-            <div key={note.id} className="note-card">
-              <span className={`note-tag ${note.category.toLowerCase().replace(/\s+/g, '')}`}>
-                {note.category}
-              </span>
-              <h4 className="note-card h4">{note.title}</h4>
-              <p className="note-card p">{note.description}</p>
-              <div className="mt-3 flex gap-2 text-xs text-gray-400">
-                <span>{note.pages} pages</span>
-                <span>•</span>
-                <span>Level {note.difficulty}</span>
-              </div>
-
-              {/* PDF Action Buttons */}
-              <div style={{ display: 'flex', gap: '10px', marginTop: '16px', paddingTop: '16px', borderTop: '1px solid rgba(255,255,255,0.06)', flexDirection: 'column' }} className="sm:flex-row">
-                {note.file_url ? (
-                  <>
-                    <button
-                      onClick={() => handleViewPDF(note.file_url)}
-                      style={{
-                        background: 'rgba(220,20,60,0.1)',
-                        border: '1px solid rgba(220,20,60,0.3)',
-                        color: '#DC143C',
-                        borderRadius: '8px',
-                        padding: '10px 20px',
-                        fontWeight: '600',
-                        fontSize: '14px',
-                        cursor: 'pointer',
-                        transition: 'all 0.2s ease',
-                        display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        gap: '8px',
-                      }}
-                      onMouseEnter={(e) => {
-                        e.target.style.background = 'rgba(220,20,60,0.2)';
-                        e.target.style.borderColor = '#DC143C';
-                      }}
-                      onMouseLeave={(e) => {
-                        e.target.style.background = 'rgba(220,20,60,0.1)';
-                        e.target.style.borderColor = 'rgba(220,20,60,0.3)';
-                      }}
-                    >
-                      <ExternalLink size={16} />
-                      View PDF
-                    </button>
-                    <button
-                      onClick={() => handleDownloadPDF(note.file_url, note.title)}
-                      style={{
-                        background: 'rgba(255,255,255,0.05)',
-                        border: '1px solid rgba(255,255,255,0.1)',
-                        color: '#9CA3AF',
-                        borderRadius: '8px',
-                        padding: '10px 20px',
-                        fontWeight: '600',
-                        fontSize: '14px',
-                        cursor: 'pointer',
-                        transition: 'all 0.2s ease',
-                        display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        gap: '8px',
-                      }}
-                      onMouseEnter={(e) => {
-                        e.target.style.color = '#F9FAFB';
-                        e.target.style.borderColor = 'rgba(255,255,255,0.25)';
-                      }}
-                      onMouseLeave={(e) => {
-                        e.target.style.color = '#9CA3AF';
-                        e.target.style.borderColor = 'rgba(255,255,255,0.1)';
-                      }}
-                    >
-                      <Download size={16} />
-                      Download
-                    </button>
-                  </>
-                ) : (
-                  <div
-                    style={{
-                      background: 'rgba(255,255,255,0.04)',
-                      color: '#4B5563',
-                      border: '1px solid rgba(255,255,255,0.06)',
-                      borderRadius: '8px',
-                      padding: '10px 20px',
-                      fontSize: '13px',
-                      cursor: 'not-allowed',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                    }}
-                  >
-                    PDF Coming Soon
-                  </div>
-                )}
-              </div>
-            </div>
+      <section className="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8" aria-labelledby="home-faq">
+        <header className="mb-8">
+          <h2 id="home-faq" className="text-2xl font-bold text-white sm:text-3xl">Frequently asked questions</h2>
+        </header>
+        <div className="space-y-4">
+          {sitePages.faqs.map((faq) => (
+            <article key={faq.question} className="rounded-xl border border-white/10 bg-slate-900 p-5">
+              <h3 className="mb-2 text-lg font-semibold text-white">{faq.question}</h3>
+              <p className="leading-7 text-gray-300">{faq.answer}</p>
+            </article>
           ))}
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="border-t border-white/10 bg-black/50 py-12">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-8 md:grid-cols-4">
-            <div>
-              <h3 className="text-lg font-bold text-white">LokSewa Pathshala</h3>
-              <p className="mt-2 text-sm text-gray-400">Nepal's premium Loksewa preparation platform</p>
-            </div>
-            <div>
-              <h4 className="font-semibold text-white">Quick Links</h4>
-              <ul className="mt-3 space-y-2 text-sm text-gray-400">
-                <li><a href="#exams" className="hover:text-white transition">Exams</a></li>
-                <li><a href="#notes" className="hover:text-white transition">Notes</a></li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="font-semibold text-white">Services</h4>
-              <ul className="mt-3 space-y-2 text-sm text-gray-400">
-                <li><a href="#" className="hover:text-white transition">Study Guide</a></li>
-                <li><a href="#" className="hover:text-white transition">Results</a></li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="font-semibold text-white">Legal</h4>
-              <ul className="mt-3 space-y-2 text-sm text-gray-400">
-                <li><a href="#" className="hover:text-white transition">Privacy</a></li>
-                <li><a href="#" className="hover:text-white transition">Terms</a></li>
-              </ul>
-            </div>
+      <footer className="mt-10 border-t border-white/10 bg-black/40 py-10">
+        <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-4 lg:px-8">
+          <div>
+            <Link to="/" className="text-lg font-bold text-white">LokSewa Pathshala</Link>
+            <p className="mt-3 text-sm leading-6 text-gray-400">
+              An independent study resource. Not affiliated with the Public Service Commission.
+            </p>
           </div>
-          <div className="mt-8 border-t border-white/10 pt-8 text-center text-sm text-gray-400">
-            <p>&copy; 2082 LokSewa Pathshala. All rights reserved.</p>
-          </div>
+          <nav aria-label="Exam preparation pages">
+            <h2 className="font-semibold text-white">Exam preparation</h2>
+            <ul className="mt-3 space-y-2 text-sm text-gray-300">
+              <li><Link to="/exams/kharidar" className="hover:text-white">Kharidar preparation</Link></li>
+              <li><Link to="/exams/nasu" className="hover:text-white">Nayab Subba (NaSu) preparation</Link></li>
+              <li><Link to="/exams/sakha-adhikrit" className="hover:text-white">Section Officer preparation</Link></li>
+            </ul>
+          </nav>
+          <nav aria-label="Study resources">
+            <h2 className="font-semibold text-white">Study resources</h2>
+            <ul className="mt-3 space-y-2 text-sm text-gray-300">
+              <li><Link to="/syllabus" className="hover:text-white">Available syllabi</Link></li>
+              <li><Link to="/notes" className="hover:text-white">Study notes</Link></li>
+              <li><Link to="/guides" className="hover:text-white">Preparation guides</Link></li>
+            </ul>
+          </nav>
+          <nav aria-label="Site information">
+            <h2 className="font-semibold text-white">Site information</h2>
+            <ul className="mt-3 space-y-2 text-sm text-gray-300">
+              <li><Link to="/about" className="hover:text-white">About</Link></li>
+              <li><Link to="/contact" className="hover:text-white">Contact</Link></li>
+              <li><Link to="/privacy" className="hover:text-white">Privacy policy</Link></li>
+              <li><a href="https://psc.gov.np" className="hover:text-white">Official PSC website</a></li>
+            </ul>
+          </nav>
         </div>
+        <p className="mx-auto mt-8 max-w-7xl border-t border-white/10 px-4 pt-6 text-center text-xs text-gray-500 sm:px-6 lg:px-8">
+          Content is provided for independent study. Verify current rules and notices with the Public Service Commission.
+        </p>
       </footer>
-    </div>
+    </main>
   );
 }

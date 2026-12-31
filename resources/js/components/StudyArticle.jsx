@@ -16,6 +16,10 @@ export default function StudyArticle({
     <main style={{ backgroundColor: '#0A0E1A', color: '#F9FAFB' }} className="min-h-screen py-10 sm:py-12">
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <nav aria-label="Breadcrumb" className="mb-8 flex flex-wrap items-center gap-2 text-sm">
+          <Link to="/" style={{ color: '#9CA3AF' }} className="hover:text-white">
+            Home
+          </Link>
+          <ChevronRight size={14} style={{ color: '#6B7280' }} />
           {breadcrumbs.map((breadcrumb, index) => (
             <React.Fragment key={`${breadcrumb.label}-${index}`}>
               {index > 0 && <ChevronRight size={14} style={{ color: '#6B7280' }} />}
@@ -94,7 +98,9 @@ export default function StudyArticle({
                       style={{ color: '#93C5FD' }}
                       className="mb-5 inline-flex items-center gap-2 text-sm font-semibold hover:text-white"
                     >
-                      Open notes and knowledge check
+                      {section.notePublished === false
+                        ? 'Topic page — notes not yet published'
+                        : 'Open notes and knowledge check'}
                       <ArrowRight size={16} />
                     </Link>
                   )}
@@ -125,6 +131,7 @@ export default function StudyArticle({
                     </div>
                   ))}
                   {!section.contentText &&
+                    !section.noteUrl &&
                     (section.paragraphs?.length ?? 0) === 0 &&
                     (section.subsections?.length ?? 0) === 0 && (
                     <div

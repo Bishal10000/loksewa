@@ -4,10 +4,12 @@ import { ArrowLeft, BookOpen } from 'lucide-react';
 import StudyArticle from '../components/StudyArticle';
 import { exams } from '../data/exams';
 import { studySyllabus } from '../data/studySyllabus';
+import syllabusContent from '../../data/syllabus.json';
 
 export default function SyllabusPage() {
   const { examSlug } = useParams();
   const selectedExam = exams.find((exam) => exam.slug === examSlug);
+  const publicExams = exams.filter((exam) => ['kharidar', 'nasu', 'sakha-adhikrit'].includes(exam.slug));
 
   if (examSlug && !selectedExam) {
     return (
@@ -24,6 +26,29 @@ export default function SyllabusPage() {
   }
 
   if (selectedExam) {
+    const sections = studySyllabus[examSlug] ?? [];
+
+    if (sections.length === 0) {
+      return (
+        <main style={{ backgroundColor: '#0A0E1A', color: '#F9FAFB' }} className="min-h-screen py-12">
+          <div className="mx-auto max-w-4xl px-4">
+            <nav aria-label="Breadcrumb" className="mb-8 text-sm">
+              <Link to="/syllabus" style={{ color: '#93C5FD' }}>Syllabus</Link>
+              <span aria-current="page" className="text-gray-400"> / {selectedExam.nameEnglish}</span>
+            </nav>
+            <h1 className="mb-4 text-3xl font-bold">{selectedExam.nameEnglish} Syllabus</h1>
+            <p style={{ color: '#D1D5DB' }} className="leading-7">
+              An official syllabus outline for this exam is not currently published on this site. Check the current
+              Public Service Commission notice for the applicable syllabus and requirements.
+            </p>
+            <a href="https://psc.gov.np" className="mt-5 inline-flex text-blue-300 underline">
+              Public Service Commission website
+            </a>
+          </div>
+        </main>
+      );
+    }
+
     return (
       <StudyArticle
         title={`${selectedExam.nameEnglish} Syllabus`}
@@ -31,7 +56,7 @@ export default function SyllabusPage() {
           { label: 'Syllabus', to: '/syllabus' },
           { label: selectedExam.nameEnglish },
         ]}
-        sections={studySyllabus[examSlug] ?? []}
+        sections={sections}
       />
     );
   }
@@ -46,7 +71,7 @@ export default function SyllabusPage() {
           </p>
         </header>
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {exams.map((exam) => (
+          {publicExams.map((exam) => (
             <Link
               key={exam.slug}
               to={`/syllabus/${exam.slug}`}
@@ -61,6 +86,10 @@ export default function SyllabusPage() {
             </Link>
           ))}
         </div>
+        <p style={{ color: '#9CA3AF' }} className="mt-8 text-sm">
+          The NaSu outline lists {syllabusContent.nasu.topics.length} topics. Syllabus availability varies by exam;
+          confirm current requirements with the official notice.
+        </p>
       </div>
     </main>
   );

@@ -1,84 +1,10 @@
 import { nasuQuizzes } from './nasuQuizzes';
+import notesIndex from '../../data/notes-index.json';
 
-export const studyNotes = [
-  {
-    id: 'geography-of-nepal',
-    slug: 'geography-of-nepal',
-    title: 'Geography of Nepal',
-    categoryLabel: 'General Knowledge',
-    examSlugs: ['kharidar'],
-    sections: [],
-  },
-  {
-    id: 'nasu-topic-1-1',
-    slug: 'solar-system-and-earth',
-    title: '1.1 Solar System and Earth',
-    categoryLabel: 'General Knowledge',
-    examSlugs: ['nasu'],
-    sections: [{ id: 'nasu-topic-1-1-notes', title: 'Notes' }],
-    questions: nasuQuizzes['nasu-topic-1-1'],
-  },
-  {
-    id: 'nasu-topic-1-2',
-    slug: 'geography-of-the-world',
-    title: '1.2 Geography of the World',
-    categoryLabel: 'General Knowledge',
-    examSlugs: ['nasu'],
-    sections: [{ id: 'nasu-topic-1-2-notes', title: 'Notes' }],
-    questions: nasuQuizzes['nasu-topic-1-2'],
-  },
-  {
-    id: 'nasu-topic-1-3',
-    slug: 'geography-of-nepal',
-    title: '1.3 Geography of Nepal',
-    categoryLabel: 'General Knowledge',
-    examSlugs: ['nasu'],
-    sections: [{ id: 'nasu-topic-1-3-notes', title: 'Notes' }],
-    questions: nasuQuizzes['nasu-topic-1-3'],
-  },
-  {
-    id: 'nasu-topic-1-4',
-    slug: 'history-of-the-world',
-    title: '1.4 World History',
-    categoryLabel: 'General Knowledge',
-    examSlugs: ['nasu'],
-    sections: [{ id: 'nasu-topic-1-4-notes', title: 'Notes' }],
-    questions: nasuQuizzes['nasu-topic-1-4'],
-  },
-  {
-    id: 'nasu-topic-1-5',
-    slug: 'history-of-nepal',
-    title: '1.5 History of Nepal',
-    categoryLabel: 'General Knowledge',
-    examSlugs: ['nasu'],
-    sections: [{ id: 'nasu-topic-1-5-notes', title: 'Notes' }],
-    questions: nasuQuizzes['nasu-topic-1-5'],
-  },
-  {
-    id: 'nasu-topic-1-6',
-    slug: 'social-and-cultural-aspects-of-nepal',
-    title: '1.6 Social and Cultural Aspects of Nepal',
-    categoryLabel: 'General Knowledge',
-    examSlugs: ['nasu'],
-    sections: [{ id: 'nasu-topic-1-6-notes', title: 'Notes' }],
-    questions: nasuQuizzes['nasu-topic-1-6'],
-  },
-  {
-    id: 'nasu-topic-1-7',
-    slug: 'economic-status-of-nepal',
-    title: '1.7 Economic Status of Nepal',
-    categoryLabel: 'General Knowledge',
-    examSlugs: ['nasu'],
-    sections: [{ id: 'nasu-topic-1-7-notes', title: 'Notes' }],
-    questions: nasuQuizzes['nasu-topic-1-7'],
-  },
-  {
-    id: 'nasu-topic-1-8',
-    slug: 'health-science-and-technology',
-    title: '1.8 Health, Science and Technology',
-    categoryLabel: 'General Knowledge',
-    examSlugs: ['nasu'],
-    sections: [{ id: 'nasu-topic-1-8-notes', title: 'Notes' }],
-    questions: nasuQuizzes['nasu-topic-1-8'],
-  },
-];
+export const studyNotes = notesIndex.map((note) => ({
+  ...note,
+  sections: note.sourceFile
+    ? [{ id: `${note.id}-notes`, title: 'Notes' }]
+    : [],
+  questions: nasuQuizzes[note.id] ?? [],
+}));

@@ -98,8 +98,9 @@ export default function StudyNotePage() {
       title={note.title}
       description="© LokSewa Pathshala. These notes are for personal study; copying, reprinting, or distribution is prohibited. यी नोटहरू व्यक्तिगत अध्ययनका लागि मात्र हुन् — नक्कल, पुनर्मुद्रण वा वितरण निषेध छ।"
       breadcrumbs={[
-        { label: 'Notes', to: '/notes' },
-        { label: exam.nameEnglish, to: `/notes/${examSlug}` },
+        { label: 'Syllabus', to: '/syllabus' },
+        { label: `${exam.nameEnglish} syllabus`, to: `/syllabus/${examSlug}` },
+        { label: `${exam.nameEnglish} study notes`, to: `/notes/${examSlug}` },
         { label: note.title },
       ]}
       sections={sections}
@@ -109,6 +110,11 @@ export default function StudyNotePage() {
       {contentStatus === 'loading' && (
         <p role="status" style={{ color: '#9CA3AF' }} className="mt-5 text-sm">
           Loading study notes...
+        </p>
+      )}
+      {!note.sourceFile && (
+        <p style={{ color: '#D1D5DB' }} className="mt-5 leading-7">
+          Study material for this topic is not currently published on this site.
         </p>
       )}
       {contentStatus === 'error' && (

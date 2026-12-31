@@ -31,6 +31,13 @@ export default function NotesPage() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {selectedExam ? (
           <>
+            <nav aria-label="Breadcrumb" className="mb-5 flex gap-2 text-sm">
+              <Link to="/" style={{ color: '#93C5FD' }}>Home</Link>
+              <span aria-hidden="true" style={{ color: '#6B7280' }}>/</span>
+              <Link to="/notes" style={{ color: '#93C5FD' }}>Study notes</Link>
+              <span aria-hidden="true" style={{ color: '#6B7280' }}>/</span>
+              <span aria-current="page" style={{ color: '#D1D5DB' }}>{selectedExam.nameEnglish}</span>
+            </nav>
             <Link
               to="/notes"
               style={{ color: '#DC143C' }}

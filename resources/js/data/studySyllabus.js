@@ -1,12 +1,14 @@
-import { studyNotes } from './studyNotes';
+import syllabusContent from '../../data/syllabus.json';
 
 export const studySyllabus = {
-  nasu: studyNotes
-    .filter((note) => note.examSlugs.includes('nasu'))
-    .map((note) => ({
-      id: note.id,
-      title: note.title,
-      noteUrl: `/notes/nasu/${note.slug}`,
-      paragraphs: [],
-    })),
+  nasu: syllabusContent.nasu.topics.map((topic) => ({
+    id: topic.id,
+    title: `${topic.id} ${topic.title}`,
+    noteUrl: topic.noteUrl,
+    notePublished: topic.notePublished,
+    paragraphs: [],
+    subsections: topic.subtopics
+      ? [{ title: 'Syllabus points', items: topic.subtopics }]
+      : [],
+  })),
 };

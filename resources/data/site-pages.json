@@ -1,0 +1,53 @@
+{
+  "faqs": [
+    {
+      "question": "Where can I find the official Loksewa syllabus?",
+      "answer": "Check the relevant Public Service Commission notice and syllabus for the exact post and service. This site provides study resources, but it is independent and is not an official PSC source."
+    },
+    {
+      "question": "Does this site have NaSu notes?",
+      "answer": "Yes. Topic-based NaSu notes are currently linked for syllabus topics 1.1 through 1.8. Topics 1.9 through 1.11 appear in the syllabus outline, but do not yet have linked notes here."
+    },
+    {
+      "question": "Are the practice quizzes official exam questions?",
+      "answer": "No. The interactive knowledge checks on this site are study aids and should not be treated as official questions, predictions or a measure of examination results."
+    },
+    {
+      "question": "Are eligibility and exam rules the same for every service?",
+      "answer": "Do not assume so. Eligibility, instructions and examination details can depend on the exact post, service and current notice. Verify them in the applicable official PSC publication."
+    },
+    {
+      "question": "Is LokSewa Pathshala affiliated with the Public Service Commission?",
+      "answer": "No. LokSewa Pathshala is an independent study resource and is not affiliated with the Public Service Commission."
+    }
+  ],
+  "about": {
+    "title": "About LokSewa Pathshala",
+    "description": "Learn about LokSewa Pathshala, an independent study resource for organizing Loksewa syllabus topics and preparation materials.",
+    "paragraphs": [
+      "LokSewa Pathshala is an independent study resource intended to help learners find syllabus outlines, topic-based notes and preparation guidance in one place. The site organizes selected material into pages that can be read and reviewed at a learner’s own pace.",
+      "Some resources are available in English and Nepali, and selected NaSu notes include interactive knowledge checks for revision. A quiz is a learning aid, not an official Public Service Commission assessment, question paper or prediction.",
+      "This website is not affiliated with, endorsed by or operated by the Public Service Commission. It does not publish official recruitment notices, decide eligibility, announce vacancies or guarantee examination results. Always consult the official PSC source for current requirements and instructions."
+    ]
+  },
+  "contact": {
+    "title": "Contact LokSewa Pathshala",
+    "description": "Contact information and guidance for LokSewa Pathshala, an independent study resource for public-service exam preparation.",
+    "paragraphs": [
+      "A public contact email or contact form is not currently published on this site. We do not collect contact details through this page.",
+      "For corrections to study material, compare the relevant claim with its primary source before relying on it. Current eligibility, application instructions, exam dates and official syllabus questions should be directed to the Public Service Commission through its published channels at psc.gov.np.",
+      "LokSewa Pathshala is an independent study resource and is not affiliated with the Public Service Commission."
+    ]
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "description": "Read how LokSewa Pathshala handles browser storage, optional analytics and routine technical data when you use this independent study site.",
+    "paragraphs": [
+      "LokSewa Pathshala is an independent study resource. This page describes the data handling visible in the site’s current implementation and should be revisited if site features or hosting providers change.",
+      "The note reader can save study preferences such as bookmarks and highlights in your browser’s local storage. This information is stored on the device and browser where you use the feature. Clearing browser storage removes it. The current admin interface stores an access token and user profile data in browser local storage; do not use that interface on a shared or untrusted device.",
+      "The site can load Google Analytics only when a GA_MEASUREMENT_ID value is configured in the deployment environment. Analytics is not added when that value is empty. Hosting and security infrastructure may process routine request information, such as IP addresses and browser details, to operate and protect the service.",
+      "This site does not provide a public contact form and does not ask visitors to submit personal information through this page. If a form or analytics configuration is introduced later, this policy should be updated to explain its data use and retention.",
+      "For questions about official recruitment data, contact the Public Service Commission using its published channels. LokSewa Pathshala is not affiliated with the Commission."
+    ]
+  }
+}

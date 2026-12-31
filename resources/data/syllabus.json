@@ -1,0 +1,85 @@
+{
+  "nasu": {
+    "title": "Nayab Subba (NaSu)",
+    "topics": [
+      {
+        "id": "1.1",
+        "title": "Solar System and Earth",
+        "noteUrl": "/notes/nasu/solar-system-and-earth",
+        "notePublished": true
+      },
+      {
+        "id": "1.2",
+        "title": "Geography of the World",
+        "noteUrl": "/notes/nasu/geography-of-the-world",
+        "notePublished": true
+      },
+      {
+        "id": "1.3",
+        "title": "Geography of Nepal",
+        "noteUrl": "/notes/nasu/geography-of-nepal",
+        "notePublished": true
+      },
+      {
+        "id": "1.4",
+        "title": "World History",
+        "noteUrl": "/notes/nasu/history-of-the-world",
+        "notePublished": true
+      },
+      {
+        "id": "1.5",
+        "title": "History of Nepal",
+        "noteUrl": "/notes/nasu/history-of-nepal",
+        "notePublished": true
+      },
+      {
+        "id": "1.6",
+        "title": "Social and Cultural Aspects of Nepal",
+        "noteUrl": "/notes/nasu/social-and-cultural-aspects-of-nepal",
+        "notePublished": true
+      },
+      {
+        "id": "1.7",
+        "title": "Economic Status of Nepal",
+        "noteUrl": "/notes/nasu/economic-status-of-nepal",
+        "notePublished": true
+      },
+      {
+        "id": "1.8",
+        "title": "Health, Science and Technology",
+        "noteUrl": "/notes/nasu/health-science-and-technology",
+        "notePublished": true
+      },
+      {
+        "id": "1.9",
+        "title": "Ecosystem and environment",
+        "noteUrl": "/notes/nasu/ecosystem-and-environment",
+        "notePublished": false,
+        "subtopics": [
+          "Introduction and type of ecosystem, and bio-geo chemical cycle.",
+          "Sustainable development, bio-diversity, rare flora and fauna, global warming, climate change, green house effect, depletion of ozone, environment, pollution, population, urbanization, settlement (migration)."
+        ]
+      },
+      {
+        "id": "1.10",
+        "title": "International affairs and institutions",
+        "noteUrl": "/notes/nasu/international-affairs-and-institutions",
+        "notePublished": false,
+        "subtopics": [
+          "Relations of Nepal with neighboring countries and other countries including Britain, America, Japan, etc.",
+          "United Nations: bodies, specialized agencies and activities of the UNO.",
+          "Regional organizations: the SAARC, BIMSTEC, ASEAN, EU."
+        ]
+      },
+      {
+        "id": "1.11",
+        "title": "Information on current affairs and events",
+        "noteUrl": "/notes/nasu/current-affairs-and-events",
+        "notePublished": false,
+        "subtopics": [
+          "Political, social, economic, scientific, cultural, sports, books, prizes, arts, literature, music of national and international importance, and noted personalities and thinkers."
+        ]
+      }
+    ]
+  }
+}
