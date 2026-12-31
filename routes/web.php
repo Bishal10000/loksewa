@@ -1,12 +1,14 @@
 <?php
 
+use App\Http\Controllers\SeoPageController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('app');
-});
+Route::get('/robots.txt', [SeoPageController::class, 'robots'])->name('seo.robots');
+Route::get('/sitemap.xml', [SeoPageController::class, 'sitemap'])->name('seo.sitemap');
+Route::get('/{key}.txt', [SeoPageController::class, 'indexNowKey'])
+    ->where('key', '[A-Za-z0-9_-]+')
+    ->name('seo.indexnow-key');
 
-// Catch-all route for React Router
-Route::get('{any}', function () {
-    return view('app');
-})->where('any', '.*');
+Route::get('/{path?}', [SeoPageController::class, 'show'])
+    ->where('path', '.*')
+    ->name('spa.page');
