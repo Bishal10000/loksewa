@@ -23,7 +23,7 @@
     "title": "1.2 Geography of the World",
     "categoryLabel": "General Knowledge",
     "examSlugs": ["nasu"],
-    "sourceFile": "topic-1-2.txt",
+    "sourceFile": "topic-1-2-study.txt",
     "indexable": true
   },
   {
@@ -32,7 +32,7 @@
     "title": "1.3 Geography of Nepal",
     "categoryLabel": "General Knowledge",
     "examSlugs": ["nasu"],
-    "sourceFile": "topic-1-3.txt",
+    "sourceFile": "topic-1-3-study.txt",
     "indexable": true
   },
   {
@@ -41,7 +41,7 @@
     "title": "1.4 World History",
     "categoryLabel": "General Knowledge",
     "examSlugs": ["nasu"],
-    "sourceFile": "topic-1-4.txt",
+    "sourceFile": "topic-1-4-study.txt",
     "indexable": true
   },
   {

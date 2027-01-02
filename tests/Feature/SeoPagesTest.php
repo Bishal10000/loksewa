@@ -89,6 +89,41 @@ it('publishes complete notes for the final three NaSu topics', function () {
     }
 });
 
+it('publishes concise notes for NaSu topics 1.2 through 1.4', function () {
+    $notes = [
+        ['slug' => 'geography-of-the-world', 'file' => 'topic-1-2-study.txt'],
+        ['slug' => 'geography-of-nepal', 'file' => 'topic-1-3-study.txt'],
+        ['slug' => 'history-of-the-world', 'file' => 'topic-1-4-study.txt'],
+    ];
+    $baseUrl = rtrim((string) config('app.url'), '/');
+    $index = json_decode(file_get_contents(resource_path('data/notes-index.json')), true, flags: JSON_THROW_ON_ERROR);
+    $sitemap = $this->get('/sitemap.xml')->assertSuccessful();
+
+    foreach ($notes as $note) {
+        $route = '/notes/nasu/'.$note['slug'];
+        $entry = collect($index)->first(
+            fn (array $entry): bool => $entry['slug'] === $note['slug']
+                && in_array('nasu', $entry['examSlugs'], true)
+        );
+
+        expect($entry['sourceFile'])->toBe($note['file'])
+            ->and($entry['indexable'])->toBeTrue();
+
+        $content = file_get_contents(resource_path('js/data/study-content/'.$note['file']));
+        expect(str_word_count($content))->toBeBetween(600, 1000)
+            ->and($content)->toContain('Quick facts to remember')
+            ->and($content)->toContain('Verify figures and recent developments against official sources before the exam.');
+
+        $this->get($route)
+            ->assertSuccessful()
+            ->assertHeader('X-Robots-Tag', 'index, follow')
+            ->assertSee('<link rel="canonical" href="'.$baseUrl.$route.'">', false)
+            ->assertSee('Quick facts to remember')
+            ->assertSee('/syllabus/nasu');
+        $sitemap->assertSee($baseUrl.$route);
+    }
+});
+
 it('provides complete exam overviews and original guides at the requested lengths', function () {
     $examPages = json_decode(file_get_contents(resource_path('data/exam-pages.json')), true, flags: JSON_THROW_ON_ERROR);
     foreach ($examPages as $exam) {

@@ -8,9 +8,9 @@ import { studyNotes } from '../data/studyNotes';
 
 const noteContentLoaders = {
   'nasu-topic-1-1': () => import('../data/study-content/topic-1-1.txt?raw').then((module) => module.default),
-  'nasu-topic-1-2': () => import('../data/study-content/topic-1-2.txt?raw').then((module) => module.default),
-  'nasu-topic-1-3': () => import('../data/study-content/topic-1-3.txt?raw').then((module) => module.default),
-  'nasu-topic-1-4': () => import('../data/study-content/topic-1-4.txt?raw').then((module) => module.default),
+  'nasu-topic-1-2': () => import('../data/study-content/topic-1-2-study.txt?raw').then((module) => module.default),
+  'nasu-topic-1-3': () => import('../data/study-content/topic-1-3-study.txt?raw').then((module) => module.default),
+  'nasu-topic-1-4': () => import('../data/study-content/topic-1-4-study.txt?raw').then((module) => module.default),
   'nasu-topic-1-5': () => import('../data/study-content/topic-1-5.txt?raw').then((module) => module.default),
   'nasu-topic-1-6': () => import('../data/study-content/topic-1-6.txt?raw').then((module) => module.default),
   'nasu-topic-1-7': () => import('../data/study-content/topic-1-7.txt?raw').then((module) => module.default),
