@@ -50,7 +50,7 @@
     "title": "1.5 History of Nepal",
     "categoryLabel": "General Knowledge",
     "examSlugs": ["nasu"],
-    "sourceFile": "topic-1-5.txt",
+    "sourceFile": "topic-1-5-study.txt",
     "indexable": true
   },
   {
@@ -59,7 +59,7 @@
     "title": "1.6 Social and Cultural Aspects of Nepal",
     "categoryLabel": "General Knowledge",
     "examSlugs": ["nasu"],
-    "sourceFile": "topic-1-6.txt",
+    "sourceFile": "topic-1-6-study.txt",
     "indexable": true
   },
   {
@@ -68,7 +68,7 @@
     "title": "1.7 Economic Status of Nepal",
     "categoryLabel": "General Knowledge",
     "examSlugs": ["nasu"],
-    "sourceFile": "topic-1-7.txt",
+    "sourceFile": "topic-1-7-study.txt",
     "indexable": true
   },
   {
@@ -77,7 +77,7 @@
     "title": "1.8 Health, Science and Technology",
     "categoryLabel": "General Knowledge",
     "examSlugs": ["nasu"],
-    "sourceFile": "topic-1-8.txt",
+    "sourceFile": "topic-1-8-study.txt",
     "indexable": true
   },
   {

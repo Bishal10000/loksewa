@@ -95,4 +95,132 @@ export const nasuQuizUpdates = {
       explanation: 'The Russian October Revolution took place in 1917; the event is named using the calendar then used in Russia.',
     },
   ],
+  'nasu-topic-1-5': [
+    {
+      prompt: 'What kind of source is the Changu Narayan inscription associated with Manadeva?',
+      options: ['An inscription', 'A census schedule', 'A modern treaty', 'An oral song'],
+      answerIndex: 0,
+      explanation: 'The Changu Narayan inscription is an important early dated inscription used to study Nepal’s history.',
+    },
+    {
+      prompt: 'Which period is especially associated with the historic cities and court culture of the Kathmandu Valley?',
+      options: ['Malla period', 'Panchayat period', 'Rana period', 'Federal period'],
+      answerIndex: 0,
+      explanation: 'Malla rulers supported urban culture, architecture, festivals and craft traditions in the valley.',
+    },
+    {
+      prompt: 'Who led the eighteenth-century unification campaign from Gorkha?',
+      options: ['Prithvi Narayan Shah', 'Jung Bahadur Rana', 'King Mahendra', 'Manadeva'],
+      answerIndex: 0,
+      explanation: 'Prithvi Narayan Shah led the campaign that brought many smaller states under a central kingdom.',
+    },
+    {
+      prompt: 'Which event in 1846 is associated with the beginning of Rana political dominance?',
+      options: ['The Kot event', 'The 1990 People’s Movement', 'The peace agreement', 'The promulgation of the 2015 Constitution'],
+      answerIndex: 0,
+      explanation: 'Jung Bahadur Rana became the dominant political figure after the Kot event of 1846.',
+    },
+    {
+      prompt: 'Which statement correctly distinguishes two modern milestones in Nepal’s history?',
+      options: ['Nepal became a republic in 2008 and promulgated its current Constitution in 2015', 'The current Constitution was promulgated in 1990', 'The Rana system began in 2008', 'The republic was declared in 1951'],
+      answerIndex: 0,
+      explanation: 'The republican declaration in 2008 and promulgation of the Constitution in 2015 were separate milestones.',
+    },
+  ],
+  'nasu-topic-1-6': [
+    {
+      prompt: 'What is a tradition?',
+      options: ['A practice or knowledge passed between generations', 'A law that never changes', 'A type of government office', 'A population statistic'],
+      answerIndex: 0,
+      explanation: 'Traditions are practices and knowledge transmitted across generations, although they may change over time.',
+    },
+    {
+      prompt: 'Which statement best describes Nepal’s cultural practices?',
+      options: ['They vary among communities and households', 'They are identical in every region', 'They are limited to religious ceremonies', 'They cannot change over time'],
+      answerIndex: 0,
+      explanation: 'Customs and festivals differ among communities, places and households.',
+    },
+    {
+      prompt: 'Which is an example of intangible cultural heritage?',
+      options: ['An oral narrative or music tradition', 'A stone temple', 'A historic palace building', 'A painted manuscript as an object'],
+      answerIndex: 0,
+      explanation: 'Oral traditions and music are practices and knowledge, rather than physical objects or structures.',
+    },
+    {
+      prompt: 'Which art traditions are distinct examples associated with Nepal?',
+      options: ['Mithila painting, paubha and thangka', 'Only European oil painting', 'Calligraphy and stained glass only', 'Sculpture without any regional forms'],
+      answerIndex: 0,
+      explanation: 'Mithila painting, paubha and thangka are examples of distinct artistic traditions.',
+    },
+    {
+      prompt: 'What is an important principle for safeguarding cultural heritage?',
+      options: ['Include and respect the communities connected to it', 'Remove objects from their communities without consent', 'Treat every tradition as identical', 'Avoid documenting heritage'],
+      answerIndex: 0,
+      explanation: 'Safeguarding is more effective and respectful when the communities concerned participate.',
+    },
+  ],
+  'nasu-topic-1-7': [
+    {
+      prompt: 'Which activity belongs to the primary sector of an economy?',
+      options: ['Crop farming', 'Textile manufacturing', 'Banking', 'Public administration'],
+      answerIndex: 0,
+      explanation: 'The primary sector obtains resources directly, including through agriculture.',
+    },
+    {
+      prompt: 'Which activity is part of the secondary sector?',
+      options: ['Food processing', 'Crop harvesting', 'Teaching', 'Tourism services'],
+      answerIndex: 0,
+      explanation: 'The secondary sector processes raw materials or manufactures goods.',
+    },
+    {
+      prompt: 'When does a trade deficit occur?',
+      options: ['When imports are greater than exports in value for a period', 'When exports are greater than imports in value', 'When a country has no services', 'When all goods are produced locally'],
+      answerIndex: 0,
+      explanation: 'A trade deficit means the value of imports exceeds the value of exports during the specified period.',
+    },
+    {
+      prompt: 'Which set contains examples of development infrastructure?',
+      options: ['Transport, electricity, water and communication systems', 'Only festivals and traditional songs', 'Only consumer products', 'Only household income measures'],
+      answerIndex: 0,
+      explanation: 'Transport, energy, water and communication systems provide foundations for services and economic activity.',
+    },
+    {
+      prompt: 'Why is maintenance important for infrastructure?',
+      options: ['It helps facilities remain safe and useful over time', 'It guarantees every project has no environmental impact', 'It removes the need to plan for access', 'It means a project needs no operating resources'],
+      answerIndex: 0,
+      explanation: 'Infrastructure delivers lasting benefits only when it is safely operated and maintained.',
+    },
+  ],
+  'nasu-topic-1-8': [
+    {
+      prompt: 'How is technology best described in relation to science?',
+      options: ['The practical application of knowledge and skill', 'A method of recording family history only', 'A synonym for every scientific theory', 'A process that never needs testing'],
+      answerIndex: 0,
+      explanation: 'Technology applies knowledge and practical skill to address needs or perform tasks.',
+    },
+    {
+      prompt: 'Which is an example of a renewable energy source?',
+      options: ['Solar radiation', 'Coal', 'Petroleum', 'Natural gas'],
+      answerIndex: 0,
+      explanation: 'Solar energy comes from a naturally replenished source.',
+    },
+    {
+      prompt: 'What does heredity describe?',
+      options: ['The passing of biological characteristics from parents to offspring', 'The movement of people between cities', 'A change in weather over a week', 'The processing of raw materials'],
+      answerIndex: 0,
+      explanation: 'Heredity is the passing of biological characteristics between generations.',
+    },
+    {
+      prompt: 'What is the purpose of a vaccine?',
+      options: ['To prepare the immune system to recognize a specific disease', 'To treat every disease after it occurs', 'To replace clean water and sanitation', 'To provide all nutrients needed by the body'],
+      answerIndex: 0,
+      explanation: 'Vaccines prepare immune defenses against specific diseases; they do not protect against every illness.',
+    },
+    {
+      prompt: 'Which practice helps prevent disease transmission through contaminated hands?',
+      options: ['Handwashing with soap', 'Sharing unclean utensils', 'Storing waste near water', 'Skipping food-safety steps'],
+      answerIndex: 0,
+      explanation: 'Handwashing is a sanitation practice that helps interrupt routes of disease transmission.',
+    },
+  ],
 };

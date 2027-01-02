@@ -249,7 +249,7 @@ class SeoPageCatalog
             default => 'Section Officer Syllabus Guide | LokSewa Pathshala',
         };
         $description = $slug === 'nasu'
-            ? 'Review the NaSu syllabus outline from topics 1.1 to 1.11, with links to published notes for selected topics. Verify current wording and requirements in the official PSC notice.'
+            ? 'Review the NaSu syllabus outline from topics 1.1 to 1.11, with links to published notes for every topic. Verify current wording and requirements in the official PSC notice.'
             : $exam['description'].' Use the current official PSC notice to confirm the applicable syllabus and requirements before planning your preparation.';
 
         return $this->page('syllabus', '/syllabus/'.$slug, $title, $description, $fallback, $slug === 'nasu', $breadcrumbs);

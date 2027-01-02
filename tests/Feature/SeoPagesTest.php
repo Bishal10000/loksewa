@@ -106,6 +106,46 @@ it('publishes concise notes for NaSu topics 1.2 through 1.4', function () {
                 && in_array('nasu', $entry['examSlugs'], true)
         );
 
+        expect($entry)->not->toBeNull();
+
+        expect($entry['sourceFile'])->toBe($note['file'])
+            ->and($entry['indexable'])->toBeTrue();
+
+        $content = file_get_contents(resource_path('js/data/study-content/'.$note['file']));
+        expect(str_word_count($content))->toBeBetween(600, 1000)
+            ->and($content)->toContain('Quick facts to remember')
+            ->and($content)->toContain('Verify figures and recent developments against official sources before the exam.');
+
+        $this->get($route)
+            ->assertSuccessful()
+            ->assertHeader('X-Robots-Tag', 'index, follow')
+            ->assertSee('<link rel="canonical" href="'.$baseUrl.$route.'">', false)
+            ->assertSee('Quick facts to remember')
+            ->assertSee('/syllabus/nasu');
+        $sitemap->assertSee($baseUrl.$route);
+    }
+});
+
+it('publishes concise notes for NaSu topics 1.5 through 1.8', function () {
+    $notes = [
+        ['slug' => 'history-of-nepal', 'file' => 'topic-1-5-study.txt'],
+        ['slug' => 'social-and-cultural-aspects-of-nepal', 'file' => 'topic-1-6-study.txt'],
+        ['slug' => 'economic-status-of-nepal', 'file' => 'topic-1-7-study.txt'],
+        ['slug' => 'health-science-and-technology', 'file' => 'topic-1-8-study.txt'],
+    ];
+    $baseUrl = rtrim((string) config('app.url'), '/');
+    $index = json_decode(file_get_contents(resource_path('data/notes-index.json')), true, flags: JSON_THROW_ON_ERROR);
+    $sitemap = $this->get('/sitemap.xml')->assertSuccessful();
+
+    foreach ($notes as $note) {
+        $route = '/notes/nasu/'.$note['slug'];
+        $entry = collect($index)->first(
+            fn (array $entry): bool => $entry['slug'] === $note['slug']
+                && in_array('nasu', $entry['examSlugs'], true)
+        );
+
+        expect($entry)->not->toBeNull();
+
         expect($entry['sourceFile'])->toBe($note['file'])
             ->and($entry['indexable'])->toBeTrue();
 
