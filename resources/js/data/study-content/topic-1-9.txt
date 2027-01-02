@@ -1,0 +1,38 @@
+TOPIC 1.9
+Ecosystem and environment
+An ecosystem is a community of living organisms and the non-living surroundings with which they interact. A pond, forest, grassland and farmland are examples. Ecosystems may be small or large, natural or managed. Their parts are connected: a change in water, soil, climate or one population can affect many others. These notes cover ecosystem types and cycles, then the syllabus themes of sustainable development, biodiversity, environmental change, pollution, population, urbanization, settlement and migration.
+
+SECTION 1.9.1
+Introduction and types of ecosystem, and biogeochemical cycles
+A. Main components
+The biotic component includes plants, animals, fungi and microorganisms. Producers, mainly green plants, use sunlight to make food. Consumers obtain energy by eating plants or other organisms. Decomposers, such as many bacteria and fungi, break down dead material and return nutrients to the environment.
+The abiotic component includes sunlight, air, water, soil, temperature and minerals. Organisms interact with these conditions and with one another. A food chain shows one route of energy transfer; linked food chains form a food web. Energy moves through an ecosystem, while matter is reused through natural cycles.
+B. Types and balance
+Terrestrial ecosystems occur on land. Forests, grasslands, deserts and tundra differ in climate, soil, water availability and characteristic life. Aquatic ecosystems occur in water. Freshwater ecosystems include rivers, lakes and wetlands; marine ecosystems include seas, coastal zones and oceans. Estuaries, where river water meets seawater, have changing salinity and support specialized communities.
+Natural ecosystems develop through interactions among organisms and local conditions. Human-made or managed ecosystems include farms, gardens and reservoirs. These still depend on natural processes, even when people select crops, add water or control pests. Biodiversity and healthy soil, clean water and suitable climate help ecosystems remain resilient. Removing a species or introducing pollution can disrupt food webs and reduce ecosystem services such as pollination, soil formation and water purification.
+C. Biogeochemical cycles
+Biogeochemical cycles move essential matter between organisms and the air, water and land. They connect biological processes with geological and chemical processes.
+Cycle | Main movement
+Water | Evaporation and plant transpiration add water vapour; condensation forms clouds; precipitation returns water to land and water bodies; infiltration and runoff move it onward.
+Carbon | Plants absorb carbon dioxide during photosynthesis; food webs transfer carbon; respiration and decomposition return it; combustion also releases stored carbon.
+Nitrogen | Microorganisms convert atmospheric nitrogen into forms plants can use; food webs transfer nitrogen; decomposition and other microbes return nitrogen compounds to soil and atmosphere.
+Oxygen | Photosynthesis releases oxygen; respiration, decomposition and combustion use oxygen and return compounds to the environment.
+These cycles are not closed within a single place. Water flows across landscapes, and organisms transport nutrients. Human activities can alter rates, for example by removing forests, burning fuels or adding excess nutrients to waterways. Understanding cycles helps explain why pollution or land-use change can have effects far from its source.
+
+SECTION 1.9.2
+Sustainable development, biodiversity and environmental pressures
+A. Sustainable development and biodiversity
+Sustainable development means meeting present needs while maintaining the ability of future generations to meet their needs. It asks people to consider environmental protection, social well-being and economic activity together. Practical steps include using resources efficiently, reducing waste, protecting watersheds, planning settlements carefully and involving affected communities in decisions.
+Biodiversity is the variety of life at genetic, species and ecosystem levels. It supports food, medicine, pollination, soil fertility and cultural values. Habitat loss, pollution, overuse of species, invasive organisms and changing climate can place pressure on biodiversity. Rare flora and fauna are species with small or restricted populations or ranges; rarity can increase risk, but a formal conservation status should be checked in a current official source. Habitat protection, sustainable use, research and community participation can support conservation.
+B. Greenhouse effect, warming and ozone
+The natural greenhouse effect occurs when gases in the atmosphere absorb and re-emit some outgoing heat, keeping Earth warm enough for life. Human activities add greenhouse gases, especially through burning fossil fuels and land-use change. The enhanced greenhouse effect contributes to global warming, a rise in average global temperature. Climate change is broader: it includes long-term changes in temperature, rainfall, seasons, ice and extreme events. Effects differ by place and should be described using reliable, current evidence.
+The ozone layer in the stratosphere absorbs much harmful ultraviolet radiation. Certain human-made chemicals can deplete ozone. Ozone depletion is different from global warming: the causes and atmospheric processes are not identical. International agreements have phased out many ozone-depleting substances, but the health and environmental importance of protecting the ozone layer remains.
+C. Pollution and settlement
+Pollution is the introduction of harmful substances or energy into the environment. Air pollution can come from vehicles, industry, burning and dust. Water pollution may result from untreated sewage, chemicals or waste. Soil pollution can follow unsafe disposal and excessive chemical use. Noise pollution affects health and quality of life. Prevention includes cleaner production, safe waste management, treatment of wastewater, public transport and enforcement of environmental standards.
+Population growth and changing settlement patterns increase demand for housing, water, energy and services. Urbanization is the growth of towns and cities and the increasing share of people living in them. It can improve access to education, jobs and health services, but unplanned growth may strain transport, drainage, housing and waste systems. Migration is movement from one place to another, temporarily or permanently, within a country or across borders. People may move for work, education, family, safety or environmental reasons. Good planning links land use, transport, public services and local participation.
+Key Facts: Quick facts to remember
+• Ecosystems contain interacting biotic and abiotic components.
+• Energy flows through food webs; water and nutrients cycle.
+• Biodiversity includes genetic, species and ecosystem diversity.
+• Global warming is one part of broader climate change; ozone depletion is a separate atmospheric issue.
+• Verify figures and recent developments against official sources before the exam.

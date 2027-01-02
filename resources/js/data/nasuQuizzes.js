@@ -899,4 +899,100 @@ export const nasuQuizzes = {
       explanation: 'Rachel Carson’s “Silent Spring” (1962) highlighted the dangers of DDT, which was banned due to biomagnification and harm to wildlife.',
     },
   ],
+  'nasu-topic-1-9': [
+    {
+      prompt: 'Which ecosystem component includes plants, animals, fungi and microorganisms?',
+      options: ['Abiotic components', 'Biotic components', 'Geological components', 'Climatic zones'],
+      answerIndex: 1,
+      explanation: 'Biotic components are the living organisms in an ecosystem.',
+    },
+    {
+      prompt: 'What is the main role of decomposers in an ecosystem?',
+      options: ['Convert sunlight directly into minerals', 'Break down dead matter and return nutrients', 'Stop water from evaporating', 'Create all consumers'],
+      answerIndex: 1,
+      explanation: 'Decomposers break down dead material and return nutrients to the environment.',
+    },
+    {
+      prompt: 'What does biodiversity include?',
+      options: ['Only the number of mammals', 'Genetic, species and ecosystem variety', 'Only forests and rivers', 'Only cultivated plants'],
+      answerIndex: 1,
+      explanation: 'Biodiversity is the variety of life at genetic, species and ecosystem levels.',
+    },
+    {
+      prompt: 'How is climate change different from global warming?',
+      options: ['They mean exactly the same thing', 'Climate change includes broader long-term changes; global warming is rising average global temperature', 'Global warming concerns only rainfall', 'Climate change only concerns ozone'],
+      answerIndex: 1,
+      explanation: 'Global warming is one part of broader long-term climate change.',
+    },
+    {
+      prompt: 'Which statement correctly distinguishes ozone depletion from global warming?',
+      options: ['They are separate atmospheric processes with different causes', 'Ozone depletion is caused only by urban migration', 'Global warming is the loss of the ozone layer', 'Neither can affect people or ecosystems'],
+      answerIndex: 0,
+      explanation: 'Ozone depletion and global warming are distinct environmental issues and should not be treated as the same process.',
+    },
+  ],
+  'nasu-topic-1-10': [
+    {
+      prompt: 'In which year was the United Nations established?',
+      options: ['1919', '1945', '1967', '1993'],
+      answerIndex: 1,
+      explanation: 'The United Nations was established in 1945 after the Second World War.',
+    },
+    {
+      prompt: 'Which UN principal organ is the forum where all UN member states are represented?',
+      options: ['General Assembly', 'Secretariat', 'International Court of Justice', 'Economic and Social Council'],
+      answerIndex: 0,
+      explanation: 'The General Assembly is the UN forum in which all member states are represented.',
+    },
+    {
+      prompt: 'Which specialized agency works on international public health?',
+      options: ['FAO', 'ILO', 'WHO', 'UNESCO'],
+      answerIndex: 2,
+      explanation: 'The World Health Organization (WHO) has an international public-health mandate.',
+    },
+    {
+      prompt: 'Which regional organization was established in 1967?',
+      options: ['ASEAN', 'SAARC', 'BIMSTEC', 'European Union'],
+      answerIndex: 0,
+      explanation: 'The Association of Southeast Asian Nations (ASEAN) began in 1967.',
+    },
+    {
+      prompt: 'Which organization was established in 1997 to promote cooperation around the Bay of Bengal?',
+      options: ['SAARC', 'BIMSTEC', 'ASEAN', 'ILO'],
+      answerIndex: 1,
+      explanation: 'BIMSTEC was established in 1997 to support multi-sectoral cooperation in the Bay of Bengal region.',
+    },
+  ],
+  'nasu-topic-1-11': [
+    {
+      prompt: 'Which set includes categories specifically named in the current-affairs syllabus?',
+      options: ['Political, social, economic, scientific and cultural affairs', 'Only political speeches', 'Only sports results', 'Only financial market prices'],
+      answerIndex: 0,
+      explanation: 'The syllabus names political, social, economic, scientific and cultural affairs among its categories.',
+    },
+    {
+      prompt: 'What should a weekly current-affairs notebook record for each item?',
+      options: ['Only a headline', 'Date, short summary, relevance and a checked source', 'A personal prediction', 'Unverified comments from social media'],
+      answerIndex: 1,
+      explanation: 'A useful record includes the date, summary, relevance and source so the fact can be reviewed.',
+    },
+    {
+      prompt: 'Which source is the best place to confirm a current PSC examination notice?',
+      options: ['An old blog post', 'The official Public Service Commission notice', 'An anonymous social-media account', 'A copied headline without a link'],
+      answerIndex: 1,
+      explanation: 'Use the official PSC notice for examination-related information.',
+    },
+    {
+      prompt: 'How should a student handle a changing figure reported in a news story?',
+      options: ['Memorize it without checking the date', 'Verify it against a current official or primary source', 'Assume it is permanent', 'Replace it with an estimate'],
+      answerIndex: 1,
+      explanation: 'Changing figures should be checked against a current official or primary source before an exam.',
+    },
+    {
+      prompt: 'Why should current-affairs notes separate confirmed facts from opinions?',
+      options: ['To avoid mistaking commentary or unverified claims for established information', 'To make every headline look important', 'To remove all dates from notes', 'To avoid using official sources'],
+      answerIndex: 0,
+      explanation: 'Separating fact from opinion reduces the risk of repeating unsupported claims.',
+    },
+  ],
 };

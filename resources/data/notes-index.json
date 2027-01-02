@@ -86,8 +86,8 @@
     "title": "1.9 Ecosystem and environment",
     "categoryLabel": "General Knowledge",
     "examSlugs": ["nasu"],
-    "sourceFile": null,
-    "indexable": false
+    "sourceFile": "topic-1-9.txt",
+    "indexable": true
   },
   {
     "id": "nasu-topic-1-10",
@@ -95,8 +95,8 @@
     "title": "1.10 International affairs and institutions",
     "categoryLabel": "General Knowledge",
     "examSlugs": ["nasu"],
-    "sourceFile": null,
-    "indexable": false
+    "sourceFile": "topic-1-10.txt",
+    "indexable": true
   },
   {
     "id": "nasu-topic-1-11",
@@ -104,7 +104,7 @@
     "title": "1.11 Information on current affairs and events",
     "categoryLabel": "General Knowledge",
     "examSlugs": ["nasu"],
-    "sourceFile": null,
-    "indexable": false
+    "sourceFile": "topic-1-11.txt",
+    "indexable": true
   }
 ]

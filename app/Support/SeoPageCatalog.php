@@ -236,7 +236,7 @@ class SeoPageCatalog
             'type' => 'syllabus',
             'title' => $exam['title'].' syllabus',
             'intro' => $slug === 'nasu'
-                ? 'This outline lists NaSu topics 1.1 through 1.11. Notes are linked for topics 1.1 through 1.8; the final three topics are listed without a linked note.'
+                ? 'This outline lists NaSu topics 1.1 through 1.11 with topic-based study notes and knowledge checks. Verify current wording and requirements in the official PSC notice.'
                 : 'An official syllabus outline for this exam is not currently published on this site. Check the current Public Service Commission notice for the applicable syllabus and requirements.',
             'topics' => $topics,
             'sections' => [],

@@ -5,7 +5,8 @@
 - [ ] On Render, set `APP_URL` to `https://loksewa.qzz.io` and redeploy.
 - [ ] If using Google Analytics, set `GA_MEASUREMENT_ID`; leave it unset to load no analytics.
 - [ ] Add Google and Bing verification values with `GOOGLE_SITE_VERIFICATION` and `BING_SITE_VERIFICATION` when available.
-- [ ] For IndexNow, set `INDEXNOW_KEY` and optionally `INDEXNOW_KEY_FILE`, deploy, then run `php artisan seo:indexnow`.
+- [ ] `INDEXNOW_KEY` is not configured on Render. Generate a 32-character key with `openssl rand -hex 16`, set it as `INDEXNOW_KEY` in the Render service environment, and redeploy. Do not commit the generated value.
+- [ ] Optionally set `INDEXNOW_KEY_FILE` to the same value, then run `php artisan seo:indexnow` after deployment.
 
 ## Search engines
 

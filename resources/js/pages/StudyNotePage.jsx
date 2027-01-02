@@ -15,6 +15,9 @@ const noteContentLoaders = {
   'nasu-topic-1-6': () => import('../data/study-content/topic-1-6.txt?raw').then((module) => module.default),
   'nasu-topic-1-7': () => import('../data/study-content/topic-1-7.txt?raw').then((module) => module.default),
   'nasu-topic-1-8': () => import('../data/study-content/topic-1-8.txt?raw').then((module) => module.default),
+  'nasu-topic-1-9': () => import('../data/study-content/topic-1-9.txt?raw').then((module) => module.default),
+  'nasu-topic-1-10': () => import('../data/study-content/topic-1-10.txt?raw').then((module) => module.default),
+  'nasu-topic-1-11': () => import('../data/study-content/topic-1-11.txt?raw').then((module) => module.default),
 };
 
 export default function StudyNotePage() {

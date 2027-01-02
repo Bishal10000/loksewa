@@ -51,7 +51,42 @@ it('renders all eleven supplied NaSu syllabus topics in server HTML', function (
     }
 
     $response->assertSee('/notes/nasu/ecosystem-and-environment');
-    $response->assertSee('Study notes for this topic are not yet published on this site.');
+    $response->assertSee('/notes/nasu/international-affairs-and-institutions');
+    $response->assertSee('/notes/nasu/current-affairs-and-events');
+    $response->assertDontSee('Study notes are not yet published');
+});
+
+it('publishes complete notes for the final three NaSu topics', function () {
+    $notes = [
+        ['slug' => 'ecosystem-and-environment', 'file' => 'topic-1-9.txt'],
+        ['slug' => 'international-affairs-and-institutions', 'file' => 'topic-1-10.txt'],
+        ['slug' => 'current-affairs-and-events', 'file' => 'topic-1-11.txt'],
+    ];
+    $baseUrl = rtrim((string) config('app.url'), '/');
+    $sitemap = $this->get('/sitemap.xml')->assertSuccessful();
+
+    foreach ($notes as $note) {
+        $route = '/notes/nasu/'.$note['slug'];
+        $entry = collect(json_decode(file_get_contents(resource_path('data/notes-index.json')), true, flags: JSON_THROW_ON_ERROR))
+            ->firstWhere('slug', $note['slug']);
+
+        expect($entry)->not->toBeNull()
+            ->and($entry['indexable'])->toBeTrue()
+            ->and($entry['sourceFile'])->toBe($note['file']);
+
+        $content = file_get_contents(resource_path('js/data/study-content/'.$note['file']));
+        expect(str_word_count($content))->toBeBetween(600, 1000)
+            ->and($content)->toContain('Quick facts to remember')
+            ->and($content)->toContain('Verify figures and recent developments against official sources before the exam.');
+
+        $this->get($route)
+            ->assertSuccessful()
+            ->assertHeader('X-Robots-Tag', 'index, follow')
+            ->assertSee('<link rel="canonical" href="'.$baseUrl.$route.'">', false)
+            ->assertSee('Quick facts to remember')
+            ->assertSee('/syllabus/nasu');
+        $sitemap->assertSee($baseUrl.$route);
+    }
 });
 
 it('provides complete exam overviews and original guides at the requested lengths', function () {
@@ -91,9 +126,12 @@ it('serves robots and a valid sitemap using the configured application URL', fun
         ->assertSuccessful()
         ->assertHeader('Content-Type', 'application/xml; charset=UTF-8')
         ->assertSee($baseUrl.'/notes/nasu/solar-system-and-earth')
+        ->assertSee($baseUrl.'/notes/nasu/ecosystem-and-environment')
+        ->assertSee($baseUrl.'/notes/nasu/international-affairs-and-institutions')
+        ->assertSee($baseUrl.'/notes/nasu/current-affairs-and-events')
         ->assertSee($baseUrl.'/guides/how-to-start-preparing-for-loksewa')
         ->assertDontSee('/syllabus/kharidar')
-        ->assertDontSee('/notes/nasu/ecosystem-and-environment');
+        ->assertDontSee('/notes/kharidar/geography-of-nepal');
 
     expect(simplexml_load_string($response->getContent()))->not->toBeFalse();
 });
@@ -122,6 +160,10 @@ it('redirects production requests to the configured https host and slash-free pa
     $this->get('http://www.loksewa.qzz.io/guides/?source=check')
         ->assertRedirect('https://loksewa.qzz.io/guides?source=check')
         ->assertHeader('X-Frame-Options', 'SAMEORIGIN');
+
+    $this->get('https://loksewa.onrender.com/notes/nasu/solar-system-and-earth')
+        ->assertStatus(301)
+        ->assertRedirect('https://loksewa.qzz.io/notes/nasu/solar-system-and-earth');
 });
 
 it('serves the configured IndexNow key and rejects other key paths', function () {
